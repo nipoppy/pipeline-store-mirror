@@ -13,8 +13,8 @@ from pathlib import Path
 from typing import Any
 
 from nipoppy.utils.utils import load_json
-from nipoppy_pipeline_checks.bundle import CONFIG_FILENAME, Bundle
-from nipoppy_pipeline_checks.schemas.mirror import (
+from nipoppy_pipeline_tools.bundle import CONFIG_FILENAME, Bundle
+from nipoppy_pipeline_tools.schemas.mirror import (
     FILES_DIRNAME,
     INDEX_FILENAME,
     RECORD_FILENAME,
@@ -25,7 +25,7 @@ from nipoppy_pipeline_checks.schemas.mirror import (
     record_dir,
     strip_volatile_fields,
 )
-from nipoppy_pipeline_checks.zenodo import (
+from nipoppy_pipeline_tools.zenodo import (
     NIPOPPY_COMMUNITY,
     NIPOPPY_KEYWORD,
     ZenodoClient,

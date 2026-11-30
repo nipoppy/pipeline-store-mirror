@@ -10,7 +10,7 @@ readme = "README.md"
 license = "MIT"
 requires-python = ">=3.11"
 dependencies = [
-    "nipoppy-pipeline-checks",
+    "nipoppy-pipeline-tools",
     "click",
 ]
 
@@ -22,7 +22,7 @@ dev = ["prek", {include-group = "test"}]
 pipeline-store-mirror-sync = "pipeline_store_mirror.cli:main"
 
 [tool.uv.sources]
-nipoppy-pipeline-checks = { path = "../pipeline-checks", editable = true }
+nipoppy-pipeline-tools = { git = "https://github.com/nipoppy/pipeline-tools", branch = "main" }
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/pipeline_store_mirror"]

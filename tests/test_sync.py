@@ -7,8 +7,8 @@ import subprocess
 import httpx
 import pytest
 from click.testing import CliRunner
-from nipoppy_pipeline_checks.schemas.mirror import MirrorIndex
-from nipoppy_pipeline_checks.zenodo import ZenodoClient
+from nipoppy_pipeline_tools.schemas.mirror import MirrorIndex
+from nipoppy_pipeline_tools.zenodo import ZenodoClient
 
 from pipeline_store_mirror import cli
 from pipeline_store_mirror.sync import SyncError, sync

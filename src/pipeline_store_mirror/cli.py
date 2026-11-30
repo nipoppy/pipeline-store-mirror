@@ -8,7 +8,7 @@ from pathlib import Path
 
 import click
 from nipoppy.zenodo_api import ZenodoAPIError
-from nipoppy_pipeline_checks.zenodo import NIPOPPY_COMMUNITY, ZenodoClient
+from nipoppy_pipeline_tools.zenodo import NIPOPPY_COMMUNITY, ZenodoClient
 
 from pipeline_store_mirror.sync import SyncError, sync
 

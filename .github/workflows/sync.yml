@@ -23,8 +23,8 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  # Branch, tag or commit of nipoppy/pipeline-checks to install.
-  PIPELINE_CHECKS_REF: main
+  # Branch, tag or commit of nipoppy/pipeline-tools to install.
+  PIPELINE_TOOLS_REF: main
 
 jobs:
   sync:
@@ -44,7 +44,7 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           python -m pip install \
-            "nipoppy-pipeline-checks @ git+https://github.com/nipoppy/pipeline-checks@${PIPELINE_CHECKS_REF}" \
+            "nipoppy-pipeline-tools @ git+https://github.com/nipoppy/pipeline-tools@${PIPELINE_TOOLS_REF}" \
             .
 
       - name: Configure git
