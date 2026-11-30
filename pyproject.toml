@@ -14,9 +14,9 @@ dependencies = [
     "click",
 ]
 
-[project.optional-dependencies]
+[dependency-groups]
 test = ["pytest"]
-dev = ["prek"]
+dev = ["prek", {include-group = "test"}]
 
 [project.scripts]
 pipeline-store-mirror-sync = "pipeline_store_mirror.cli:main"
