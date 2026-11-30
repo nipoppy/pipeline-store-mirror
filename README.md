@@ -12,8 +12,8 @@ To run it locally (with [uv](https://docs.astral.sh/uv/); `uv sync` installs `ni
 
 ```console
 uv sync
-.venv/bin/pipeline-store-mirror-sync /tmp/mirror --dry-run --limit 2
-.venv/bin/pytest
+pipeline-store-mirror-sync /tmp/mirror --dry-run --limit 2
+pytest
 ```
 
 To develop against a local checkout of `pipeline-tools`, install it over the locked one with `uv pip install -e <path to pipeline-tools>`.
