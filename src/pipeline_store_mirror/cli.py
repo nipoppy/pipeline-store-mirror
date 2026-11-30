@@ -70,7 +70,12 @@ def main(
     if not dry_run:
         target.mkdir(parents=True, exist_ok=True)
     try:
-        with ZenodoClient(sandbox=sandbox, timeout=60.0) as client:
+        # Nipoppy's default logger has its own handler and also propagates to the
+        # root one, which would print every client message twice.
+        client_logger = logging.getLogger("pipeline_store_mirror.zenodo")
+        with ZenodoClient(
+            sandbox=sandbox, timeout=60.0, logger=client_logger
+        ) as client:
             result = sync(
                 target,
                 client,
