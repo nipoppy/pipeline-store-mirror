@@ -2,7 +2,11 @@
 #
 # Reads Zenodo's public API without a token. Each new version is its own commit;
 # index and metadata updates go in one more commit. Commits made before a
-# failure are still pushed, so the next run continues from there.
+# failure are still pushed.
+#
+# Commits are made and pushed as the Nipoppy GitHub App. It must be installed on
+# this repo with Contents read and write, and the repo (or org) needs the
+# variable NIPOPPY_BOT_CLIENT_ID and the secret NIPOPPY_BOT_PRIVATE_KEY.
 name: sync
 
 on:
@@ -11,12 +15,12 @@ on:
   workflow_dispatch:
     inputs:
       limit:
-        description: Download new versions for at most this many concepts (empty for all).
+        description: "Download new versions of at most this many records. Default: all records."
         type: string
         default: ""
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: sync
@@ -47,10 +51,23 @@ jobs:
             "nipoppy-pipeline-tools @ git+https://github.com/nipoppy/pipeline-tools@${PIPELINE_TOOLS_REF}" \
             .
 
+      # Only used to look up the app's name
+      - name: Generate a read-only token
+        id: identity-token
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc  # v3.4.0
+        with:
+          client-id: ${{ vars.NIPOPPY_BOT_CLIENT_ID }}
+          private-key: ${{ secrets.NIPOPPY_BOT_PRIVATE_KEY }}
+          permission-contents: read
+
       - name: Configure git
+        env:
+          GH_TOKEN: ${{ steps.identity-token.outputs.token }}
+          APP_SLUG: ${{ steps.identity-token.outputs.app-slug }}
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          user_id=$(gh api "/users/${APP_SLUG}[bot]" --jq .id)
+          git config user.name "${APP_SLUG}[bot]"
+          git config user.email "${user_id}+${APP_SLUG}[bot]@users.noreply.github.com"
 
       - name: Sync
         env:
@@ -60,10 +77,19 @@ jobs:
           if [ -n "${LIMIT}" ]; then args+=(--limit "${LIMIT}"); fi
           pipeline-store-mirror-sync . "${args[@]}"
 
+      - name: Generate a push token
+        id: push-token
+        if: ${{ !cancelled() }}
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc  # v3.4.0
+        with:
+          client-id: ${{ vars.NIPOPPY_BOT_CLIENT_ID }}
+          private-key: ${{ secrets.NIPOPPY_BOT_PRIVATE_KEY }}
+          permission-contents: write
+
       - name: Push
         if: ${{ !cancelled() }}
         env:
-          GH_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ steps.push-token.outputs.token }}
         run: |
           git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" \
             "HEAD:${GITHUB_REF_NAME}"

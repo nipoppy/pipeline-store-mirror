@@ -13,31 +13,33 @@ from nipoppy_pipeline_tools.zenodo import NIPOPPY_COMMUNITY, ZenodoClient
 from pipeline_store_mirror.sync import SyncError, sync
 
 
-@click.command()
+@click.command(context_settings={"show_default": True})
 @click.argument(
     "target",
     type=click.Path(file_okay=False, path_type=Path),
     default=".",
 )
-@click.option("--sandbox", is_flag=True, help="Use the Zenodo sandbox.")
+@click.option(
+    "--sandbox", is_flag=True, help="Read sandbox.zenodo.org instead of zenodo.org."
+)
 @click.option(
     "--dry-run", is_flag=True, help="Report what would change without writing."
 )
 @click.option(
     "--limit",
     type=click.IntRange(min=0),
-    help="Download new versions for at most this many concepts.",
+    show_default="no limit",
+    help="Download new versions of at most this many records (counting all versions of a record as one).",  # noqa: E501
 )
 @click.option(
     "--commit",
     is_flag=True,
-    help="Commit each new version, then the index and metadata updates.",
+    help="Commit with git: one commit per new version, then one for index.json and metadata updates.",  # noqa: E501
 )
 @click.option(
     "--community",
     default=NIPOPPY_COMMUNITY,
-    show_default=True,
-    help="Zenodo community recorded as in_nipoppy_community.",
+    help="Zenodo community whose records are flagged in_nipoppy_community in index.json.",  # noqa: E501
 )
 @click.option("--verbose", "-v", is_flag=True, help="Log debug messages.")
 def main(
@@ -49,7 +51,16 @@ def main(
     community: str,
     verbose: bool,
 ) -> None:
-    """Mirror every Nipoppy record on Zenodo into the TARGET directory."""
+    """Mirror every Nipoppy record on Zenodo into the TARGET directory.
+
+    Downloads every version of every record with the Nipoppy keyword into
+    records/<concept id>/<record id>/files/, with Zenodo's record metadata in
+    zenodo-record.json, and updates index.json. Only reads Zenodo's public API.
+    TARGET defaults to the current directory.
+
+    Exit codes: 0 on success, 1 if some versions failed to download, 2 on
+    errors.
+    """
     logging.basicConfig(
         level=logging.DEBUG if verbose else logging.INFO,
         format="%(levelname)s %(message)s",
