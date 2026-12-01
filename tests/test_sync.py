@@ -261,9 +261,9 @@ class TestCommit:
         log = git(tmp_path, "log", "--format=%B%x00").split("\x00")
         messages = [m.strip() for m in log if m.strip()]
         assert messages[0] == "Update mirror index and record metadata"
-        assert messages[1].startswith("Mirror zenodo.21 (Tool 2.0.0)")
+        assert messages[1].startswith("Mirror Zenodo record 21 (Tool 2.0.0)")
         assert "DOI: 10.5281/zenodo.21" in messages[1]
-        assert messages[2].startswith("Mirror zenodo.11 (Tool 1.0.0)")
+        assert messages[2].startswith("Mirror Zenodo record 11 (Tool 1.0.0)")
         assert git(tmp_path, "status", "--porcelain") == ""
 
         # Version commits hold only the record directory.

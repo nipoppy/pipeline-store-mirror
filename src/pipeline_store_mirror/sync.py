@@ -132,12 +132,12 @@ def sync(
                 try:
                     _add_version(root, client, record)
                 except Exception as error:
-                    logger.error(f"Failed to mirror zenodo.{record_id}: {error}")
+                    logger.error(f"Failed to mirror Zenodo record {record_id}: {error}")
                     result.failed_record_ids.append(record_id)
                     continue
                 if commit:
                     _commit_version(root, record)
-            logger.info(f"New version zenodo.{record_id} (concept {concept_id})")
+            logger.info(f"New version: Zenodo record {record_id}, concept {concept_id}")
             mirrored[concept_id].add(record_id)
             result.new_record_ids.append(record_id)
 
@@ -150,7 +150,7 @@ def sync(
             if record_id not in mirrored[concept_id]:
                 continue
             if _write_record_json(root, record, dry_run):
-                logger.info(f"Updated metadata of zenodo.{record_id}")
+                logger.info(f"Updated metadata of Zenodo record {record_id}")
                 result.updated_record_ids.append(record_id)
 
     previous = _read_index(root)
@@ -162,7 +162,7 @@ def sync(
             r for r in entry.removed_record_ids if r not in old_removed
         ]
     for record_id in result.removed_record_ids:
-        logger.info(f"Version zenodo.{record_id} is no longer on Zenodo")
+        logger.info(f"Zenodo record {record_id} is no longer on Zenodo")
 
     old_concepts = [e.model_dump() for e in previous.values()]
     result.index_changed = old_concepts != [e.model_dump() for e in entries]
@@ -320,7 +320,7 @@ def _commit_version(root: Path, record: dict) -> None:
     concept_id, record_id = str(record["conceptrecid"]), str(record["id"])
     bundle = Bundle.from_dir(root / files_dir(concept_id, record_id))
     pipeline = " ".join(v for v in (bundle.pipeline_name, bundle.pipeline_version) if v)
-    title = f"Mirror zenodo.{record_id}" + (f" ({pipeline})" if pipeline else "")
+    title = f"Mirror Zenodo record {record_id}" + (f" ({pipeline})" if pipeline else "")
     message = f"{title}\n\nDOI: {record.get('doi')}\nConcept: {concept_id}"
     path = record_dir(concept_id, record_id).as_posix()
     _git(root, "add", "--", path)
