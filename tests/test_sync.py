@@ -25,7 +25,12 @@ class FakeZenodo:
     def publish(self, record_id, concept_id, version="1.0.0", communities=()):
         files = {
             "config.json": json.dumps(
-                {"NAME": "tool", "VERSION": version, "SCHEMA_VERSION": "1"}
+                {
+                    "NAME": "Tool",
+                    "VERSION": version,
+                    "PIPELINE_TYPE": "processing",
+                    "SCHEMA_VERSION": "1",
+                }
             ).encode(),
             "descriptor.json": f'{{"record": "{record_id}"}}'.encode(),
         }
@@ -156,9 +161,10 @@ class TestSyncRecords:
         assert entry.path == "records/10/11/files"
         assert entry.in_nipoppy_community
         assert not index.concepts[1].in_nipoppy_community
+        # From config.json, not the keyword, which Nipoppy lowercases to "tool".
         assert (entry.pipeline_type, entry.pipeline_name, entry.pipeline_version) == (
             "processing",
-            "tool",
+            "Tool",
             "1.0.0",
         )
         assert entry.config_schema_version == "1"
@@ -255,9 +261,9 @@ class TestCommit:
         log = git(tmp_path, "log", "--format=%B%x00").split("\x00")
         messages = [m.strip() for m in log if m.strip()]
         assert messages[0] == "Update mirror index and record metadata"
-        assert messages[1].startswith("Mirror zenodo.21 (tool 2.0.0)")
+        assert messages[1].startswith("Mirror zenodo.21 (Tool 2.0.0)")
         assert "DOI: 10.5281/zenodo.21" in messages[1]
-        assert messages[2].startswith("Mirror zenodo.11 (tool 1.0.0)")
+        assert messages[2].startswith("Mirror zenodo.11 (Tool 1.0.0)")
         assert git(tmp_path, "status", "--porcelain") == ""
 
         # Version commits hold only the record directory.

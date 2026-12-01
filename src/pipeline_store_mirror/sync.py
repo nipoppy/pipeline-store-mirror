@@ -31,7 +31,6 @@ from nipoppy_pipeline_tools.zenodo import (
     ZenodoClient,
     get_communities,
     get_file_checksums,
-    get_pipeline_keywords,
 )
 
 logger = logging.getLogger(__name__)
@@ -278,24 +277,16 @@ def _index_entry(
 ) -> IndexEntry:
     """Return the index entry of a concept whose latest version is ``record``."""
     path = files_dir(concept_id, record_id)
-    keywords = get_pipeline_keywords(record)
-    # Fall back to config.json for records uploaded without some keywords.
+    # The files are missing only in a dry run, before the version is downloaded.
     bundle = Bundle.from_dir(root / path) if (root / path).is_dir() else None
-    schema_version = keywords.schema_version
-    if schema_version is None and bundle is not None:
-        schema_version = _config_schema_version(root / path)
+    pipeline_type = bundle.pipeline_type if bundle else None
     return IndexEntry(
         concept_id=concept_id,
         latest_record_id=record_id,
-        pipeline_type=keywords.pipeline_type
-        or (bundle.pipeline_type.value if bundle and bundle.pipeline_type else None),
-        pipeline_name=keywords.pipeline_name
-        or (bundle.pipeline_name if bundle else None)
-        or None,
-        pipeline_version=keywords.pipeline_version
-        or (bundle.pipeline_version if bundle else None)
-        or None,
-        config_schema_version=schema_version,
+        pipeline_type=pipeline_type.value if pipeline_type else None,
+        pipeline_name=(bundle.pipeline_name if bundle else None) or None,
+        pipeline_version=(bundle.pipeline_version if bundle else None) or None,
+        config_schema_version=_config_schema_version(root / path),
         in_nipoppy_community=community in get_communities(record),
         path=path.as_posix(),
         files=[
@@ -327,10 +318,8 @@ def _git(root: Path, *args: str, check: bool = True) -> int:
 def _commit_version(root: Path, record: dict) -> None:
     """Commit the directory of a newly mirrored version."""
     concept_id, record_id = str(record["conceptrecid"]), str(record["id"])
-    keywords = get_pipeline_keywords(record)
-    pipeline = " ".join(
-        v for v in (keywords.pipeline_name, keywords.pipeline_version) if v
-    )
+    bundle = Bundle.from_dir(root / files_dir(concept_id, record_id))
+    pipeline = " ".join(v for v in (bundle.pipeline_name, bundle.pipeline_version) if v)
     title = f"Mirror zenodo.{record_id}" + (f" ({pipeline})" if pipeline else "")
     message = f"{title}\n\nDOI: {record.get('doi')}\nConcept: {concept_id}"
     path = record_dir(concept_id, record_id).as_posix()
