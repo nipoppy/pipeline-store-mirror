@@ -1,0 +1,321 @@
+{
+  "created": "2025-11-10T18:19:10.434186+00:00",
+  "modified": "2025-11-10T18:19:11.803813+00:00",
+  "id": 17574498,
+  "conceptrecid": "17574497",
+  "doi": "10.5281/zenodo.17574498",
+  "conceptdoi": "10.5281/zenodo.17574497",
+  "doi_url": "https://doi.org/10.5281/zenodo.17574498",
+  "metadata": {
+    "title": "halfpipe-1.3.1",
+    "doi": "10.5281/zenodo.17574498",
+    "publication_date": "2025-11-10",
+    "description": "Nipoppy configuration files for halfpipe 1.3.1 pipeline",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Lea Waller",
+        "affiliation": null,
+        "orcid": "0000-0002-3239-6957"
+      }
+    ],
+    "keywords": [
+      "Nipoppy",
+      "pipeline_type:processing",
+      "pipeline_name:halfpipe",
+      "pipeline_version:1.3.1",
+      "schema_version:1"
+    ],
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "17574497"
+          }
+        }
+      ]
+    }
+  },
+  "title": "halfpipe-1.3.1",
+  "updated": "2025-11-10T18:19:11.803813+00:00",
+  "recid": "17574498",
+  "revision": 4,
+  "files": [
+    {
+      "id": "c82f323c-d9fb-4cf9-ac20-f0139f2b5acc",
+      "key": "R_hippocampus_seed_2009.nii.gz",
+      "size": 4460,
+      "checksum": "md5:56f33edd6ed1e6aa615d4bd0643a8729",
+      "links": {
+        "self": "https://zenodo.org/api/records/17574498/files/R_hippocampus_seed_2009.nii.gz/content"
+      }
+    },
+    {
+      "id": "580689a8-1fd9-4193-84f7-04582b8cea76",
+      "key": "spec-descriptor.json",
+      "size": 1656,
+      "checksum": "md5:adebf8513a342bdf4921d77b38f2b556",
+      "links": {
+        "self": "https://zenodo.org/api/records/17574498/files/spec-descriptor.json/content"
+      }
+    },
+    {
+      "id": "2e5ac57d-a138-4688-94c2-7113a86fdf3c",
+      "key": "L_putamen_seed_2009.nii.gz",
+      "size": 4459,
+      "checksum": "md5:6fdafd6befe0882f3c3a48d426cfe4c1",
+      "links": {
+        "self": "https://zenodo.org/api/records/17574498/files/L_putamen_seed_2009.nii.gz/content"
+      }
+    },
+    {
+      "id": "65434a09-a5c3-4256-8d3c-bb2e377acfdf",
+      "key": "tracker.json",
+      "size": 8846,
+      "checksum": "md5:174c76a30c621d3c3733ea5a3c819cd7",
+      "links": {
+        "self": "https://zenodo.org/api/records/17574498/files/tracker.json/content"
+      }
+    },
+    {
+      "id": "75daeec8-393d-4a23-92b8-b7a4cf46d1e5",
+      "key": "hpc.json",
+      "size": 140,
+      "checksum": "md5:4db188cee74b1b324965376d96ace11a",
+      "links": {
+        "self": "https://zenodo.org/api/records/17574498/files/hpc.json/content"
+      }
+    },
+    {
+      "id": "edc0c372-db4d-447a-8677-b98d08883937",
+      "key": "L_rACC_seed_2009.nii.gz",
+      "size": 4460,
+      "checksum": "md5:1c024a1e22f2d229dac55b1d893c7f58",
+      "links": {
+        "self": "https://zenodo.org/api/records/17574498/files/L_rACC_seed_2009.nii.gz/content"
+      }
+    },
+    {
+      "id": "22ca27af-f5cf-4db5-a074-84c503bf67f5",
+      "key": "L_caudate_seed_2009.nii.gz",
+      "size": 4459,
+      "checksum": "md5:3061896d86b82e5b3843c0230606cfcb",
+      "links": {
+        "self": "https://zenodo.org/api/records/17574498/files/L_caudate_seed_2009.nii.gz/content"
+      }
+    },
+    {
+      "id": "1ac3f4f6-40f6-4c44-974b-ecc652777e8e",
+      "key": "R_antInsula_seed_2009.nii.gz",
+      "size": 4460,
+      "checksum": "md5:8d652a63a7761ac63627d24d3c676cda",
+      "links": {
+        "self": "https://zenodo.org/api/records/17574498/files/R_antInsula_seed_2009.nii.gz/content"
+      }
+    },
+    {
+      "id": "13d0ef7a-c7c3-4411-8fa4-c6059c36c9d3",
+      "key": "pybids_ignore.json",
+      "size": 3,
+      "checksum": "md5:58e0494c51d30eb3494f7c9198986bb9",
+      "links": {
+        "self": "https://zenodo.org/api/records/17574498/files/pybids_ignore.json/content"
+      }
+    },
+    {
+      "id": "5672612b-96ea-4f49-8253-1a2b42a22499",
+      "key": "R_caudate_seed_2009.nii.gz",
+      "size": 4460,
+      "checksum": "md5:56f8ddbf3eb4b6c6ec58deb43e4ed5f4",
+      "links": {
+        "self": "https://zenodo.org/api/records/17574498/files/R_caudate_seed_2009.nii.gz/content"
+      }
+    },
+    {
+      "id": "e5529568-9475-45c9-b014-1f1ce871bb5b",
+      "key": "Middle_PCC_seed_2009.nii.gz",
+      "size": 4460,
+      "checksum": "md5:ef80e3d8be967e430581fc542b2e0c5b",
+      "links": {
+        "self": "https://zenodo.org/api/records/17574498/files/Middle_PCC_seed_2009.nii.gz/content"
+      }
+    },
+    {
+      "id": "38f69a16-c227-4e3b-9dd5-4f331dcf0cde",
+      "key": "halfpipe-invocation.json",
+      "size": 237,
+      "checksum": "md5:a2e0cb720013ae595de02373e025334e",
+      "links": {
+        "self": "https://zenodo.org/api/records/17574498/files/halfpipe-invocation.json/content"
+      }
+    },
+    {
+      "id": "9c2c6932-bff0-43b6-9b15-49f51ce179d8",
+      "key": "L_dACC_seed_2009.nii.gz",
+      "size": 4460,
+      "checksum": "md5:f650e51bc03f30e7b051e4782f9464c3",
+      "links": {
+        "self": "https://zenodo.org/api/records/17574498/files/L_dACC_seed_2009.nii.gz/content"
+      }
+    },
+    {
+      "id": "acf7d026-0f88-403f-82b3-bd5d64cd3d5b",
+      "key": "R_amygdala_seed_2009.nii.gz",
+      "size": 4460,
+      "checksum": "md5:6c8f116d8fa03a74b79efc29e3806910",
+      "links": {
+        "self": "https://zenodo.org/api/records/17574498/files/R_amygdala_seed_2009.nii.gz/content"
+      }
+    },
+    {
+      "id": "63d63b54-f44b-465e-94c3-df8708332c78",
+      "key": "R_dACC_seed_2009.nii.gz",
+      "size": 4459,
+      "checksum": "md5:c7ac9a28c2397c7dfd2d7b5ed49fd8e7",
+      "links": {
+        "self": "https://zenodo.org/api/records/17574498/files/R_dACC_seed_2009.nii.gz/content"
+      }
+    },
+    {
+      "id": "7318fb79-c03c-4501-bed6-8cf91f3060dc",
+      "key": "L_thalamus_seed_2009.nii.gz",
+      "size": 4459,
+      "checksum": "md5:8fe8a54f45e9ac7d9ceb91e01e07d81b",
+      "links": {
+        "self": "https://zenodo.org/api/records/17574498/files/L_thalamus_seed_2009.nii.gz/content"
+      }
+    },
+    {
+      "id": "11444037-484c-4d92-8771-e3fe6ed9b064",
+      "key": "spec.sh",
+      "size": 8747,
+      "checksum": "md5:5794809605a0969cc541113dd4850990",
+      "links": {
+        "self": "https://zenodo.org/api/records/17574498/files/spec.sh/content"
+      }
+    },
+    {
+      "id": "f2e77601-57f7-4db8-99c1-af31006fed93",
+      "key": "L_antInsula_seed_2009.nii.gz",
+      "size": 4459,
+      "checksum": "md5:e4a03b2ad4cfbeb7bb27f358487e6a47",
+      "links": {
+        "self": "https://zenodo.org/api/records/17574498/files/L_antInsula_seed_2009.nii.gz/content"
+      }
+    },
+    {
+      "id": "5cedbdfb-b307-4627-97ea-845d6f264a29",
+      "key": "L_hippocampus_seed_2009.nii.gz",
+      "size": 4459,
+      "checksum": "md5:5ade3365b7416aed7afa69c571f8df2f",
+      "links": {
+        "self": "https://zenodo.org/api/records/17574498/files/L_hippocampus_seed_2009.nii.gz/content"
+      }
+    },
+    {
+      "id": "d26e1765-89ab-4e13-957a-0acb2a5eae01",
+      "key": "R_postInsula_seed_2009.nii.gz",
+      "size": 4460,
+      "checksum": "md5:2ea23463a9da8397d659e1926139a3ea",
+      "links": {
+        "self": "https://zenodo.org/api/records/17574498/files/R_postInsula_seed_2009.nii.gz/content"
+      }
+    },
+    {
+      "id": "c926fd64-19b5-4cfd-b94b-24f1c7f75e30",
+      "key": "L_amygdala_seed_2009.nii.gz",
+      "size": 4460,
+      "checksum": "md5:3370042f38e0476e49ce5b153c9e560f",
+      "links": {
+        "self": "https://zenodo.org/api/records/17574498/files/L_amygdala_seed_2009.nii.gz/content"
+      }
+    },
+    {
+      "id": "b576e9fa-73eb-445e-878e-d6883229d34c",
+      "key": "L_postInsula_seed_2009.nii.gz",
+      "size": 4460,
+      "checksum": "md5:4c2bd996858ad92eab9695a1b2df05a8",
+      "links": {
+        "self": "https://zenodo.org/api/records/17574498/files/L_postInsula_seed_2009.nii.gz/content"
+      }
+    },
+    {
+      "id": "90a63dd0-0929-40e5-9603-e0f2562d9ade",
+      "key": "R_putamen_seed_2009.nii.gz",
+      "size": 4459,
+      "checksum": "md5:4062822f9bd6796fbfa739b1a2ec8194",
+      "links": {
+        "self": "https://zenodo.org/api/records/17574498/files/R_putamen_seed_2009.nii.gz/content"
+      }
+    },
+    {
+      "id": "2361e570-50d9-46f4-a6fc-d99dadcde834",
+      "key": "R_rACC_seed_2009.nii.gz",
+      "size": 4460,
+      "checksum": "md5:4b45be9328c0c9ccfe2dc4f817399f11",
+      "links": {
+        "self": "https://zenodo.org/api/records/17574498/files/R_rACC_seed_2009.nii.gz/content"
+      }
+    },
+    {
+      "id": "913dccdb-90bf-4c94-a145-d9ffa23aaa8a",
+      "key": "R_thalamus_seed_2009.nii.gz",
+      "size": 4459,
+      "checksum": "md5:3d180424dc99fdf3e3feb85f7a8033d0",
+      "links": {
+        "self": "https://zenodo.org/api/records/17574498/files/R_thalamus_seed_2009.nii.gz/content"
+      }
+    },
+    {
+      "id": "0fc195d4-b704-4e1e-8a6c-d67870841ec1",
+      "key": "atlas-Schaefer2018Combined_dseg.nii.gz",
+      "size": 108454,
+      "checksum": "md5:368e0955c7c36f5ebc4ae7ce686fdbcb",
+      "links": {
+        "self": "https://zenodo.org/api/records/17574498/files/atlas-Schaefer2018Combined_dseg.nii.gz/content"
+      }
+    },
+    {
+      "id": "8d9eb3f8-eaf3-43b8-a336-f376a5d276fb",
+      "key": "config.json",
+      "size": 1148,
+      "checksum": "md5:eddcd728b7c49c95e2528e5857f3d5e9",
+      "links": {
+        "self": "https://zenodo.org/api/records/17574498/files/config.json/content"
+      }
+    },
+    {
+      "id": "a473b874-32fb-466c-a1a3-777012c22f87",
+      "key": "halfpipe-descriptor.json",
+      "size": 2977,
+      "checksum": "md5:130ebf0e83d6b855fd230f2ff2c11c6c",
+      "links": {
+        "self": "https://zenodo.org/api/records/17574498/files/halfpipe-descriptor.json/content"
+      }
+    },
+    {
+      "id": "c5b42be4-e7ea-4600-9a33-df865ace1dcd",
+      "key": "spec-invocation.json",
+      "size": 237,
+      "checksum": "md5:585c3372f505d8a66d57eddec33bc5b4",
+      "links": {
+        "self": "https://zenodo.org/api/records/17574498/files/spec-invocation.json/content"
+      }
+    }
+  ],
+  "owners": [
+    {
+      "id": "94397"
+    }
+  ],
+  "status": "published",
+  "state": "done",
+  "submitted": true
+}

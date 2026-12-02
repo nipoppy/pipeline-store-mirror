@@ -1,0 +1,7 @@
+{
+  "script_path": "[[NIPOPPY_DPATH_PIPELINES]]/processing/halfpipe-1.3.1/spec.sh",
+  "bids_dir": "[[NIPOPPY_DPATH_BIDS]]",
+  "workdir": "[[NIPOPPY_DPATH_PIPELINE_OUTPUT]]",
+  "skull_strip_algorithm": "ants",
+  "run_reconall": "false"
+}
