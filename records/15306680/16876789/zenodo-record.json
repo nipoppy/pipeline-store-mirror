@@ -1,0 +1,95 @@
+{
+  "created": "2025-08-14T15:13:08.395346+00:00",
+  "modified": "2025-08-14T15:13:08.665884+00:00",
+  "id": 16876789,
+  "conceptrecid": "15306680",
+  "doi": "10.5281/zenodo.16876789",
+  "conceptdoi": "10.5281/zenodo.15306680",
+  "doi_url": "https://doi.org/10.5281/zenodo.16876789",
+  "metadata": {
+    "title": "freesurfer-7.3.2",
+    "doi": "10.5281/zenodo.16876789",
+    "publication_date": "2025-08-14",
+    "description": "Nipoppy configuration files for freesurfer 7.3.2 pipeline (tracking only)",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Michelle Wang",
+        "affiliation": "McGill University",
+        "orcid": "0000-0002-3432-6899"
+      }
+    ],
+    "keywords": [
+      "Nipoppy",
+      "pipeline_type:processing",
+      "pipeline_name:freesurfer",
+      "pipeline_version:7.3.2",
+      "schema_version:1"
+    ],
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "communities": [
+      {
+        "id": "nipoppy"
+      },
+      {
+        "id": "neurodatascience"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 2,
+          "is_last": false,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "15306680"
+          }
+        }
+      ]
+    }
+  },
+  "title": "freesurfer-7.3.2",
+  "updated": "2025-08-14T15:13:08.665884+00:00",
+  "recid": "16876789",
+  "revision": 3,
+  "files": [
+    {
+      "id": "83c813db-df3d-4aa0-a9a5-5bcff54ad89e",
+      "key": "tracker.json",
+      "size": 1751,
+      "checksum": "md5:ff287ffd67ce94e920c0d9101abc2838",
+      "links": {
+        "self": "https://zenodo.org/api/records/16876789/files/tracker.json/content"
+      }
+    },
+    {
+      "id": "904978c1-cc8e-4f78-b277-9cbc34272fff",
+      "key": "zenodo.json",
+      "size": 99,
+      "checksum": "md5:e5919fd5e52a9b029c5b4ec4bd0bbc79",
+      "links": {
+        "self": "https://zenodo.org/api/records/16876789/files/zenodo.json/content"
+      }
+    },
+    {
+      "id": "b8a48ef0-1431-4880-80e6-78083ae928fe",
+      "key": "config.json",
+      "size": 298,
+      "checksum": "md5:4060e844ee9735efc4fac1c7947d08b7",
+      "links": {
+        "self": "https://zenodo.org/api/records/16876789/files/config.json/content"
+      }
+    }
+  ],
+  "owners": [
+    {
+      "id": "1168605"
+    }
+  ],
+  "status": "published",
+  "state": "done",
+  "submitted": true
+}
