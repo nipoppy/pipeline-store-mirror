@@ -1,0 +1,13 @@
+{
+	"title": "qsiprep-1.0.1",
+  "description": "Preprocess dMRI data with a standard workflow.",
+	"creators": [
+		{
+			"person_or_org": {
+				"given_name": "Brent",
+				"family_name": "McPherson",
+				"type": "personal"
+			}
+		}
+	]
+}

@@ -1,0 +1,123 @@
+{
+  "created": "2025-10-20T20:32:50.090924+00:00",
+  "modified": "2026-08-18T19:28:19.805119+00:00",
+  "id": 17401477,
+  "conceptrecid": "17401476",
+  "doi": "10.5281/zenodo.17401477",
+  "conceptdoi": "10.5281/zenodo.17401476",
+  "doi_url": "https://doi.org/10.5281/zenodo.17401477",
+  "metadata": {
+    "title": "qsiprep-1.0.1",
+    "doi": "10.5281/zenodo.17401477",
+    "publication_date": "2025-10-20",
+    "description": "Preprocess dMRI data with a standard workflow.",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "McPherson, Brent",
+        "affiliation": null
+      },
+      {
+        "name": "Bhagwat, Nikhil",
+        "affiliation": "McGill University",
+        "orcid": "0000-0001-6073-7141"
+      }
+    ],
+    "keywords": [
+      "Nipoppy",
+      "pipeline_type:processing",
+      "pipeline_name:qsiprep",
+      "pipeline_version:1.0.1",
+      "schema_version:1"
+    ],
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "communities": [
+      {
+        "id": "neurodatascience"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": false,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "17401476"
+          }
+        }
+      ]
+    }
+  },
+  "title": "qsiprep-1.0.1",
+  "updated": "2026-08-18T19:28:19.805119+00:00",
+  "recid": "17401477",
+  "revision": 5,
+  "files": [
+    {
+      "id": "cfb20350-748e-46d2-b092-5f773ac465d5",
+      "key": "tracker.json",
+      "size": 2026,
+      "checksum": "md5:12b2c1936d637fdc764b8c60fd249b17",
+      "links": {
+        "self": "https://zenodo.org/api/records/17401477/files/tracker.json/content"
+      }
+    },
+    {
+      "id": "c4ac06d6-7f98-4e86-a0db-8957678f1417",
+      "key": "config.json",
+      "size": 1020,
+      "checksum": "md5:3bfe355f15f4acad4661d492ea16ffdf",
+      "links": {
+        "self": "https://zenodo.org/api/records/17401477/files/config.json/content"
+      }
+    },
+    {
+      "id": "163a5d1d-bdf5-4f0a-b139-6363455024f5",
+      "key": "descriptor.json",
+      "size": 25525,
+      "checksum": "md5:e36d83d9852dbab2f3f213c593d54a4b",
+      "links": {
+        "self": "https://zenodo.org/api/records/17401477/files/descriptor.json/content"
+      }
+    },
+    {
+      "id": "c3f4d293-4a8a-42d3-b0f5-7b0b23001bb6",
+      "key": "invocation.json",
+      "size": 622,
+      "checksum": "md5:c4dd8655448e280829d0a51e6b66e3db",
+      "links": {
+        "self": "https://zenodo.org/api/records/17401477/files/invocation.json/content"
+      }
+    },
+    {
+      "id": "cb1dccc6-7358-49f6-9a7c-4fb232e5c2c6",
+      "key": "zenodo.json",
+      "size": 233,
+      "checksum": "md5:7ba70b53991b3cbb68b214b7c0ba5b17",
+      "links": {
+        "self": "https://zenodo.org/api/records/17401477/files/zenodo.json/content"
+      }
+    },
+    {
+      "id": "ec6c2a48-7f39-41da-aef0-5e5c31a47d5b",
+      "key": "hpc.json",
+      "size": 141,
+      "checksum": "md5:8c5e6cdd0362dcbe60002d798ae73632",
+      "links": {
+        "self": "https://zenodo.org/api/records/17401477/files/hpc.json/content"
+      }
+    }
+  ],
+  "owners": [
+    {
+      "id": "382037"
+    }
+  ],
+  "status": "published",
+  "state": "done",
+  "submitted": true
+}
