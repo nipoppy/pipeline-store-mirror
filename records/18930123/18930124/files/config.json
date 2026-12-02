@@ -1,0 +1,39 @@
+{
+    "NAME": "cerebnet",
+    "VERSION": "1.0",
+    "CONTAINER_INFO": {
+        "FILE": "[[NIPOPPY_DPATH_CONTAINERS]]/enigma_latest.sif",
+        "URI": "docker://phwegner/enigma:latest"
+    },
+    "CONTAINER_CONFIG": {
+        "ENV_VARS": {
+            "FS_LICENSE": "/license.txt"
+        },
+        "ARGS": [
+            "--no-home",
+            "--containall",
+            "--pwd","/fastsurfer",
+            "--bind",
+            "[[FREESURFER_LICENSE_FILE]]:/license.txt",
+            "--bind",
+	        "[[NIPOPPY_DPATH_BIDS]]",
+            "--bind",
+	        "[[NIPOPPY_DPATH_PIPELINE]]/[[NIPOPPY_BIDS_SESSION_ID]]:/subjects_indir"
+        ]
+    },
+    "STEPS": [
+        {
+            "INVOCATION_FILE": "invocation.json",
+            "DESCRIPTOR_FILE": "descriptor.json",
+            "ANALYSIS_LEVEL": "session",
+            "HPC_CONFIG_FILE": "hpc.json",
+            "TRACKER_CONFIG_FILE": "tracker_config.json",
+            "GENERATE_PYBIDS_DATABASE": false
+        }
+    ],
+    "VARIABLES": {
+        "FREESURFER_LICENSE_FILE": "Path to FreeSurfer license file"
+    },
+    "PIPELINE_TYPE": "processing",
+    "SCHEMA_VERSION": "1"
+}

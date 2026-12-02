@@ -1,0 +1,8 @@
+{
+    "PATHS": [
+        "[[NIPOPPY_BIDS_SESSION_ID]]/fastsurfer/[[NIPOPPY_BIDS_PARTICIPANT_ID]]*/stats/brainstem*.stats",
+        "[[NIPOPPY_BIDS_SESSION_ID]]/fastsurfer/[[NIPOPPY_BIDS_PARTICIPANT_ID]]*/stats/brainvol.stats",
+        "[[NIPOPPY_BIDS_SESSION_ID]]/fastsurfer/[[NIPOPPY_BIDS_PARTICIPANT_ID]]*/stats/cerebellum.CerebNet.stats"
+    ],
+    "PARTICIPANT_SESSION_DIR": "[[NIPOPPY_BIDS_SESSION_ID]]/[[NIPOPPY_BIDS_PARTICIPANT_ID]]"
+}

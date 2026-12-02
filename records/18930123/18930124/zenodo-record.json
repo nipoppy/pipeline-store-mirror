@@ -1,0 +1,110 @@
+{
+  "created": "2026-03-09T22:59:37.281453+00:00",
+  "modified": "2026-03-10T21:19:48.957173+00:00",
+  "id": 18930124,
+  "conceptrecid": "18930123",
+  "doi": "10.5281/zenodo.18930124",
+  "conceptdoi": "10.5281/zenodo.18930123",
+  "doi_url": "https://doi.org/10.5281/zenodo.18930124",
+  "metadata": {
+    "title": "cerebnet-1.0",
+    "doi": "10.5281/zenodo.18930124",
+    "publication_date": "2026-03-09",
+    "description": "Nipoppy configuration files for cerebnet 1.0 pipeline",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Nikhil Bhagwat",
+        "affiliation": "McGill University",
+        "orcid": "0000-0001-6073-7141"
+      },
+      {
+        "name": "Laansma, Max",
+        "affiliation": "Amsterdam UMC Locatie VUmc Afdeling Anatomie & Neurowetenschappen",
+        "orcid": "0000-0002-8216-6690"
+      }
+    ],
+    "keywords": [
+      "Nipoppy",
+      "pipeline_type:processing",
+      "pipeline_name:cerebnet",
+      "pipeline_version:1.0",
+      "schema_version:1"
+    ],
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "18930123"
+          }
+        }
+      ]
+    }
+  },
+  "title": "cerebnet-1.0",
+  "updated": "2026-03-10T21:19:48.957173+00:00",
+  "recid": "18930124",
+  "revision": 6,
+  "files": [
+    {
+      "id": "62da53d4-b165-4b02-b89a-ac4c66132d0c",
+      "key": "config.json",
+      "size": 1144,
+      "checksum": "md5:1e81ce79d330548b2e9b970202d0c66f",
+      "links": {
+        "self": "https://zenodo.org/api/records/18930124/files/config.json/content"
+      }
+    },
+    {
+      "id": "770ee3eb-22e7-45c8-aa25-28ebe218c18f",
+      "key": "descriptor.json",
+      "size": 889,
+      "checksum": "md5:ad218ab16ead5ba3541bdb6a8e0972d2",
+      "links": {
+        "self": "https://zenodo.org/api/records/18930124/files/descriptor.json/content"
+      }
+    },
+    {
+      "id": "595012a2-94aa-4126-8b6f-42bcaedfc4a4",
+      "key": "tracker_config.json",
+      "size": 443,
+      "checksum": "md5:5560f1e6a75cbeda1268f963cad2d99b",
+      "links": {
+        "self": "https://zenodo.org/api/records/18930124/files/tracker_config.json/content"
+      }
+    },
+    {
+      "id": "d4eb584f-c3f6-4acf-b17f-c403493fabec",
+      "key": "hpc.json",
+      "size": 138,
+      "checksum": "md5:6bb5a34a01ee8462d2190e13a8a97010",
+      "links": {
+        "self": "https://zenodo.org/api/records/18930124/files/hpc.json/content"
+      }
+    },
+    {
+      "id": "6c213966-0d4d-4b5b-8968-95d7a146e324",
+      "key": "invocation.json",
+      "size": 39,
+      "checksum": "md5:c2ce854305b79ae7c35b796361967ff1",
+      "links": {
+        "self": "https://zenodo.org/api/records/18930124/files/invocation.json/content"
+      }
+    }
+  ],
+  "owners": [
+    {
+      "id": "542740"
+    }
+  ],
+  "status": "published",
+  "state": "done",
+  "submitted": true
+}

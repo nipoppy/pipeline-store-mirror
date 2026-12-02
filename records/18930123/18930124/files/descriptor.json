@@ -1,0 +1,32 @@
+{
+  "name": "cerebnet",
+  "description": "Cerebellum segmentation using CerebNet and FastSurfer",
+  "tool-version": "1.0",
+  "schema-version": "0.5",
+  "command-line": "/app/scripts/main.sh [INPUT_DIR] [OUTPUT_DIR]",
+  "container-image": {
+    "image": "[[NIPOPPY_DPATH_CONTAINERS]]/enigma_latest.sif",
+    "type": "singularity"
+  },
+  "inputs": [
+    {
+      "id": "input_dir",
+      "name": "input_dir",
+      "description": "Directory containing input T1-weighted MRI scans (default: /subjects_indir).",
+      "optional": false,
+      "type": "String",
+      "value-key": "[INPUT_DIR]"
+    },
+    {
+      "id": "output_dir",
+      "name": "output_dir",
+      "description": "Directory for storing outputs (default: same as input_directory).",
+      "optional": true,
+      "type": "String",
+      "value-key": "[OUTPUT_DIR]"
+    }
+  ],
+  "tags": {
+    "nipoppy-type": "processing"
+  }
+}
