@@ -1,0 +1,95 @@
+{
+  "created": "2025-04-29T21:28:34.682435+00:00",
+  "modified": "2025-04-29T21:28:34.942283+00:00",
+  "id": 15306671,
+  "conceptrecid": "15306670",
+  "doi": "10.5281/zenodo.15306671",
+  "conceptdoi": "10.5281/zenodo.15306670",
+  "doi_url": "https://doi.org/10.5281/zenodo.15306671",
+  "metadata": {
+    "title": "bids-validator-2.0.3",
+    "doi": "10.5281/zenodo.15306671",
+    "publication_date": "2025-04-29",
+    "description": "Nipoppy configuration files for bids-validator 2.0.3 pipeline",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Michelle Wang",
+        "affiliation": "McGill University",
+        "orcid": "0000-0002-3432-6899"
+      }
+    ],
+    "keywords": [
+      "Nipoppy",
+      "pipeline_type:processing",
+      "pipeline_name:bids-validator",
+      "pipeline_version:2.0.3",
+      "schema_version:1"
+    ],
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "communities": [
+      {
+        "id": "nipoppy"
+      },
+      {
+        "id": "neurodatascience"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": false,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "15306670"
+          }
+        }
+      ]
+    }
+  },
+  "title": "bids-validator-2.0.3",
+  "updated": "2025-04-29T21:28:34.942283+00:00",
+  "recid": "15306671",
+  "revision": 3,
+  "files": [
+    {
+      "id": "dffabb1d-e998-4dae-8993-5c67b83491b4",
+      "key": "descriptor.json",
+      "size": 7073,
+      "checksum": "md5:ed07296fcf729d2e04789697efa5d5bf",
+      "links": {
+        "self": "https://zenodo.org/api/records/15306671/files/descriptor.json/content"
+      }
+    },
+    {
+      "id": "ac7ac7dd-8562-412c-897d-b4cfd0e45a33",
+      "key": "config.json",
+      "size": 624,
+      "checksum": "md5:08fc76ee9ee2664169cd7f2f77902f81",
+      "links": {
+        "self": "https://zenodo.org/api/records/15306671/files/config.json/content"
+      }
+    },
+    {
+      "id": "2fb6a117-a4e7-4adb-b3a8-f24737fdc280",
+      "key": "invocation.json",
+      "size": 78,
+      "checksum": "md5:80032af01ffbd740c3d79691bc44b05f",
+      "links": {
+        "self": "https://zenodo.org/api/records/15306671/files/invocation.json/content"
+      }
+    }
+  ],
+  "owners": [
+    {
+      "id": "1168605"
+    }
+  ],
+  "status": "published",
+  "state": "done",
+  "submitted": true
+}
