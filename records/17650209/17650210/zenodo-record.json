@@ -1,0 +1,109 @@
+{
+  "created": "2025-11-19T13:37:12.531375+00:00",
+  "modified": "2025-12-03T10:18:17.996822+00:00",
+  "id": 17650210,
+  "conceptrecid": "17650209",
+  "doi": "10.5281/zenodo.17650210",
+  "conceptdoi": "10.5281/zenodo.17650209",
+  "doi_url": "https://doi.org/10.5281/zenodo.17650210",
+  "metadata": {
+    "title": "fs_subseg_stats-0.1",
+    "doi": "10.5281/zenodo.17650210",
+    "publication_date": "2025-11-19",
+    "description": "<div>Nipoppy configuration files for fs_subseg_stats 0.1 pipeline</div>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "d'Angremont, Emile",
+        "affiliation": "Amsterdam UMC Location Vrije Universiteit Amsterdam",
+        "orcid": "0000-0002-5468-8811"
+      },
+      {
+        "name": "Wang, Michelle",
+        "affiliation": "McGill University",
+        "orcid": "0000-0002-3432-6899"
+      }
+    ],
+    "keywords": [
+      "Nipoppy",
+      "pipeline_type:extraction",
+      "pipeline_name:fs_subseg_stats",
+      "pipeline_version:0.1",
+      "schema_version:1"
+    ],
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "communities": [
+      {
+        "id": "enigma-pd"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": false,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "17650209"
+          }
+        }
+      ]
+    }
+  },
+  "title": "fs_subseg_stats-0.1",
+  "updated": "2025-12-03T10:18:17.996822+00:00",
+  "recid": "17650210",
+  "revision": 8,
+  "files": [
+    {
+      "id": "8c05d95b-ba3f-47b7-a87d-8a12b7007d59",
+      "key": "descriptor.json",
+      "size": 3886,
+      "checksum": "md5:7b71a85702441e55923dc10662276b31",
+      "links": {
+        "self": "https://zenodo.org/api/records/17650210/files/descriptor.json/content"
+      }
+    },
+    {
+      "id": "c6a33c1f-6cfb-4058-8b01-0e19d62b69c4",
+      "key": "config.json",
+      "size": 640,
+      "checksum": "md5:0cf5cb312b95b9bd524d4951aa4faaa3",
+      "links": {
+        "self": "https://zenodo.org/api/records/17650210/files/config.json/content"
+      }
+    },
+    {
+      "id": "2a64ff7c-b274-4451-a118-e2bf3016d3da",
+      "key": "fs_subseg_stats.py",
+      "size": 13248,
+      "checksum": "md5:59419248814ae02ac60fd7da09fda7e1",
+      "links": {
+        "self": "https://zenodo.org/api/records/17650210/files/fs_subseg_stats.py/content"
+      }
+    },
+    {
+      "id": "fa642548-450e-4032-b32c-08929f6f5558",
+      "key": "invocation.json",
+      "size": 282,
+      "checksum": "md5:c5f7f4dc7c8916b3cf9ef83fd5db7ea1",
+      "links": {
+        "self": "https://zenodo.org/api/records/17650210/files/invocation.json/content"
+      }
+    }
+  ],
+  "owners": [
+    {
+      "id": "1321056"
+    }
+  ],
+  "status": "published",
+  "state": "done",
+  "submitted": true
+}
