@@ -1,0 +1,14 @@
+{
+    "description": "Nipoppy extraction pipeline configuration for giga_connectome 0.6.0 (bids/giga_connectome:0.6.0). Extracts denoised timeseries and Pearson correlation connectomes from fMRIPrep outputs. It's only formally tested on LTS releases.",
+    "related_identifiers": [
+        {
+            "identifier": "https://github.com/bids-apps/giga_connectome",
+            "relation_type": {
+                "id": "isderivedfrom"
+            },
+            "resource_type": {
+                "id": "software"
+            }
+        }
+    ]
+}

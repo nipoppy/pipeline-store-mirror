@@ -1,0 +1,13 @@
+{
+    "bids_dir": "[[NIPOPPY_DPATH_PIPELINE_OUTPUT]]",
+    "output_dir": "[[NIPOPPY_DPATH_PIPELINE_IDP]]/giga_connectome-0.6.0",
+    "analysis_level": "participant",
+    "participant_label": [
+        "[[NIPOPPY_PARTICIPANT_ID]]"
+    ],
+    "atlases_dir": "[[NIPOPPY_DPATH_PIPELINE_WORK]]/atlases/[[NIPOPPY_BIDS_PARTICIPANT_ID]]_[[NIPOPPY_BIDS_SESSION_ID]]",
+    "atlas": "Schaefer2018",
+    "denoise_strategy": "simple",
+    "smoothing_fwhm": 5.0,
+    "verbosity": "2"
+}

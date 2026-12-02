@@ -1,0 +1,118 @@
+{
+  "created": "2026-11-13T04:34:37.964577+00:00",
+  "modified": "2026-11-13T04:34:38.213556+00:00",
+  "id": 24184533,
+  "conceptrecid": "24184532",
+  "doi": "10.5281/zenodo.24184533",
+  "conceptdoi": "10.5281/zenodo.24184532",
+  "doi_url": "https://doi.org/10.5281/zenodo.24184533",
+  "metadata": {
+    "title": "giga_connectome-0.6.0",
+    "doi": "10.5281/zenodo.24184533",
+    "publication_date": "2026-11-12",
+    "description": "Nipoppy extraction pipeline configuration for giga_connectome 0.6.0 (bids/giga_connectome:0.6.0). Extracts denoised timeseries and Pearson correlation connectomes from fMRIPrep outputs. It's only formally tested on LTS releases.",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Hao-Ting Wang",
+        "affiliation": "UBC",
+        "orcid": "0000-0003-4078-2038"
+      }
+    ],
+    "keywords": [
+      "Nipoppy",
+      "pipeline_type:extraction",
+      "pipeline_name:giga_connectome",
+      "pipeline_version:0.6.0",
+      "schema_version:1.0"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/bids-apps/giga_connectome",
+        "relation": "isDerivedFrom",
+        "resource_type": "software",
+        "scheme": "url"
+      }
+    ],
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "communities": [
+      {
+        "id": "nipoppy"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "24184532"
+          }
+        }
+      ]
+    }
+  },
+  "title": "giga_connectome-0.6.0",
+  "updated": "2026-11-13T04:34:38.213556+00:00",
+  "recid": "24184533",
+  "revision": 4,
+  "files": [
+    {
+      "id": "a3f14917-435a-4292-8e2d-f55560a422a0",
+      "key": "config.json",
+      "size": 983,
+      "checksum": "md5:690689c51185f67a52430894b10be6c8",
+      "links": {
+        "self": "https://zenodo.org/api/records/24184533/files/config.json/content"
+      }
+    },
+    {
+      "id": "1d61e1ca-91f6-4c0f-a292-bc147333444c",
+      "key": "invocation.json",
+      "size": 471,
+      "checksum": "md5:5f46f2afa6ea8cbeb1bd682d1bc54b78",
+      "links": {
+        "self": "https://zenodo.org/api/records/24184533/files/invocation.json/content"
+      }
+    },
+    {
+      "id": "fc754a39-0f02-4df8-b32b-0ae33248dd0b",
+      "key": "zenodo.json",
+      "size": 545,
+      "checksum": "md5:cf7e05a19cba0ef4073de8e2dec9e71b",
+      "links": {
+        "self": "https://zenodo.org/api/records/24184533/files/zenodo.json/content"
+      }
+    },
+    {
+      "id": "3e5eaba9-de65-42f8-9e0f-9c1970994d6c",
+      "key": "descriptor.json",
+      "size": 6346,
+      "checksum": "md5:0c3b9fe75c9eca8ce1295763127ce147",
+      "links": {
+        "self": "https://zenodo.org/api/records/24184533/files/descriptor.json/content"
+      }
+    },
+    {
+      "id": "7ed001bf-4aef-46c8-bae0-f9a506c17103",
+      "key": "hpc.json",
+      "size": 138,
+      "checksum": "md5:35ac1ab989112afb8b802c15ce0724ec",
+      "links": {
+        "self": "https://zenodo.org/api/records/24184533/files/hpc.json/content"
+      }
+    }
+  ],
+  "owners": [
+    {
+      "id": "75011"
+    }
+  ],
+  "status": "published",
+  "state": "done",
+  "submitted": true
+}
