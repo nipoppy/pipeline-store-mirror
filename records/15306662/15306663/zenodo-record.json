@@ -1,0 +1,104 @@
+{
+  "created": "2025-04-29T21:27:59.192264+00:00",
+  "modified": "2025-04-29T21:27:59.488920+00:00",
+  "id": 15306663,
+  "conceptrecid": "15306662",
+  "doi": "10.5281/zenodo.15306663",
+  "conceptdoi": "10.5281/zenodo.15306662",
+  "doi_url": "https://doi.org/10.5281/zenodo.15306663",
+  "metadata": {
+    "title": "heudiconv-0.12.2",
+    "doi": "10.5281/zenodo.15306663",
+    "publication_date": "2025-04-29",
+    "description": "Nipoppy configuration files for heudiconv 0.12.2 pipeline",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Michelle Wang",
+        "affiliation": "McGill University",
+        "orcid": "0000-0002-3432-6899"
+      }
+    ],
+    "keywords": [
+      "Nipoppy",
+      "pipeline_type:bidsification",
+      "pipeline_name:heudiconv",
+      "pipeline_version:0.12.2",
+      "schema_version:1"
+    ],
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "communities": [
+      {
+        "id": "nipoppy"
+      },
+      {
+        "id": "neurodatascience"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": false,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "15306662"
+          }
+        }
+      ]
+    }
+  },
+  "title": "heudiconv-0.12.2",
+  "updated": "2025-04-29T21:27:59.488920+00:00",
+  "recid": "15306663",
+  "revision": 3,
+  "files": [
+    {
+      "id": "fa52c76c-cbd0-42b3-b90c-640fa6926e69",
+      "key": "invocation-prepare.json",
+      "size": 308,
+      "checksum": "md5:00f6dd814acad68c3fd51512e27beb59",
+      "links": {
+        "self": "https://zenodo.org/api/records/15306663/files/invocation-prepare.json/content"
+      }
+    },
+    {
+      "id": "e0f80551-ef98-4cc7-a29e-794ff611f0ec",
+      "key": "config.json",
+      "size": 1000,
+      "checksum": "md5:7ea897a9f9caf2fe45b55bf5549f3407",
+      "links": {
+        "self": "https://zenodo.org/api/records/15306663/files/config.json/content"
+      }
+    },
+    {
+      "id": "2bfc1bf6-8dd3-4b7a-b8a5-555688527fea",
+      "key": "descriptor.json",
+      "size": 10089,
+      "checksum": "md5:204866998a7c2ebfc1313161c617b2e8",
+      "links": {
+        "self": "https://zenodo.org/api/records/15306663/files/descriptor.json/content"
+      }
+    },
+    {
+      "id": "9237d841-c713-4f98-aa27-3155c2365fe8",
+      "key": "invocation-convert.json",
+      "size": 375,
+      "checksum": "md5:47a5f16e86a8218cb256909e41985e47",
+      "links": {
+        "self": "https://zenodo.org/api/records/15306663/files/invocation-convert.json/content"
+      }
+    }
+  ],
+  "owners": [
+    {
+      "id": "1168605"
+    }
+  ],
+  "status": "published",
+  "state": "done",
+  "submitted": true
+}
