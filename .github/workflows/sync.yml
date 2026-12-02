@@ -1,0 +1,89 @@
+# Mirror every version of every Nipoppy record on Zenodo into this repo.
+#
+# Reads Zenodo's public API without a token. Each new version is its own commit;
+# index and metadata updates go in one more commit. Commits made before a
+# failure are still pushed.
+#
+# Commits are made and pushed as the Nipoppy GitHub App. It must be installed on
+# this repo with Contents read and write, and the repo (or org) needs the
+# variable NIPOPPY_BOT_CLIENT_ID and the secret NIPOPPY_BOT_PRIVATE_KEY.
+name: sync
+
+on:
+  schedule:
+    - cron: "33 9 * * *"  # 09:33 UTC
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Download new versions of at most this many records. Default: all records."
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          # The push step passes the token explicitly; don't leave it in .git/config.
+          persist-credentials: false
+
+      - uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2  # v10.3.3
+        with:
+          python-version: "3.12"
+          activate-environment: true
+          enable-cache: false
+
+      - name: Install
+        run: uv sync --locked --no-dev
+
+      # Only used to look up the app's name
+      - name: Generate a read-only token
+        id: identity-token
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc  # v3.4.0
+        with:
+          client-id: ${{ vars.NIPOPPY_BOT_CLIENT_ID }}
+          private-key: ${{ secrets.NIPOPPY_BOT_PRIVATE_KEY }}
+          permission-contents: read
+
+      - name: Configure git
+        env:
+          GH_TOKEN: ${{ steps.identity-token.outputs.token }}
+          APP_SLUG: ${{ steps.identity-token.outputs.app-slug }}
+        run: |
+          user_id=$(gh api "/users/${APP_SLUG}[bot]" --jq .id)
+          git config user.name "${APP_SLUG}[bot]"
+          git config user.email "${user_id}+${APP_SLUG}[bot]@users.noreply.github.com"
+
+      - name: Sync
+        env:
+          LIMIT: ${{ inputs.limit }}
+        run: |
+          args=(--commit)
+          if [ -n "${LIMIT}" ]; then args+=(--limit "${LIMIT}"); fi
+          pipeline-store-mirror-sync . "${args[@]}"
+
+      - name: Generate a push token
+        id: push-token
+        if: ${{ !cancelled() }}
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc  # v3.4.0
+        with:
+          client-id: ${{ vars.NIPOPPY_BOT_CLIENT_ID }}
+          private-key: ${{ secrets.NIPOPPY_BOT_PRIVATE_KEY }}
+          permission-contents: write
+
+      - name: Push
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ steps.push-token.outputs.token }}
+        run: |
+          git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" \
+            "HEAD:${GITHUB_REF_NAME}"

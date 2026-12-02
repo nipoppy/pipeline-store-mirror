@@ -1,0 +1,43 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pipeline-store-mirror"
+version = "0.0.1"
+description = "Sync a read-only mirror of every Nipoppy pipeline record on Zenodo"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = [
+    "nipoppy-pipeline-tools",
+    "click",
+]
+
+[dependency-groups]
+test = ["pytest"]
+dev = ["prek", {include-group = "test"}]
+
+[project.scripts]
+pipeline-store-mirror-sync = "pipeline_store_mirror.cli:main"
+
+[tool.uv.sources]
+nipoppy-pipeline-tools = { git = "https://github.com/nipoppy/pipeline-tools", tag = "v0.1.0" }
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pipeline_store_mirror"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "D", "B"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "numpy"
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["D"]
+
+[tool.codespell]
+skip = ".venv,.git,*.sif"
