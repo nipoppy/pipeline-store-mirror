@@ -1,0 +1,95 @@
+{
+  "created": "2025-04-28T21:02:34.703139+00:00",
+  "modified": "2025-04-28T21:02:34.917184+00:00",
+  "id": 15299414,
+  "conceptrecid": "15299413",
+  "doi": "10.5281/zenodo.15299414",
+  "conceptdoi": "10.5281/zenodo.15299413",
+  "doi_url": "https://doi.org/10.5281/zenodo.15299414",
+  "metadata": {
+    "title": "xcp-d postprocessing pipeline",
+    "doi": "10.5281/zenodo.15299414",
+    "publication_date": "2025-04-28",
+    "description": "Config and Tracker files for running xcp-d",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Tan, Thomas",
+        "affiliation": null
+      }
+    ],
+    "keywords": [
+      "Nipoppy",
+      "pipeline_type:extraction",
+      "pipeline_name:xcp_d",
+      "pipeline_version:0.7.3",
+      "schema_version:1"
+    ],
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": false,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "15299413"
+          }
+        }
+      ]
+    }
+  },
+  "title": "xcp-d postprocessing pipeline",
+  "updated": "2025-04-28T21:02:34.917184+00:00",
+  "recid": "15299414",
+  "revision": 4,
+  "files": [
+    {
+      "id": "440c5aad-b3e4-4d4a-bdbf-6e30e8e3da32",
+      "key": "config.json",
+      "size": 919,
+      "checksum": "md5:c287176c722b55dca88a4ae3da250794",
+      "links": {
+        "self": "https://zenodo.org/api/records/15299414/files/config.json/content"
+      }
+    },
+    {
+      "id": "c0b7bbcd-13e1-48dd-a5da-40ec9599614b",
+      "key": "zenodo.json",
+      "size": 317,
+      "checksum": "md5:1d562c69bf5e79b4590eca45a442410c",
+      "links": {
+        "self": "https://zenodo.org/api/records/15299414/files/zenodo.json/content"
+      }
+    },
+    {
+      "id": "ac1bcc4d-3a46-4d6e-96b2-d9286fa5f220",
+      "key": "invocation.json",
+      "size": 522,
+      "checksum": "md5:30e8cbdcbf6323641383bb1c0575db42",
+      "links": {
+        "self": "https://zenodo.org/api/records/15299414/files/invocation.json/content"
+      }
+    },
+    {
+      "id": "4cb741c2-3337-4154-85f4-673c9578074a",
+      "key": "descriptor.json",
+      "size": 24225,
+      "checksum": "md5:6a2951754547d5f3986f01c16513c6f2",
+      "links": {
+        "self": "https://zenodo.org/api/records/15299414/files/descriptor.json/content"
+      }
+    }
+  ],
+  "owners": [
+    {
+      "id": "1310274"
+    }
+  ],
+  "status": "published",
+  "state": "done",
+  "submitted": true
+}
