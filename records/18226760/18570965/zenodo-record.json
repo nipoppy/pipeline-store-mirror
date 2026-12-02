@@ -1,0 +1,137 @@
+{
+  "created": "2026-02-09T23:38:38.711863+00:00",
+  "modified": "2026-02-09T23:38:39.136385+00:00",
+  "id": 18570965,
+  "conceptrecid": "18226760",
+  "doi": "10.5281/zenodo.18570965",
+  "conceptdoi": "10.5281/zenodo.18226760",
+  "doi_url": "https://doi.org/10.5281/zenodo.18570965",
+  "metadata": {
+    "title": "qsirecon-1.1.1",
+    "doi": "10.5281/zenodo.18570965",
+    "publication_date": "2026-02-09",
+    "description": "Nipoppy configuration files for qsirecon 1.1.1 pipeline",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Nikhil Bhagwat",
+        "affiliation": "McGill University",
+        "orcid": "0000-0001-6073-7141"
+      }
+    ],
+    "keywords": [
+      "Nipoppy",
+      "pipeline_type:processing",
+      "pipeline_name:qsirecon",
+      "pipeline_version:1.1.1",
+      "schema_version:1"
+    ],
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "communities": [
+      {
+        "id": "neurodatascience"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 2,
+          "is_last": false,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "18226760"
+          }
+        }
+      ]
+    }
+  },
+  "title": "qsirecon-1.1.1",
+  "updated": "2026-02-09T23:38:39.136385+00:00",
+  "recid": "18570965",
+  "revision": 4,
+  "files": [
+    {
+      "id": "075eadaf-f068-48a6-8be5-5145db5d849b",
+      "key": "dsi_studio_autotrack-tracker.json",
+      "size": 2440,
+      "checksum": "md5:cf3401b4d7ed180e6b691ffe7a913a97",
+      "links": {
+        "self": "https://zenodo.org/api/records/18570965/files/dsi_studio_autotrack-tracker.json/content"
+      }
+    },
+    {
+      "id": "e4f5abc7-0d79-482e-aeca-08bd18508fbc",
+      "key": "pybids_ignore.json",
+      "size": 3,
+      "checksum": "md5:58e0494c51d30eb3494f7c9198986bb9",
+      "links": {
+        "self": "https://zenodo.org/api/records/18570965/files/pybids_ignore.json/content"
+      }
+    },
+    {
+      "id": "90e11286-e3d7-4585-9a50-a428c2f3c108",
+      "key": "mrtrix_multishell_msmt_ACT-hsvs-tracker.json",
+      "size": 4038,
+      "checksum": "md5:2cd2e2f4277d22093525b52ff55362a5",
+      "links": {
+        "self": "https://zenodo.org/api/records/18570965/files/mrtrix_multishell_msmt_ACT-hsvs-tracker.json/content"
+      }
+    },
+    {
+      "id": "e5fcf484-0ff4-49e0-8a7f-ef26f4665441",
+      "key": "descriptor.json",
+      "size": 14425,
+      "checksum": "md5:b5520012b1151bc1ebef8737884112f6",
+      "links": {
+        "self": "https://zenodo.org/api/records/18570965/files/descriptor.json/content"
+      }
+    },
+    {
+      "id": "ea326083-9b15-48bd-9202-e71a7f17203c",
+      "key": "dsi_studio_autotrack-invocation.json",
+      "size": 807,
+      "checksum": "md5:d6e8df7b46d01b63823250c69833cf9c",
+      "links": {
+        "self": "https://zenodo.org/api/records/18570965/files/dsi_studio_autotrack-invocation.json/content"
+      }
+    },
+    {
+      "id": "fc1bb615-cabb-4723-b60b-fa8a3536c678",
+      "key": "mrtrix_multishell_msmt_ACT-hsvs-invocation.json",
+      "size": 818,
+      "checksum": "md5:31d81ba2c07b155600ff46c7a8c965d0",
+      "links": {
+        "self": "https://zenodo.org/api/records/18570965/files/mrtrix_multishell_msmt_ACT-hsvs-invocation.json/content"
+      }
+    },
+    {
+      "id": "8048574e-b2a2-4f23-957e-baf07324cf1e",
+      "key": "config.json",
+      "size": 1671,
+      "checksum": "md5:730d253da81211cdde59ebf074bf6c69",
+      "links": {
+        "self": "https://zenodo.org/api/records/18570965/files/config.json/content"
+      }
+    },
+    {
+      "id": "f56a0a6f-9323-4d6f-963b-4c92c7c47677",
+      "key": "hpc.json",
+      "size": 140,
+      "checksum": "md5:4d8953f8fba02ac5c8014a942f15d195",
+      "links": {
+        "self": "https://zenodo.org/api/records/18570965/files/hpc.json/content"
+      }
+    }
+  ],
+  "owners": [
+    {
+      "id": "542740"
+    }
+  ],
+  "status": "published",
+  "state": "done",
+  "submitted": true
+}
