@@ -1,0 +1,30 @@
+{
+    "bids_dir": "[[NIPOPPY_DPATH_BIDS]]",
+    "output_dir": "[[NIPOPPY_DPATH_PIPELINE_OUTPUT]]",
+    "analysis_level": "participant",
+    "skip_bids_validation": true,
+    "participant_label": [
+        "[[NIPOPPY_PARTICIPANT_ID]]"
+    ],
+    "bids_database_dir": "[[NIPOPPY_DPATH_PIPELINE_BIDS_DB]]",
+    "nprocs": "8",
+    "omp_nthreads": "4",
+    "mem": "4G",
+    "_random_seed":0,
+    "ignore":["slicetiming"],
+    "anat_only": false,
+    "level": "minimal",
+    "output_spaces": [
+        "MNI152NLin2009cAsym:res-2",
+        "fsnative",
+        "fsaverage:den-10k"
+    ],
+    "project_goodvoxels": true,
+    "use_syn_sdc":"warn",
+    "fs_license_file": "[[FREESURFER_LICENSE_FILE]]",
+    "fs_subjects_dir": "[[NIPOPPY_DPATH_DERIVATIVES]]/freesurfer/6.0.1/output/",
+    "verbose_count": "-v",
+    "work_dir": "/work",
+    "stop_on_first_crash":true,
+    "notrack":true
+}

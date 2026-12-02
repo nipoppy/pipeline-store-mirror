@@ -1,0 +1,158 @@
+{
+  "created": "2025-09-09T16:19:58.455090+00:00",
+  "modified": "2025-09-09T16:19:59.245728+00:00",
+  "id": 17087258,
+  "conceptrecid": "17087257",
+  "doi": "10.5281/zenodo.17087258",
+  "conceptdoi": "10.5281/zenodo.17087257",
+  "doi_url": "https://doi.org/10.5281/zenodo.17087258",
+  "metadata": {
+    "title": "fmriprep-25.0.0",
+    "doi": "10.5281/zenodo.17087258",
+    "publication_date": "2025-09-09",
+    "description": "Nipoppy configuration files for fmriprep 25.0.0 pipeline",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Jiaxin (Cindy) Tu",
+        "affiliation": null
+      }
+    ],
+    "keywords": [
+      "Nipoppy",
+      "pipeline_type:processing",
+      "pipeline_name:fmriprep",
+      "pipeline_version:25.0.0",
+      "schema_version:1"
+    ],
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "17087257"
+          }
+        }
+      ]
+    }
+  },
+  "title": "fmriprep-25.0.0",
+  "updated": "2025-09-09T16:19:59.245728+00:00",
+  "recid": "17087258",
+  "revision": 4,
+  "files": [
+    {
+      "id": "e41ec773-9ecc-4f9f-bcc3-ca7db60ba872",
+      "key": "tracker-minimal.json",
+      "size": 262,
+      "checksum": "md5:855b03b4523fbb50c7fa229a12dbaf41",
+      "links": {
+        "self": "https://zenodo.org/api/records/17087258/files/tracker-minimal.json/content"
+      }
+    },
+    {
+      "id": "6256a35d-0706-44ca-949a-35e3413c41e4",
+      "key": "invocation-minimal.json",
+      "size": 878,
+      "checksum": "md5:8b15364e5c265af62bb674c4f187aacd",
+      "links": {
+        "self": "https://zenodo.org/api/records/17087258/files/invocation-minimal.json/content"
+      }
+    },
+    {
+      "id": "1d559188-4ca2-4896-a4b2-a1a3a8bb767f",
+      "key": "tracker-full.json",
+      "size": 2186,
+      "checksum": "md5:675d90725ca71a24806a2480f342166d",
+      "links": {
+        "self": "https://zenodo.org/api/records/17087258/files/tracker-full.json/content"
+      }
+    },
+    {
+      "id": "96638c64-dfb8-4871-a192-0c62bedca818",
+      "key": "invocation-full.json",
+      "size": 852,
+      "checksum": "md5:2ed21f4d3fc272574a3416a838eddee7",
+      "links": {
+        "self": "https://zenodo.org/api/records/17087258/files/invocation-full.json/content"
+      }
+    },
+    {
+      "id": "61dfab54-e3f8-41ab-99b6-acc7b8785735",
+      "key": "hpc.json",
+      "size": 140,
+      "checksum": "md5:4e4fb8fc94333394c824f1e3adab1277",
+      "links": {
+        "self": "https://zenodo.org/api/records/17087258/files/hpc.json/content"
+      }
+    },
+    {
+      "id": "749e67e9-308e-4379-a6c0-7d4894044d10",
+      "key": "invocation-resampling.json",
+      "size": 907,
+      "checksum": "md5:785822314c2ce18041900f0b2efa5d68",
+      "links": {
+        "self": "https://zenodo.org/api/records/17087258/files/invocation-resampling.json/content"
+      }
+    },
+    {
+      "id": "605940ac-f462-4d9f-a6f6-42ec0421bb09",
+      "key": "tracker-anat-only.json",
+      "size": 1389,
+      "checksum": "md5:c6447117b48c2103397e07d0ec0a4784",
+      "links": {
+        "self": "https://zenodo.org/api/records/17087258/files/tracker-anat-only.json/content"
+      }
+    },
+    {
+      "id": "89d206c5-f721-4683-ad2e-8b6a6856ca8f",
+      "key": "tracker-resampling.json",
+      "size": 262,
+      "checksum": "md5:855b03b4523fbb50c7fa229a12dbaf41",
+      "links": {
+        "self": "https://zenodo.org/api/records/17087258/files/tracker-resampling.json/content"
+      }
+    },
+    {
+      "id": "d985167d-0380-4373-83d7-7e7e7ceb2b40",
+      "key": "README.md",
+      "size": 99,
+      "checksum": "md5:25279c029af8714e6fb5d582720ce6fa",
+      "links": {
+        "self": "https://zenodo.org/api/records/17087258/files/README.md/content"
+      }
+    },
+    {
+      "id": "2a27c5b8-b3ba-45cd-b65d-ead6781e4148",
+      "key": "config.json",
+      "size": 1733,
+      "checksum": "md5:ff26d61144159d697a63d7069ef74952",
+      "links": {
+        "self": "https://zenodo.org/api/records/17087258/files/config.json/content"
+      }
+    },
+    {
+      "id": "6fde6056-55f8-4739-bbd2-6d56778eba9d",
+      "key": "descriptor.json",
+      "size": 30482,
+      "checksum": "md5:118f020eac160aac23cb0a8292b5a42a",
+      "links": {
+        "self": "https://zenodo.org/api/records/17087258/files/descriptor.json/content"
+      }
+    }
+  ],
+  "owners": [
+    {
+      "id": "1173626"
+    }
+  ],
+  "status": "published",
+  "state": "done",
+  "submitted": true
+}
