@@ -1,0 +1,18 @@
+version: 2
+updates:
+  # Includes pipeline-tools, a git dependency pinned to a tag.
+  - package-ecosystem: uv
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+      # Our own releases don't need to wait.
+      exclude: ["nipoppy-pipeline-tools"]
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
