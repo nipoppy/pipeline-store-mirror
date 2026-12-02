@@ -1,0 +1,8 @@
+{
+  "nipoppy_dataset_root": "[[NIPOPPY_DPATH_ROOT]]",
+  "participant_label": "[[NIPOPPY_BIDS_PARTICIPANT_ID]]",
+  "session_id": "[[NIPOPPY_BIDS_SESSION_ID]]",
+  "freesurfer_version": "7.3.2",
+  "license_file": "[[FREESURFER_LICENSE_FILE]]",
+  "t1_image_path": "" 
+}

@@ -1,0 +1,130 @@
+{
+  "created": "2025-08-06T11:52:51.514852+00:00",
+  "modified": "2025-08-07T14:49:35.881996+00:00",
+  "id": 15877956,
+  "conceptrecid": "15600882",
+  "doi": "10.5281/zenodo.15877956",
+  "conceptdoi": "10.5281/zenodo.15600882",
+  "doi_url": "https://doi.org/10.5281/zenodo.15877956",
+  "metadata": {
+    "title": "freesurfer_subseg-1.0",
+    "doi": "10.5281/zenodo.15877956",
+    "publication_date": "2025-08",
+    "description": "<p>This pipeline performs subsegmentations of key subcortical structures (thalamus, hippocampus, brainstem, hypothalamus, amygdala) using FreeSurfer 7 functionalities, and additionally runs SAMSEG to obtain a more accurate estimation of intracranial volume (ICV). It requires preprocessed FreeSurfer recon-all outputs. The subsegmentation and SAMSEG results are integrated into the subject&rsquo;s freesurfer output directories. The pipeline detects T1-weighted images in the BIDS anat folder, with an option to manually specify the T1 image if multiple are present.</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "van Heese, Eva",
+        "affiliation": "Amsterdam University Medical Centers",
+        "orcid": "0000-0002-1954-5014"
+      },
+      {
+        "name": "d'Angremont, Emile",
+        "affiliation": "Amsterdam University Medical Centers",
+        "orcid": "0000-0002-5468-8811"
+      }
+    ],
+    "contributors": [
+      {
+        "name": "Bhagwat, Nikhil",
+        "affiliation": "McGill University",
+        "type": "Supervisor",
+        "orcid": "0000-0001-6073-7141"
+      },
+      {
+        "name": "Wang, Michelle",
+        "affiliation": "McGill University",
+        "type": "Supervisor",
+        "orcid": "0000-0002-3432-6899"
+      }
+    ],
+    "keywords": [
+      "Nipoppy",
+      "pipeline_type:processing",
+      "pipeline_name:freesurfer_subseg",
+      "pipeline_version:1.0",
+      "schema_version:1"
+    ],
+    "dates": [
+      {
+        "type": "updated",
+        "description": "Version 1.0 of the ENIGMA-PD freesurfer_subseg container"
+      }
+    ],
+    "version": "1.0",
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "communities": [
+      {
+        "id": "enigma-pd"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 1,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "15600882"
+          }
+        }
+      ]
+    }
+  },
+  "title": "freesurfer_subseg-1.0",
+  "updated": "2025-08-07T14:49:35.881996+00:00",
+  "recid": "15877956",
+  "revision": 6,
+  "files": [
+    {
+      "id": "320bdf41-288f-4d64-90f2-98ceda1d559d",
+      "key": "invocation.json",
+      "size": 266,
+      "checksum": "md5:e81d30d4bb4f8ed2f389f45c294bf7fe",
+      "links": {
+        "self": "https://zenodo.org/api/records/15877956/files/invocation.json/content"
+      }
+    },
+    {
+      "id": "37125269-2654-4f3a-9e14-daa0055067f9",
+      "key": "descriptor.json",
+      "size": 2453,
+      "checksum": "md5:aed6f5d95dd3798cb88c3e6b85d389f0",
+      "links": {
+        "self": "https://zenodo.org/api/records/15877956/files/descriptor.json/content"
+      }
+    },
+    {
+      "id": "7d29af63-cafc-42ec-b0d6-09b781512656",
+      "key": "tracker_config.json",
+      "size": 1600,
+      "checksum": "md5:f5f8470ea5c76cf6c97ea0a7fc853c11",
+      "links": {
+        "self": "https://zenodo.org/api/records/15877956/files/tracker_config.json/content"
+      }
+    },
+    {
+      "id": "285d030f-ac00-451a-b850-303283ea383c",
+      "key": "config.json",
+      "size": 884,
+      "checksum": "md5:a77b126b666094ab666373042b536879",
+      "links": {
+        "self": "https://zenodo.org/api/records/15877956/files/config.json/content"
+      }
+    }
+  ],
+  "owners": [
+    {
+      "id": "1320308"
+    }
+  ],
+  "status": "published",
+  "state": "done",
+  "submitted": true
+}

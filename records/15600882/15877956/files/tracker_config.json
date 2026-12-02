@@ -1,0 +1,19 @@
+{
+    "PATHS": [
+        "[[NIPOPPY_BIDS_SESSION_ID]]/[[NIPOPPY_BIDS_PARTICIPANT_ID]]/mri/lh.amygNucVolumes-T1.v22.txt",
+        "[[NIPOPPY_BIDS_SESSION_ID]]/[[NIPOPPY_BIDS_PARTICIPANT_ID]]/mri/rh.amygNucVolumes-T1.v22.txt",
+        "[[NIPOPPY_BIDS_SESSION_ID]]/[[NIPOPPY_BIDS_PARTICIPANT_ID]]/mri/lh.hippoSfVolumes-T1.v22.txt",
+        "[[NIPOPPY_BIDS_SESSION_ID]]/[[NIPOPPY_BIDS_PARTICIPANT_ID]]/mri/rh.hippoSfVolumes-T1.v22.txt",
+        "[[NIPOPPY_BIDS_SESSION_ID]]/[[NIPOPPY_BIDS_PARTICIPANT_ID]]/mri/ThalamicNuclei.v13.T1.volumes.txt",
+        "[[NIPOPPY_BIDS_SESSION_ID]]/[[NIPOPPY_BIDS_PARTICIPANT_ID]]/stats/brainstem.v13.stats",
+        "[[NIPOPPY_BIDS_SESSION_ID]]/[[NIPOPPY_BIDS_PARTICIPANT_ID]]/stats/hypothalamic_subunits_volumes.v1.stats",
+        "[[NIPOPPY_BIDS_SESSION_ID]]/[[NIPOPPY_BIDS_PARTICIPANT_ID]]/stats/amygdalar-nuclei.lh.T1.v22.stats",
+        "[[NIPOPPY_BIDS_SESSION_ID]]/[[NIPOPPY_BIDS_PARTICIPANT_ID]]/stats/amygdalar-nuclei.rh.T1.v22.stats",
+        "[[NIPOPPY_BIDS_SESSION_ID]]/[[NIPOPPY_BIDS_PARTICIPANT_ID]]/stats/hipposubfields.lh.T1.v22.stats",
+        "[[NIPOPPY_BIDS_SESSION_ID]]/[[NIPOPPY_BIDS_PARTICIPANT_ID]]/stats/hipposubfields.rh.T1.v22.stats",
+        "[[NIPOPPY_BIDS_SESSION_ID]]/[[NIPOPPY_BIDS_PARTICIPANT_ID]]/stats/thalamic-nuclei.lh.v13.T1.stats",
+        "[[NIPOPPY_BIDS_SESSION_ID]]/[[NIPOPPY_BIDS_PARTICIPANT_ID]]/stats/thalamic-nuclei.rh.v13.T1.stats",
+        "[[NIPOPPY_BIDS_SESSION_ID]]/[[NIPOPPY_BIDS_PARTICIPANT_ID]]/samseg/sbtiv.stats"
+    ],
+    "PARTICIPANT_SESSION_DIR": "[[NIPOPPY_BIDS_SESSION_ID]]/[[NIPOPPY_BIDS_PARTICIPANT_ID]]"
+}

@@ -1,0 +1,65 @@
+{
+    "name": "freesurfer_subseg",
+    "description": "FreeSurfer subsegmentations of the thalamus, amygdala, hippocampus, brainstem, hypothalamus",
+    "tool-version": "1.0.0",
+    "schema-version": "0.5",
+    "command-line": "[[NIPOPPY_CONTAINER_COMMAND]] [[NIPOPPY_FPATH_CONTAINER]] [NIPOPPY_DATASET_ROOT] [PARTICIPANT_LABEL] [SESSION_ID] [FREESURFER_VERSION] [FS_LICENSE_FILE] [T1_IMAGE]",
+    "inputs": [
+        {
+            "name": "nipoppy_dataset_root",
+            "id": "nipoppy_dataset_root",
+            "description": "Path to the root of the Nipoppy dataset",
+            "type": "String",
+            "optional": false,
+            "value-key": "[NIPOPPY_DATASET_ROOT]"
+        },
+        {
+            "name": "participant_label",
+            "id": "participant_label",
+            "description": "Participant identifier, without the sub- prefix (e.g. 001)",
+            "type": "String",
+            "optional": false,
+            "value-key": "[PARTICIPANT_LABEL]"
+        },
+        {
+            "name": "session_id",
+            "id": "session_id",
+            "description": "Session identifier, without the ses- prefix (e.g. T0)",
+            "type": "String",
+            "optional": false,
+            "value-key": "[SESSION_ID]"
+        },
+        {
+            "name": "freesurfer_version",
+            "id": "freesurfer_version",
+            "description": "Version of FreeSurfer used for processing (e.g. 7.3.2)",
+            "type": "String",
+            "optional": false,
+            "value-key": "[FREESURFER_VERSION]"
+        },
+        {
+            "name": "license_file",
+            "id": "license_file",
+            "description": "Path to FreeSurfer license.txt file",
+            "type": "File",
+            "optional": false,
+            "value-key": "[FS_LICENSE_FILE]"
+        },
+        {
+            "name": "t1_image_path",
+            "id": "t1_image_path",
+            "description": "The T1w image is automatically detected if the dataset follows the nipoppy dataset structure. If multiple T1w images are present, specify the desired T1w image filename (including extension, no path) as this optional 6th argument.",
+            "type": "File",
+            "optional": true,
+            "value-key": "[T1_IMAGE]"
+        }
+    ],
+    "tags": {
+        "nipoppy-type": "processing"
+    },
+    "suggested-resources": {
+        "cpu-cores": 1,
+        "ram": 24,
+        "walltime-estimate": 120
+    }
+}
