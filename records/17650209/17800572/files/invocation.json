@@ -1,0 +1,7 @@
+{
+    "script_path": "[[NIPOPPY_DPATH_PIPELINES]]/extraction/fs_subseg_stats-0.2/fs_subseg_stats.py",
+    "input_dir_path": "[[NIPOPPY_DPATH_PIPELINE_OUTPUT]]",
+    "output_dir_path": "[[NIPOPPY_DPATH_PIPELINE_IDP]]/fs_subseg_stats-0.2",
+    "mode": "multi",
+    "with_icv": true
+}

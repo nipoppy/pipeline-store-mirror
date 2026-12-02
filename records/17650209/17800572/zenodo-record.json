@@ -1,0 +1,109 @@
+{
+  "created": "2025-12-03T10:24:00.104050+00:00",
+  "modified": "2025-12-03T10:24:00.593507+00:00",
+  "id": 17800572,
+  "conceptrecid": "17650209",
+  "doi": "10.5281/zenodo.17800572",
+  "conceptdoi": "10.5281/zenodo.17650209",
+  "doi_url": "https://doi.org/10.5281/zenodo.17800572",
+  "metadata": {
+    "title": "fs_subseg_stats-0.2",
+    "doi": "10.5281/zenodo.17800572",
+    "publication_date": "2025-12-03",
+    "description": "<div>Nipoppy configuration files for fs_subseg_stats 0.2 pipeline. Can be used for extraction of outputs of the freesurfer_subseg container.</div>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "d'Angremont, Emile",
+        "affiliation": "Amsterdam UMC Location Vrije Universiteit Amsterdam",
+        "orcid": "0000-0002-5468-8811"
+      },
+      {
+        "name": "Wang, Michelle",
+        "affiliation": "McGill University",
+        "orcid": "0000-0002-3432-6899"
+      }
+    ],
+    "keywords": [
+      "Nipoppy",
+      "pipeline_type:extraction",
+      "pipeline_name:fs_subseg_stats",
+      "schema_version:1",
+      "pipeline_version:0.2"
+    ],
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "communities": [
+      {
+        "id": "enigma-pd"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 2,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "17650209"
+          }
+        }
+      ]
+    }
+  },
+  "title": "fs_subseg_stats-0.2",
+  "updated": "2025-12-03T10:24:00.593507+00:00",
+  "recid": "17800572",
+  "revision": 4,
+  "files": [
+    {
+      "id": "bba7a886-80ce-412b-9287-f0e0b8d49ccc",
+      "key": "fs_subseg_stats.py",
+      "size": 13576,
+      "checksum": "md5:76ca4dbc26700fb464e7cb29c59c06ad",
+      "links": {
+        "self": "https://zenodo.org/api/records/17800572/files/fs_subseg_stats.py/content"
+      }
+    },
+    {
+      "id": "34ed2838-e43f-4de3-ad7b-8f8521b66ae6",
+      "key": "invocation.json",
+      "size": 282,
+      "checksum": "md5:86da6ee5670f17e53915f14ca15d0f0b",
+      "links": {
+        "self": "https://zenodo.org/api/records/17800572/files/invocation.json/content"
+      }
+    },
+    {
+      "id": "688e2412-0170-424f-8029-1fd3f9d3c29c",
+      "key": "config.json",
+      "size": 640,
+      "checksum": "md5:0011ba9129772cbdee51e36e381709d5",
+      "links": {
+        "self": "https://zenodo.org/api/records/17800572/files/config.json/content"
+      }
+    },
+    {
+      "id": "247f02e5-4fa8-4192-a4a9-e8838e303a70",
+      "key": "descriptor.json",
+      "size": 3886,
+      "checksum": "md5:02846d970c792b8ac711457570e71603",
+      "links": {
+        "self": "https://zenodo.org/api/records/17800572/files/descriptor.json/content"
+      }
+    }
+  ],
+  "owners": [
+    {
+      "id": "1321056"
+    }
+  ],
+  "status": "published",
+  "state": "done",
+  "submitted": true
+}
