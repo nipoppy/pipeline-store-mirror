@@ -1,0 +1,57 @@
+{
+    "name": "clinica_linear",
+    "description": "Affine registration of FLAIR images to the MNI standard space",
+    "tool-version": "v0.11.3",
+    "schema-version": "0.5",
+    "command-line": "clinica run flair-linear [BIDS_DIR] [CAPS_DIR] [RANDOM SEED] [UNCROPPED IMAGE] [USE ANTSPY]",
+    "container-image": {
+        "image": "alicejoubert/clinica_linear:v0.11.3",
+        "index": "docker://",
+        "type": "docker"
+    },
+    "inputs": [
+        {
+            "name": "bids_dir",
+            "id": "bids_dir",
+            "description":"Path to the BIDS folder.", 
+            "type": "String",
+            "optional": false,
+            "value-key": "[BIDS_DIR]"
+        },
+
+        {
+            "name": "caps_dir",
+            "id": "caps_dir",
+            "description":"Path to the CAPS folder.", 
+            "type": "String",
+            "optional": false,
+            "value-key": "[CAPS_DIR]"
+        },
+
+         {
+            "name": "random_seed",
+            "id": "random_seed",
+            "type": "Number",
+            "optional": true,
+            "command-line-flag": "--random_seed",
+            "value-key": "[RANDOM SEED]"
+        },
+        {
+            "name": "uncropped_image",
+            "id": "uncropped_image",
+            "type": "Flag",
+            "optional": true,
+            "command-line-flag":"--uncropped_image",
+            "value-key": "[UNCROPPED IMAGE]"
+        },
+        {
+            "name": "use_antspy",
+            "id": "use_antspy",
+            "type": "Flag",
+            "optional": true,
+            "command-line-flag": "--use-antspy",
+            "value-key": "[USE ANTSPY]"
+        }
+    ],
+    "tags": {}
+}

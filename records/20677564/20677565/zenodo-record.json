@@ -1,0 +1,113 @@
+{
+  "created": "2026-06-13T09:26:19.748057+00:00",
+  "modified": "2026-06-13T09:26:20.052876+00:00",
+  "id": 20677565,
+  "conceptrecid": "20677564",
+  "doi": "10.5281/zenodo.20677565",
+  "conceptdoi": "10.5281/zenodo.20677564",
+  "doi_url": "https://doi.org/10.5281/zenodo.20677565",
+  "metadata": {
+    "title": "clinica_linear-v0.11.3",
+    "doi": "10.5281/zenodo.20677565",
+    "publication_date": "2026-06-13",
+    "description": "Nipoppy configuration files for clinica_linear v0.11.3 pipeline",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Melvin Selim Atay",
+        "affiliation": null
+      }
+    ],
+    "keywords": [
+      "Nipoppy",
+      "pipeline_type:processing",
+      "pipeline_name:clinica_linear",
+      "pipeline_version:v0.11.3",
+      "schema_version:1"
+    ],
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "20677564"
+          }
+        }
+      ]
+    }
+  },
+  "title": "clinica_linear-v0.11.3",
+  "updated": "2026-06-13T09:26:20.052876+00:00",
+  "recid": "20677565",
+  "revision": 4,
+  "files": [
+    {
+      "id": "4451afb1-0b92-478a-9580-6444732ad196",
+      "key": "tracker.json",
+      "size": 251,
+      "checksum": "md5:867712c82a0ada493ee4b11c4876757a",
+      "links": {
+        "self": "https://zenodo.org/api/records/20677565/files/tracker.json/content"
+      }
+    },
+    {
+      "id": "7ba0a02b-fe5c-4308-beb5-305476d61e6a",
+      "key": "config_apt.json",
+      "size": 980,
+      "checksum": "md5:b3dda1f9ea69cc9db9e59317e7cb294d",
+      "links": {
+        "self": "https://zenodo.org/api/records/20677565/files/config_apt.json/content"
+      }
+    },
+    {
+      "id": "2c7048bd-67bc-4d2e-be0d-8649984fcfb6",
+      "key": "config.json",
+      "size": 992,
+      "checksum": "md5:25e65f6b39cdf2aadce97cdc44b64c5b",
+      "links": {
+        "self": "https://zenodo.org/api/records/20677565/files/config.json/content"
+      }
+    },
+    {
+      "id": "c2651b85-3996-4b87-a72a-c9d8325dff98",
+      "key": "hpc.json",
+      "size": 139,
+      "checksum": "md5:dc1c3526a8b9fea0c7f4c25fad9a2b9d",
+      "links": {
+        "self": "https://zenodo.org/api/records/20677565/files/hpc.json/content"
+      }
+    },
+    {
+      "id": "b2709ce1-7cec-4987-adff-b515099db6d9",
+      "key": "descriptor.json",
+      "size": 1676,
+      "checksum": "md5:42bed1040e990cdf3709882d649882f6",
+      "links": {
+        "self": "https://zenodo.org/api/records/20677565/files/descriptor.json/content"
+      }
+    },
+    {
+      "id": "6be02baf-dda2-4fa9-80ec-b3c3743bf261",
+      "key": "invocation.json",
+      "size": 52,
+      "checksum": "md5:fd001927f1712b8e78a1612dd1db1854",
+      "links": {
+        "self": "https://zenodo.org/api/records/20677565/files/invocation.json/content"
+      }
+    }
+  ],
+  "owners": [
+    {
+      "id": "73695"
+    }
+  ],
+  "status": "published",
+  "state": "done",
+  "submitted": true
+}

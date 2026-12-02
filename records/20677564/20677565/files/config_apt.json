@@ -1,0 +1,33 @@
+{
+    "NAME": "clinica_linear",
+    "VERSION": "v0.11.3",
+    "CONTAINER_INFO": {
+        "FILE": "[[NIPOPPY_DPATH_CONTAINERS]]/[[PIPELINE_NAME]]_[[PIPELINE_VERSION]].sif",
+        "URI": "docker://alicejoubert/[[PIPELINE_NAME]]:[[PIPELINE_VERSION]]"
+    },
+    "CONTAINER_CONFIG": {
+        "ENV_VARS": {
+        },
+        "ARGS": [
+            "--bind",
+            "[[NIPOPPY_DPATH_BIDS]]/[[BIDS_DIRECTORY]]",
+            "--bind",
+            "[[NIPOPPY_DPATH_BIDS]]/[[CAPS_DIRECTORY]]"
+
+        ]
+    },
+    "STEPS": [
+        {
+            "INVOCATION_FILE": "invocation.json",
+            "DESCRIPTOR_FILE": "descriptor.json",
+            "HPC_CONFIG_FILE": "hpc.json",
+            "TRACKER_CONFIG_FILE": "tracker.json"
+        }
+    ],
+    "VARIABLES": {
+        "BIDS_DIRECTORY":"BIDSified input data directory",
+        "CAPS_DIRECTORY":"Flair linear processed data output directory in CAPS format"
+    },
+    "PIPELINE_TYPE": "processing",
+    "SCHEMA_VERSION": "1"
+}
