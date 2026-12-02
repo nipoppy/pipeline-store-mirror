@@ -1,0 +1,146 @@
+{
+  "created": "2026-08-24T20:01:41.688380+00:00",
+  "modified": "2026-08-24T20:01:42.005683+00:00",
+  "id": 22086573,
+  "conceptrecid": "22001606",
+  "doi": "10.5281/zenodo.22086573",
+  "conceptdoi": "10.5281/zenodo.22001606",
+  "doi_url": "https://doi.org/10.5281/zenodo.22086573",
+  "metadata": {
+    "title": "qsiprep-1.1.1",
+    "doi": "10.5281/zenodo.22086573",
+    "publication_date": "2026-08-24",
+    "description": "Nipoppy configuration files for qsiprep 1.1.1 pipeline",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Nikhil Bhagwat",
+        "affiliation": "McGill University",
+        "orcid": "0000-0001-6073-7141"
+      }
+    ],
+    "keywords": [
+      "Nipoppy",
+      "pipeline_type:processing",
+      "pipeline_name:qsiprep",
+      "pipeline_version:1.1.1",
+      "schema_version:1.0"
+    ],
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "communities": [
+      {
+        "id": "neurodatascience"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 1,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "22001606"
+          }
+        }
+      ]
+    }
+  },
+  "title": "qsiprep-1.1.1",
+  "updated": "2026-08-24T20:01:42.005683+00:00",
+  "recid": "22086573",
+  "revision": 4,
+  "files": [
+    {
+      "id": "068fa465-f581-42f0-922b-97edfa2a9ddc",
+      "key": "pybids_ignore.json",
+      "size": 3,
+      "checksum": "md5:58e0494c51d30eb3494f7c9198986bb9",
+      "links": {
+        "self": "https://zenodo.org/api/records/22086573/files/pybids_ignore.json/content"
+      }
+    },
+    {
+      "id": "085d41cb-58f5-4a48-8e35-07fcd1620dbc",
+      "key": "eddy_params.json",
+      "size": 408,
+      "checksum": "md5:44b70d29d91f7b356a31ebaafce494f3",
+      "links": {
+        "self": "https://zenodo.org/api/records/22086573/files/eddy_params.json/content"
+      }
+    },
+    {
+      "id": "f2029075-31a3-4c58-b60d-c9b1d25c4773",
+      "key": "invocation_gpu.json",
+      "size": 796,
+      "checksum": "md5:e1ceff6d67baeb4b635b140a9d9e03c3",
+      "links": {
+        "self": "https://zenodo.org/api/records/22086573/files/invocation_gpu.json/content"
+      }
+    },
+    {
+      "id": "56dd94fc-68b8-451c-9a79-2c2f23ad6e70",
+      "key": "invocation.json",
+      "size": 704,
+      "checksum": "md5:ca7f58ffced499bdcb8c57e504018693",
+      "links": {
+        "self": "https://zenodo.org/api/records/22086573/files/invocation.json/content"
+      }
+    },
+    {
+      "id": "03dc7c95-aa5d-4f78-bae8-0b137fdc712e",
+      "key": "bids_filter.json",
+      "size": 3,
+      "checksum": "md5:8a80554c91d9fca8acb82f023de02f11",
+      "links": {
+        "self": "https://zenodo.org/api/records/22086573/files/bids_filter.json/content"
+      }
+    },
+    {
+      "id": "efa9e9c9-b033-48b7-baf9-a056cd492980",
+      "key": "config.json",
+      "size": 1041,
+      "checksum": "md5:f512dc29053cfe958bafd0fdfdf850c2",
+      "links": {
+        "self": "https://zenodo.org/api/records/22086573/files/config.json/content"
+      }
+    },
+    {
+      "id": "e21447b7-fe05-4b8f-8e4a-4fb2cfb5ab27",
+      "key": "descriptor.json",
+      "size": 25646,
+      "checksum": "md5:2bf0e917466329396d7e65c30c239456",
+      "links": {
+        "self": "https://zenodo.org/api/records/22086573/files/descriptor.json/content"
+      }
+    },
+    {
+      "id": "e0f00349-f190-4c46-bcf2-09f79543c7c5",
+      "key": "hpc.json",
+      "size": 139,
+      "checksum": "md5:e029963ae4d2e2cc9a6934cab89033fe",
+      "links": {
+        "self": "https://zenodo.org/api/records/22086573/files/hpc.json/content"
+      }
+    },
+    {
+      "id": "3eef6ea5-2e27-438a-9e3f-a3a29aeeb2d6",
+      "key": "tracker.json",
+      "size": 1984,
+      "checksum": "md5:a7a3d757ef41725dcdfd0c832b33e61d",
+      "links": {
+        "self": "https://zenodo.org/api/records/22086573/files/tracker.json/content"
+      }
+    }
+  ],
+  "owners": [
+    {
+      "id": "542740"
+    }
+  ],
+  "status": "published",
+  "state": "done",
+  "submitted": true
+}
