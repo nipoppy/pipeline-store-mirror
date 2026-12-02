@@ -1,0 +1,2256 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-02T18:50:09+00:00",
+  "concepts": [
+    {
+      "concept_id": "15271391",
+      "latest_record_id": "15271392",
+      "pipeline_type": "processing",
+      "pipeline_name": "fmriprep_ciftify",
+      "pipeline_version": "2.3.3",
+      "config_schema_version": "1",
+      "in_nipoppy_community": false,
+      "path": "records/15271391/15271392/files",
+      "files": [
+        {
+          "key": "config.json",
+          "size": 977,
+          "md5": "8ef1eda8fb03e87dbabfdcd7d9f75db9"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 17359,
+          "md5": "8b6a5d28285d16d797443ace4a032e7f"
+        },
+        {
+          "key": "invocation.json",
+          "size": 232,
+          "md5": "0f9758157180b837e9cd1f8ce6be7847"
+        },
+        {
+          "key": "tracker.json",
+          "size": 941,
+          "md5": "451efef3b4df2e003773d2f6a8a84767"
+        },
+        {
+          "key": "zenodo.json",
+          "size": 318,
+          "md5": "8c1a2bea67906157d7a9a2972baf9150"
+        }
+      ],
+      "record_ids": [
+        "15271392"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "15299413",
+      "latest_record_id": "15299437",
+      "pipeline_type": "extraction",
+      "pipeline_name": "xcp_d",
+      "pipeline_version": "0.7.3",
+      "config_schema_version": "1",
+      "in_nipoppy_community": false,
+      "path": "records/15299413/15299437/files",
+      "files": [
+        {
+          "key": "config.json",
+          "size": 919,
+          "md5": "c287176c722b55dca88a4ae3da250794"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 24225,
+          "md5": "6a2951754547d5f3986f01c16513c6f2"
+        },
+        {
+          "key": "invocation.json",
+          "size": 522,
+          "md5": "16d6065263e61810fb677b73bf317fd1"
+        },
+        {
+          "key": "zenodo.json",
+          "size": 317,
+          "md5": "1d562c69bf5e79b4590eca45a442410c"
+        }
+      ],
+      "record_ids": [
+        "15299414",
+        "15299437"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "15306653",
+      "latest_record_id": "24729281",
+      "pipeline_type": "bidsification",
+      "pipeline_name": "bidscoin",
+      "pipeline_version": "4.3.2",
+      "config_schema_version": "1.0",
+      "in_nipoppy_community": true,
+      "path": "records/15306653/24729281/files",
+      "files": [
+        {
+          "key": "config.json",
+          "size": 787,
+          "md5": "8b4d9a6738d7d2905bba62f2fff67c35"
+        },
+        {
+          "key": "descriptor-bidscoiner.json",
+          "size": 3259,
+          "md5": "bb61283d1192fe81ea02daf517d03338"
+        },
+        {
+          "key": "descriptor-bidseditor.json",
+          "size": 1765,
+          "md5": "71682adac39ea40184383b64e758d8f0"
+        },
+        {
+          "key": "descriptor-bidsmapper.json",
+          "size": 5525,
+          "md5": "f6d0af06a7dffa60bf55d954a67558bd"
+        },
+        {
+          "key": "invocation-convert.json",
+          "size": 170,
+          "md5": "04eb717f19100194ea27dac83fad9118"
+        },
+        {
+          "key": "invocation-edit.json",
+          "size": 47,
+          "md5": "a155e626ab6a0f5b279509a5e2f7abe0"
+        },
+        {
+          "key": "invocation-prepare.json",
+          "size": 99,
+          "md5": "cfbfb087a794469b0d711a510b8e75c6"
+        }
+      ],
+      "record_ids": [
+        "15306654",
+        "15427767",
+        "16876725",
+        "21929462",
+        "24729281"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "15306656",
+      "latest_record_id": "24729303",
+      "pipeline_type": "bidsification",
+      "pipeline_name": "dcm2bids",
+      "pipeline_version": "3.1.0",
+      "config_schema_version": "1.0",
+      "in_nipoppy_community": true,
+      "path": "records/15306656/24729303/files",
+      "files": [
+        {
+          "key": "config.json",
+          "size": 1283,
+          "md5": "96662de9afa26e6bbb7ff4e673ce24d4"
+        },
+        {
+          "key": "descriptor-dcm2bids.json",
+          "size": 4692,
+          "md5": "22a421dc42b499c3484a8e43549efbdd"
+        },
+        {
+          "key": "descriptor-dcm2bids_helper.json",
+          "size": 2314,
+          "md5": "5464a37dbff51f0418b42f2048b85642"
+        },
+        {
+          "key": "hpc.json",
+          "size": 138,
+          "md5": "35ac1ab989112afb8b802c15ce0724ec"
+        },
+        {
+          "key": "invocation-convert.json",
+          "size": 304,
+          "md5": "3baf3820685f1338113116d0d437950c"
+        },
+        {
+          "key": "invocation-prepare.json",
+          "size": 151,
+          "md5": "a6382d074c25d3bbd43151282ca96d70"
+        }
+      ],
+      "record_ids": [
+        "15306657",
+        "15428015",
+        "16876742",
+        "21929436",
+        "24729303"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "15306660",
+      "latest_record_id": "24729306",
+      "pipeline_type": "bidsification",
+      "pipeline_name": "dcm2bids",
+      "pipeline_version": "3.2.0",
+      "config_schema_version": "1.0",
+      "in_nipoppy_community": true,
+      "path": "records/15306660/24729306/files",
+      "files": [
+        {
+          "key": "config.json",
+          "size": 1283,
+          "md5": "880b1f0c417adfe31c55d71288ea7b03"
+        },
+        {
+          "key": "descriptor-dcm2bids.json",
+          "size": 5287,
+          "md5": "d346a8d23656ea4eec94e0728e6ae5d7"
+        },
+        {
+          "key": "descriptor-dcm2bids_helper.json",
+          "size": 2340,
+          "md5": "c108c544bd5eff927a97062364d5892b"
+        },
+        {
+          "key": "hpc.json",
+          "size": 138,
+          "md5": "35ac1ab989112afb8b802c15ce0724ec"
+        },
+        {
+          "key": "invocation-convert.json",
+          "size": 304,
+          "md5": "3baf3820685f1338113116d0d437950c"
+        },
+        {
+          "key": "invocation-prepare.json",
+          "size": 151,
+          "md5": "a6382d074c25d3bbd43151282ca96d70"
+        }
+      ],
+      "record_ids": [
+        "15306661",
+        "15428012",
+        "16876754",
+        "21929431",
+        "24729306"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "15306662",
+      "latest_record_id": "24729309",
+      "pipeline_type": "bidsification",
+      "pipeline_name": "heudiconv",
+      "pipeline_version": "0.12.2",
+      "config_schema_version": "1.0",
+      "in_nipoppy_community": true,
+      "path": "records/15306662/24729309/files",
+      "files": [
+        {
+          "key": "config.json",
+          "size": 1064,
+          "md5": "ad58f0d96afee18ddda136da5e87046f"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 10084,
+          "md5": "e0e890c001e1ed375e72030bbf75b34b"
+        },
+        {
+          "key": "hpc.json",
+          "size": 138,
+          "md5": "0b8af91dff93bb68258ab5ed1e7f24bb"
+        },
+        {
+          "key": "invocation-convert.json",
+          "size": 375,
+          "md5": "47a5f16e86a8218cb256909e41985e47"
+        },
+        {
+          "key": "invocation-prepare.json",
+          "size": 308,
+          "md5": "00f6dd814acad68c3fd51512e27beb59"
+        }
+      ],
+      "record_ids": [
+        "15306663",
+        "15427744",
+        "16876757",
+        "21929470",
+        "24729309"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "15306664",
+      "latest_record_id": "24729319",
+      "pipeline_type": "extraction",
+      "pipeline_name": "fs_stats",
+      "pipeline_version": "0.2.1",
+      "config_schema_version": "1.0",
+      "in_nipoppy_community": true,
+      "path": "records/15306664/24729319/files",
+      "files": [
+        {
+          "key": "config.json",
+          "size": 904,
+          "md5": "342abcca15783add770533912fa028f6"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 8545,
+          "md5": "fb396484863c46d6ea1813efb429e813"
+        },
+        {
+          "key": "fs_stats.py",
+          "size": 45537,
+          "md5": "13f34f19984d6ad843147ee75b909aca"
+        },
+        {
+          "key": "hpc.json",
+          "size": 138,
+          "md5": "0b8af91dff93bb68258ab5ed1e7f24bb"
+        },
+        {
+          "key": "invocation.json",
+          "size": 657,
+          "md5": "846c2dc355a00335ac4594bcaaef9b71"
+        },
+        {
+          "key": "requirements.txt",
+          "size": 7,
+          "md5": "2f19884f14598d8de5efae75e6d86a7c"
+        }
+      ],
+      "record_ids": [
+        "15306665",
+        "15427856",
+        "16876801",
+        "18157215",
+        "21929418",
+        "24729319"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "15306666",
+      "latest_record_id": "24729457",
+      "pipeline_type": "extraction",
+      "pipeline_name": "static_FC",
+      "pipeline_version": "0.1.0",
+      "config_schema_version": "1.0",
+      "in_nipoppy_community": true,
+      "path": "records/15306666/24729457/files",
+      "files": [
+        {
+          "key": "config.json",
+          "size": 418,
+          "md5": "b4185491dfbd0593a5a7b80c847068cf"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 3719,
+          "md5": "e5b0b44fb0da4b813f456ec0f3c16062"
+        },
+        {
+          "key": "hpc.json",
+          "size": 139,
+          "md5": "c7d8f45319ac94cb6eabf6366c6f8df8"
+        },
+        {
+          "key": "invocation.json",
+          "size": 702,
+          "md5": "c6e5a523745d0920f0d7f822e21d00c4"
+        },
+        {
+          "key": "requirements.txt",
+          "size": 64,
+          "md5": "f4abd648088b7eec305f830555ba7a9b"
+        },
+        {
+          "key": "script.py",
+          "size": 12574,
+          "md5": "4d4b3f132e71594d666a946db2aaa657"
+        }
+      ],
+      "record_ids": [
+        "15306667",
+        "15427873",
+        "16876807",
+        "18157224",
+        "21929406",
+        "24729457"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "15306670",
+      "latest_record_id": "24729418",
+      "pipeline_type": "processing",
+      "pipeline_name": "bids-validator",
+      "pipeline_version": "2.0.3",
+      "config_schema_version": "1.0",
+      "in_nipoppy_community": true,
+      "path": "records/15306670/24729418/files",
+      "files": [
+        {
+          "key": "config.json",
+          "size": 653,
+          "md5": "4a29a1dd8ee14f7cc8d689ca2ddbfbf5"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 7044,
+          "md5": "81920fae49386b5937369b86c5c1629d"
+        },
+        {
+          "key": "hpc.json",
+          "size": 138,
+          "md5": "0b8af91dff93bb68258ab5ed1e7f24bb"
+        },
+        {
+          "key": "invocation.json",
+          "size": 78,
+          "md5": "80032af01ffbd740c3d79691bc44b05f"
+        }
+      ],
+      "record_ids": [
+        "15306671",
+        "15427818",
+        "16876760",
+        "21929437",
+        "24729418"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "15306672",
+      "latest_record_id": "24729425",
+      "pipeline_type": "processing",
+      "pipeline_name": "fmriprep",
+      "pipeline_version": "20.2.7",
+      "config_schema_version": "1.0",
+      "in_nipoppy_community": true,
+      "path": "records/15306672/24729425/files",
+      "files": [
+        {
+          "key": "config.json",
+          "size": 1136,
+          "md5": "e7b95768cc4359184c0178eb4e0b2bbf"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 24841,
+          "md5": "481a111942e559b5b910021250ead30d"
+        },
+        {
+          "key": "hpc.json",
+          "size": 140,
+          "md5": "7e9c3bdaed726fce3cd7d1da9288e39c"
+        },
+        {
+          "key": "invocation.json",
+          "size": 745,
+          "md5": "5f687e9f65cd31dd147684db5711a6e7"
+        },
+        {
+          "key": "tracker.json",
+          "size": 1499,
+          "md5": "b1f92bdeb5bb82bfaadb4e220ab40d25"
+        }
+      ],
+      "record_ids": [
+        "15306673",
+        "15427834",
+        "16876761",
+        "21929459",
+        "24729425"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "15306674",
+      "latest_record_id": "24729431",
+      "pipeline_type": "processing",
+      "pipeline_name": "fmriprep",
+      "pipeline_version": "23.1.3",
+      "config_schema_version": "1.0",
+      "in_nipoppy_community": true,
+      "path": "records/15306674/24729431/files",
+      "files": [
+        {
+          "key": "config.json",
+          "size": 1136,
+          "md5": "6334a9e74e85ab4d392b6db5e7248f1b"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 27278,
+          "md5": "39a14d484817259dfe56e962ab55c88c"
+        },
+        {
+          "key": "hpc.json",
+          "size": 140,
+          "md5": "7e9c3bdaed726fce3cd7d1da9288e39c"
+        },
+        {
+          "key": "invocation.json",
+          "size": 745,
+          "md5": "173f043de98036f80cc5aebd3673ca13"
+        },
+        {
+          "key": "tracker.json",
+          "size": 1418,
+          "md5": "1227665b969f73020d685c4398589078"
+        }
+      ],
+      "record_ids": [
+        "15306675",
+        "15427851",
+        "16876769",
+        "21929450",
+        "24729431"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "15306676",
+      "latest_record_id": "24729435",
+      "pipeline_type": "processing",
+      "pipeline_name": "fmriprep",
+      "pipeline_version": "24.1.1",
+      "config_schema_version": "1.0",
+      "in_nipoppy_community": true,
+      "path": "records/15306676/24729435/files",
+      "files": [
+        {
+          "key": "config.json",
+          "size": 1136,
+          "md5": "b9a160766aac97e40a58031879c2d201"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 30080,
+          "md5": "fe82f8b8585c3590235d2ccba1312ea4"
+        },
+        {
+          "key": "hpc.json",
+          "size": 140,
+          "md5": "7e9c3bdaed726fce3cd7d1da9288e39c"
+        },
+        {
+          "key": "invocation.json",
+          "size": 766,
+          "md5": "0159658ef73da3b8159b2d466a5a701a"
+        },
+        {
+          "key": "tracker.json",
+          "size": 1418,
+          "md5": "1227665b969f73020d685c4398589078"
+        }
+      ],
+      "record_ids": [
+        "15306677",
+        "15427833",
+        "16876772",
+        "21929445",
+        "24729435"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "15306678",
+      "latest_record_id": "21929469",
+      "pipeline_type": "processing",
+      "pipeline_name": "freesurfer",
+      "pipeline_version": "6.0.1",
+      "config_schema_version": "1.0",
+      "in_nipoppy_community": true,
+      "path": "records/15306678/21929469/files",
+      "files": [
+        {
+          "key": "config.json",
+          "size": 299,
+          "md5": "37075f2b527b839dc1a402a29be4c63b"
+        },
+        {
+          "key": "tracker.json",
+          "size": 1780,
+          "md5": "0e86e301a1a6d1b719dad9f7a18ef158"
+        },
+        {
+          "key": "zenodo.json",
+          "size": 99,
+          "md5": "51b5ce1e882ed79c04606fdf9f3bde9b"
+        }
+      ],
+      "record_ids": [
+        "15306679",
+        "15427799",
+        "16876782",
+        "21929469"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "15306680",
+      "latest_record_id": "21929473",
+      "pipeline_type": "processing",
+      "pipeline_name": "freesurfer",
+      "pipeline_version": "7.3.2",
+      "config_schema_version": "1.0",
+      "in_nipoppy_community": true,
+      "path": "records/15306680/21929473/files",
+      "files": [
+        {
+          "key": "config.json",
+          "size": 300,
+          "md5": "bf0b7386935181bb8f4096b86cacd12f"
+        },
+        {
+          "key": "tracker.json",
+          "size": 1780,
+          "md5": "0e86e301a1a6d1b719dad9f7a18ef158"
+        },
+        {
+          "key": "zenodo.json",
+          "size": 99,
+          "md5": "e5919fd5e52a9b029c5b4ec4bd0bbc79"
+        }
+      ],
+      "record_ids": [
+        "15306681",
+        "15427792",
+        "16876789",
+        "21929473"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "15306682",
+      "latest_record_id": "24729438",
+      "pipeline_type": "processing",
+      "pipeline_name": "mriqc",
+      "pipeline_version": "23.1.0",
+      "config_schema_version": "1.0",
+      "in_nipoppy_community": true,
+      "path": "records/15306682/24729438/files",
+      "files": [
+        {
+          "key": "config.json",
+          "size": 870,
+          "md5": "7a4b3948a082dea383d1871f1934b57e"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 15615,
+          "md5": "2c4db694bda67f503ad1fd1373b35edb"
+        },
+        {
+          "key": "hpc.json",
+          "size": 139,
+          "md5": "dc1c3526a8b9fea0c7f4c25fad9a2b9d"
+        },
+        {
+          "key": "invocation.json",
+          "size": 461,
+          "md5": "25de07672349b006b2ec7fb9267be1c4"
+        },
+        {
+          "key": "tracker.json",
+          "size": 280,
+          "md5": "8df145d3eaa2781b700f8275dabc3568"
+        }
+      ],
+      "record_ids": [
+        "15306683",
+        "15427844",
+        "16876793",
+        "21929410",
+        "24729438"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "15306684",
+      "latest_record_id": "24729444",
+      "pipeline_type": "processing",
+      "pipeline_name": "qsiprep",
+      "pipeline_version": "0.23.0",
+      "config_schema_version": "1.0",
+      "in_nipoppy_community": true,
+      "path": "records/15306684/24729444/files",
+      "files": [
+        {
+          "key": "config.json",
+          "size": 985,
+          "md5": "b6a5656f519b2b9b7d5dbc64b646a2ea"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 25030,
+          "md5": "77a90c2baae67dd258c10362346cd31e"
+        },
+        {
+          "key": "hpc.json",
+          "size": 139,
+          "md5": "e029963ae4d2e2cc9a6934cab89033fe"
+        },
+        {
+          "key": "invocation.json",
+          "size": 584,
+          "md5": "a0e51a84fdd877563e00bfdd12f9545e"
+        },
+        {
+          "key": "tracker.json",
+          "size": 2604,
+          "md5": "2f51b72d51da60bdb824dc171bc1ec51"
+        }
+      ],
+      "record_ids": [
+        "15306685",
+        "15427837",
+        "16876794",
+        "21929451",
+        "24729444"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "15492118",
+      "latest_record_id": "15492119",
+      "pipeline_type": "processing",
+      "pipeline_name": "dmri-freewater",
+      "pipeline_version": "2.0.0",
+      "config_schema_version": "1",
+      "in_nipoppy_community": false,
+      "path": "records/15492118/15492119/files",
+      "files": [
+        {
+          "key": "config.json",
+          "size": 571,
+          "md5": "473b50018068b2bbf39170445f7bcb16"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 1956,
+          "md5": "8f3a9062ed9204e05c92bb477d5f0966"
+        },
+        {
+          "key": "hpc.json",
+          "size": 139,
+          "md5": "9e0e373487abb3929c246c67cd07a982"
+        },
+        {
+          "key": "invocation.json",
+          "size": 901,
+          "md5": "86e2107fb610ec67000aa46df206640b"
+        },
+        {
+          "key": "pybids_ignore.json",
+          "size": 3,
+          "md5": "58e0494c51d30eb3494f7c9198986bb9"
+        },
+        {
+          "key": "tracker.json",
+          "size": 455,
+          "md5": "1acd7bfe83d2a80981dd452bfc527b51"
+        },
+        {
+          "key": "zenodo.json",
+          "size": 286,
+          "md5": "4fc9482fbec3bd6dc7dc1b0aab740641"
+        }
+      ],
+      "record_ids": [
+        "15492119"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "15548059",
+      "latest_record_id": "15548060",
+      "pipeline_type": "processing",
+      "pipeline_name": "rabies",
+      "pipeline_version": "0.5.1",
+      "config_schema_version": "1",
+      "in_nipoppy_community": false,
+      "path": "records/15548059/15548060/files",
+      "files": [
+        {
+          "key": "analysis-tracking_tracker_config.json",
+          "size": 1544,
+          "md5": "2eb66b6fd22c3de9daaddab58a670344"
+        },
+        {
+          "key": "config.json",
+          "size": 1592,
+          "md5": "66d06961db9f52ac9e21cff8b44ef7f3"
+        },
+        {
+          "key": "confound-correction-tracking_tracker_config.json",
+          "size": 258,
+          "md5": "c0462e37229da00d0967e8788535aca6"
+        },
+        {
+          "key": "descriptor-analysis.json",
+          "size": 14165,
+          "md5": "5e16e4722dcff51508d24e2047986c54"
+        },
+        {
+          "key": "descriptor-confound-correction.json",
+          "size": 12856,
+          "md5": "d8a067370517d16bac32432bd2b82185"
+        },
+        {
+          "key": "descriptor-preprocess.json",
+          "size": 22211,
+          "md5": "7a368f70ef05536be00e48fcdb1b3485"
+        },
+        {
+          "key": "invocation-analysis.json",
+          "size": 208,
+          "md5": "c8aee9016261ba1e39933b677988145d"
+        },
+        {
+          "key": "invocation-confound-correction.json",
+          "size": 284,
+          "md5": "4d4d9b0449cf87413876af7005574c98"
+        },
+        {
+          "key": "invocation-preprocess.json",
+          "size": 233,
+          "md5": "d1a0d88efee6d39d278f3cbebe8f44f4"
+        },
+        {
+          "key": "preprocess-tracking_tracker_config.json",
+          "size": 2386,
+          "md5": "42ee25686970f618db19cb37dadaed2c"
+        }
+      ],
+      "record_ids": [
+        "15548060"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "15600882",
+      "latest_record_id": "15877956",
+      "pipeline_type": "processing",
+      "pipeline_name": "freesurfer_subseg",
+      "pipeline_version": "1.0",
+      "config_schema_version": "1",
+      "in_nipoppy_community": false,
+      "path": "records/15600882/15877956/files",
+      "files": [
+        {
+          "key": "config.json",
+          "size": 884,
+          "md5": "a77b126b666094ab666373042b536879"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 2453,
+          "md5": "aed6f5d95dd3798cb88c3e6b85d389f0"
+        },
+        {
+          "key": "invocation.json",
+          "size": 266,
+          "md5": "e81d30d4bb4f8ed2f389f45c294bf7fe"
+        },
+        {
+          "key": "tracker_config.json",
+          "size": 1600,
+          "md5": "f5f8470ea5c76cf6c97ea0a7fc853c11"
+        }
+      ],
+      "record_ids": [
+        "15877956"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "16607512",
+      "latest_record_id": "16810923",
+      "pipeline_type": "processing",
+      "pipeline_name": "fsqc",
+      "pipeline_version": "2.1.1",
+      "config_schema_version": "1",
+      "in_nipoppy_community": false,
+      "path": "records/16607512/16810923/files",
+      "files": [
+        {
+          "key": "config.json",
+          "size": 576,
+          "md5": "d49c08e66d7af44f7a32c4dbc9c7f9a4"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 11240,
+          "md5": "db2c330d6d73216bf70ea8b3ebc2b424"
+        },
+        {
+          "key": "invocation.json",
+          "size": 575,
+          "md5": "30f817dadfbe334794c1ad58d3b69799"
+        },
+        {
+          "key": "tracker_config.json",
+          "size": 256,
+          "md5": "4f2334cc04cf720abe936afb66da92aa"
+        }
+      ],
+      "record_ids": [
+        "16810923"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "17087242",
+      "latest_record_id": "17087243",
+      "pipeline_type": "processing",
+      "pipeline_name": "nb_prep",
+      "pipeline_version": "0.1.0",
+      "config_schema_version": "1",
+      "in_nipoppy_community": false,
+      "path": "records/17087242/17087243/files",
+      "files": [
+        {
+          "key": "README.md",
+          "size": 355,
+          "md5": "67c0adfdcc77ec0e4dd1ee6e2ba462a9"
+        },
+        {
+          "key": "config.json",
+          "size": 955,
+          "md5": "3a543970412535b98b2017a7ffc2e12a"
+        },
+        {
+          "key": "confound_wf_script.py",
+          "size": 2076,
+          "md5": "9b0d083f505fcf7f17402e503861c082"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 3925,
+          "md5": "df55c9eef4dc2acef3871a0f1aca39c4"
+        },
+        {
+          "key": "hpc-confound.json",
+          "size": 138,
+          "md5": "9ed95835c052e0414beb0a12b9834725"
+        },
+        {
+          "key": "hpc-resample.json",
+          "size": 139,
+          "md5": "942fe719b00f8fe16e60d238df1b523d"
+        },
+        {
+          "key": "hpc-transform.json",
+          "size": 139,
+          "md5": "aa0cfd35bd38e801ffa6ae0453774c24"
+        },
+        {
+          "key": "invocation-confound.json",
+          "size": 363,
+          "md5": "8c498f67ab35a376ba95bf63c25f0c1b"
+        },
+        {
+          "key": "invocation-resample.json",
+          "size": 449,
+          "md5": "ef3034ab4a97ebe5b07c7025c8aee7ef"
+        },
+        {
+          "key": "invocation-transform.json",
+          "size": 400,
+          "md5": "7759afbf8eb6f1d4c23539b4e230a2b7"
+        },
+        {
+          "key": "resample_wf_script.py",
+          "size": 9748,
+          "md5": "ca5ec67413ec8ce024b15f303104b8b7"
+        },
+        {
+          "key": "tracker-confound.json",
+          "size": 401,
+          "md5": "18c2d852fcddb997f3e380ac5c0a78e6"
+        },
+        {
+          "key": "tracker-resample.json",
+          "size": 405,
+          "md5": "6f24d645ce3da13dcd90f44ed474d85a"
+        },
+        {
+          "key": "tracker-transform.json",
+          "size": 242,
+          "md5": "e8357aff32e376de68943408f3853461"
+        },
+        {
+          "key": "transform_wf_script.py",
+          "size": 1589,
+          "md5": "d19557e922e5fc5cd36c5e5c334d2664"
+        }
+      ],
+      "record_ids": [
+        "17087243"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "17087257",
+      "latest_record_id": "17087258",
+      "pipeline_type": "processing",
+      "pipeline_name": "fmriprep",
+      "pipeline_version": "25.0.0",
+      "config_schema_version": "1",
+      "in_nipoppy_community": false,
+      "path": "records/17087257/17087258/files",
+      "files": [
+        {
+          "key": "README.md",
+          "size": 99,
+          "md5": "25279c029af8714e6fb5d582720ce6fa"
+        },
+        {
+          "key": "config.json",
+          "size": 1733,
+          "md5": "ff26d61144159d697a63d7069ef74952"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 30482,
+          "md5": "118f020eac160aac23cb0a8292b5a42a"
+        },
+        {
+          "key": "hpc.json",
+          "size": 140,
+          "md5": "4e4fb8fc94333394c824f1e3adab1277"
+        },
+        {
+          "key": "invocation-full.json",
+          "size": 852,
+          "md5": "2ed21f4d3fc272574a3416a838eddee7"
+        },
+        {
+          "key": "invocation-minimal.json",
+          "size": 878,
+          "md5": "8b15364e5c265af62bb674c4f187aacd"
+        },
+        {
+          "key": "invocation-resampling.json",
+          "size": 907,
+          "md5": "785822314c2ce18041900f0b2efa5d68"
+        },
+        {
+          "key": "tracker-anat-only.json",
+          "size": 1389,
+          "md5": "c6447117b48c2103397e07d0ec0a4784"
+        },
+        {
+          "key": "tracker-full.json",
+          "size": 2186,
+          "md5": "675d90725ca71a24806a2480f342166d"
+        },
+        {
+          "key": "tracker-minimal.json",
+          "size": 262,
+          "md5": "855b03b4523fbb50c7fa229a12dbaf41"
+        },
+        {
+          "key": "tracker-resampling.json",
+          "size": 262,
+          "md5": "855b03b4523fbb50c7fa229a12dbaf41"
+        }
+      ],
+      "record_ids": [
+        "17087258"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "17100132",
+      "latest_record_id": "17472769",
+      "pipeline_type": "processing",
+      "pipeline_name": "fsqc",
+      "pipeline_version": "2.1.4",
+      "config_schema_version": "1",
+      "in_nipoppy_community": false,
+      "path": "records/17100132/17472769/files",
+      "files": [
+        {
+          "key": "config.json",
+          "size": 796,
+          "md5": "9678d2607a4b329982df1d564a603a76"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 11622,
+          "md5": "fc957d6e7a99c20eb44821558ea72a1a"
+        },
+        {
+          "key": "invocation.json",
+          "size": 620,
+          "md5": "f8b7ac0b5a4f35e6b1e54378bbf9c79e"
+        },
+        {
+          "key": "tracker_config.json",
+          "size": 256,
+          "md5": "4f2334cc04cf720abe936afb66da92aa"
+        }
+      ],
+      "record_ids": [
+        "17100133",
+        "17472769"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "17238544",
+      "latest_record_id": "24729314",
+      "pipeline_type": "bidsification",
+      "pipeline_name": "heudiconv",
+      "pipeline_version": "1.3.4",
+      "config_schema_version": "1.0",
+      "in_nipoppy_community": true,
+      "path": "records/17238544/24729314/files",
+      "files": [
+        {
+          "key": "config.json",
+          "size": 1063,
+          "md5": "fc39159a8b48f58f2b7ea87d4f4a7d01"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 10082,
+          "md5": "87db38ddcb5cce9c655bd02fece196da"
+        },
+        {
+          "key": "hpc.json",
+          "size": 139,
+          "md5": "942fe719b00f8fe16e60d238df1b523d"
+        },
+        {
+          "key": "invocation-convert.json",
+          "size": 375,
+          "md5": "47a5f16e86a8218cb256909e41985e47"
+        },
+        {
+          "key": "invocation-prepare.json",
+          "size": 308,
+          "md5": "00f6dd814acad68c3fd51512e27beb59"
+        }
+      ],
+      "record_ids": [
+        "17238545",
+        "21929487",
+        "24729314"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "17401476",
+      "latest_record_id": "22086348",
+      "pipeline_type": "processing",
+      "pipeline_name": "qsiprep",
+      "pipeline_version": "1.0.1",
+      "config_schema_version": "1.0",
+      "in_nipoppy_community": false,
+      "path": "records/17401476/22086348/files",
+      "files": [
+        {
+          "key": "bids_filter.json",
+          "size": 3,
+          "md5": "8a80554c91d9fca8acb82f023de02f11"
+        },
+        {
+          "key": "config.json",
+          "size": 1041,
+          "md5": "a14c0aafa08cf782dfc79b6126fecc45"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 26078,
+          "md5": "b5c266c1d45ae38fe172ac38964063f4"
+        },
+        {
+          "key": "eddy_params.json",
+          "size": 408,
+          "md5": "44b70d29d91f7b356a31ebaafce494f3"
+        },
+        {
+          "key": "hpc.json",
+          "size": 139,
+          "md5": "e029963ae4d2e2cc9a6934cab89033fe"
+        },
+        {
+          "key": "invocation.json",
+          "size": 704,
+          "md5": "6ff4a137a3721fa5b5852e06a5393c6d"
+        },
+        {
+          "key": "invocation_gpu.json",
+          "size": 796,
+          "md5": "19fb76817ee4bc028051a39b3b8f94f7"
+        },
+        {
+          "key": "pybids_ignore.json",
+          "size": 3,
+          "md5": "58e0494c51d30eb3494f7c9198986bb9"
+        },
+        {
+          "key": "tracker.json",
+          "size": 1984,
+          "md5": "a7a3d757ef41725dcdfd0c832b33e61d"
+        }
+      ],
+      "record_ids": [
+        "17401477",
+        "22001848",
+        "22086348"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "17574497",
+      "latest_record_id": "17574498",
+      "pipeline_type": "processing",
+      "pipeline_name": "halfpipe",
+      "pipeline_version": "1.3.1",
+      "config_schema_version": "1",
+      "in_nipoppy_community": false,
+      "path": "records/17574497/17574498/files",
+      "files": [
+        {
+          "key": "L_amygdala_seed_2009.nii.gz",
+          "size": 4460,
+          "md5": "3370042f38e0476e49ce5b153c9e560f"
+        },
+        {
+          "key": "L_antInsula_seed_2009.nii.gz",
+          "size": 4459,
+          "md5": "e4a03b2ad4cfbeb7bb27f358487e6a47"
+        },
+        {
+          "key": "L_caudate_seed_2009.nii.gz",
+          "size": 4459,
+          "md5": "3061896d86b82e5b3843c0230606cfcb"
+        },
+        {
+          "key": "L_dACC_seed_2009.nii.gz",
+          "size": 4460,
+          "md5": "f650e51bc03f30e7b051e4782f9464c3"
+        },
+        {
+          "key": "L_hippocampus_seed_2009.nii.gz",
+          "size": 4459,
+          "md5": "5ade3365b7416aed7afa69c571f8df2f"
+        },
+        {
+          "key": "L_postInsula_seed_2009.nii.gz",
+          "size": 4460,
+          "md5": "4c2bd996858ad92eab9695a1b2df05a8"
+        },
+        {
+          "key": "L_putamen_seed_2009.nii.gz",
+          "size": 4459,
+          "md5": "6fdafd6befe0882f3c3a48d426cfe4c1"
+        },
+        {
+          "key": "L_rACC_seed_2009.nii.gz",
+          "size": 4460,
+          "md5": "1c024a1e22f2d229dac55b1d893c7f58"
+        },
+        {
+          "key": "L_thalamus_seed_2009.nii.gz",
+          "size": 4459,
+          "md5": "8fe8a54f45e9ac7d9ceb91e01e07d81b"
+        },
+        {
+          "key": "Middle_PCC_seed_2009.nii.gz",
+          "size": 4460,
+          "md5": "ef80e3d8be967e430581fc542b2e0c5b"
+        },
+        {
+          "key": "R_amygdala_seed_2009.nii.gz",
+          "size": 4460,
+          "md5": "6c8f116d8fa03a74b79efc29e3806910"
+        },
+        {
+          "key": "R_antInsula_seed_2009.nii.gz",
+          "size": 4460,
+          "md5": "8d652a63a7761ac63627d24d3c676cda"
+        },
+        {
+          "key": "R_caudate_seed_2009.nii.gz",
+          "size": 4460,
+          "md5": "56f8ddbf3eb4b6c6ec58deb43e4ed5f4"
+        },
+        {
+          "key": "R_dACC_seed_2009.nii.gz",
+          "size": 4459,
+          "md5": "c7ac9a28c2397c7dfd2d7b5ed49fd8e7"
+        },
+        {
+          "key": "R_hippocampus_seed_2009.nii.gz",
+          "size": 4460,
+          "md5": "56f33edd6ed1e6aa615d4bd0643a8729"
+        },
+        {
+          "key": "R_postInsula_seed_2009.nii.gz",
+          "size": 4460,
+          "md5": "2ea23463a9da8397d659e1926139a3ea"
+        },
+        {
+          "key": "R_putamen_seed_2009.nii.gz",
+          "size": 4459,
+          "md5": "4062822f9bd6796fbfa739b1a2ec8194"
+        },
+        {
+          "key": "R_rACC_seed_2009.nii.gz",
+          "size": 4460,
+          "md5": "4b45be9328c0c9ccfe2dc4f817399f11"
+        },
+        {
+          "key": "R_thalamus_seed_2009.nii.gz",
+          "size": 4459,
+          "md5": "3d180424dc99fdf3e3feb85f7a8033d0"
+        },
+        {
+          "key": "atlas-Schaefer2018Combined_dseg.nii.gz",
+          "size": 108454,
+          "md5": "368e0955c7c36f5ebc4ae7ce686fdbcb"
+        },
+        {
+          "key": "config.json",
+          "size": 1148,
+          "md5": "eddcd728b7c49c95e2528e5857f3d5e9"
+        },
+        {
+          "key": "halfpipe-descriptor.json",
+          "size": 2977,
+          "md5": "130ebf0e83d6b855fd230f2ff2c11c6c"
+        },
+        {
+          "key": "halfpipe-invocation.json",
+          "size": 237,
+          "md5": "a2e0cb720013ae595de02373e025334e"
+        },
+        {
+          "key": "hpc.json",
+          "size": 140,
+          "md5": "4db188cee74b1b324965376d96ace11a"
+        },
+        {
+          "key": "pybids_ignore.json",
+          "size": 3,
+          "md5": "58e0494c51d30eb3494f7c9198986bb9"
+        },
+        {
+          "key": "spec-descriptor.json",
+          "size": 1656,
+          "md5": "adebf8513a342bdf4921d77b38f2b556"
+        },
+        {
+          "key": "spec-invocation.json",
+          "size": 237,
+          "md5": "585c3372f505d8a66d57eddec33bc5b4"
+        },
+        {
+          "key": "spec.sh",
+          "size": 8747,
+          "md5": "5794809605a0969cc541113dd4850990"
+        },
+        {
+          "key": "tracker.json",
+          "size": 8846,
+          "md5": "174c76a30c621d3c3733ea5a3c819cd7"
+        }
+      ],
+      "record_ids": [
+        "17574498"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "17650209",
+      "latest_record_id": "17800572",
+      "pipeline_type": "extraction",
+      "pipeline_name": "fs_subseg_stats",
+      "pipeline_version": "0.2",
+      "config_schema_version": "1",
+      "in_nipoppy_community": false,
+      "path": "records/17650209/17800572/files",
+      "files": [
+        {
+          "key": "config.json",
+          "size": 640,
+          "md5": "0011ba9129772cbdee51e36e381709d5"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 3886,
+          "md5": "02846d970c792b8ac711457570e71603"
+        },
+        {
+          "key": "fs_subseg_stats.py",
+          "size": 13576,
+          "md5": "76ca4dbc26700fb464e7cb29c59c06ad"
+        },
+        {
+          "key": "invocation.json",
+          "size": 282,
+          "md5": "86da6ee5670f17e53915f14ca15d0f0b"
+        }
+      ],
+      "record_ids": [
+        "17650210",
+        "17800572"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "17677077",
+      "latest_record_id": "22086399",
+      "pipeline_type": "processing",
+      "pipeline_name": "qsiprep",
+      "pipeline_version": "1.0.2",
+      "config_schema_version": "1.0",
+      "in_nipoppy_community": true,
+      "path": "records/17677077/22086399/files",
+      "files": [
+        {
+          "key": "bids_filter.json",
+          "size": 3,
+          "md5": "8a80554c91d9fca8acb82f023de02f11"
+        },
+        {
+          "key": "config.json",
+          "size": 1041,
+          "md5": "facc0f7def882bbe37ffed6250cce527"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 25995,
+          "md5": "09237e23a49861052875cd11939e4d6e"
+        },
+        {
+          "key": "hpc.json",
+          "size": 139,
+          "md5": "e029963ae4d2e2cc9a6934cab89033fe"
+        },
+        {
+          "key": "invocation.json",
+          "size": 704,
+          "md5": "925bb0fc2966e409483051f75a31c856"
+        },
+        {
+          "key": "pybids_ignore.json",
+          "size": 3,
+          "md5": "58e0494c51d30eb3494f7c9198986bb9"
+        },
+        {
+          "key": "tracker.json",
+          "size": 1984,
+          "md5": "a7a3d757ef41725dcdfd0c832b33e61d"
+        }
+      ],
+      "record_ids": [
+        "17677078",
+        "18509523",
+        "21929481",
+        "22001494",
+        "22086399"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "18226760",
+      "latest_record_id": "18809087",
+      "pipeline_type": "processing",
+      "pipeline_name": "qsirecon",
+      "pipeline_version": "1.1.1",
+      "config_schema_version": "1",
+      "in_nipoppy_community": false,
+      "path": "records/18226760/18809087/files",
+      "files": [
+        {
+          "key": "config.json",
+          "size": 1657,
+          "md5": "a29001453a2f28f572c3c19c13bd4099"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 14425,
+          "md5": "b5520012b1151bc1ebef8737884112f6"
+        },
+        {
+          "key": "dsi_studio_autotrack-invocation.json",
+          "size": 807,
+          "md5": "d6e8df7b46d01b63823250c69833cf9c"
+        },
+        {
+          "key": "dsi_studio_autotrack-tracker.json",
+          "size": 2440,
+          "md5": "cf3401b4d7ed180e6b691ffe7a913a97"
+        },
+        {
+          "key": "hpc.json",
+          "size": 140,
+          "md5": "4d8953f8fba02ac5c8014a942f15d195"
+        },
+        {
+          "key": "mrtrix_multishell_msmt_ACT-hsvs-invocation.json",
+          "size": 818,
+          "md5": "31d81ba2c07b155600ff46c7a8c965d0"
+        },
+        {
+          "key": "mrtrix_multishell_msmt_ACT-hsvs-tracker.json",
+          "size": 4038,
+          "md5": "2cd2e2f4277d22093525b52ff55362a5"
+        },
+        {
+          "key": "pybids_ignore.json",
+          "size": 3,
+          "md5": "58e0494c51d30eb3494f7c9198986bb9"
+        }
+      ],
+      "record_ids": [
+        "18226761",
+        "18511131",
+        "18570965",
+        "18808571",
+        "18809087"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "18435699",
+      "latest_record_id": "18435700",
+      "pipeline_type": "processing",
+      "pipeline_name": "mideface",
+      "pipeline_version": "8.1.0",
+      "config_schema_version": "1",
+      "in_nipoppy_community": false,
+      "path": "records/18435699/18435700/files",
+      "files": [
+        {
+          "key": "config.json",
+          "size": 1068,
+          "md5": "eb7b6c32fc91b5f6118566a64e2466c9"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 6800,
+          "md5": "273b99cf8293734b2d4d94ddda31b169"
+        },
+        {
+          "key": "inv_t1.json",
+          "size": 584,
+          "md5": "733b2a492376b290457bec8be7ab2189"
+        },
+        {
+          "key": "inv_t2.json",
+          "size": 588,
+          "md5": "450b973ea1b84cc00262a106f39e7275"
+        },
+        {
+          "key": "pybids_ignore.json",
+          "size": 38,
+          "md5": "52fc6228e52356d70953d02b5ae309d9"
+        },
+        {
+          "key": "tracker.json",
+          "size": 322,
+          "md5": "13d6fbc09e6f43a6fc000da7159cfc88"
+        }
+      ],
+      "record_ids": [
+        "18435700"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "18488206",
+      "latest_record_id": "18488207",
+      "pipeline_type": "processing",
+      "pipeline_name": "freesurfer",
+      "pipeline_version": "8.1.0",
+      "config_schema_version": "1",
+      "in_nipoppy_community": false,
+      "path": "records/18488206/18488207/files",
+      "files": [
+        {
+          "key": "config.json",
+          "size": 1038,
+          "md5": "0ace99057acf989b490f0bc8e7c9ab7c"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 2516,
+          "md5": "5eb5bfbae41f99c1d574110ade25cf90"
+        },
+        {
+          "key": "invocation_t1.json",
+          "size": 327,
+          "md5": "22e2a4c025131edc18f76d9975aaac11"
+        },
+        {
+          "key": "invocation_t1_t2.json",
+          "size": 520,
+          "md5": "a4ca89f2f12b6b5c1d094218c09f6ab5"
+        },
+        {
+          "key": "pybids_ignore.json",
+          "size": 38,
+          "md5": "52fc6228e52356d70953d02b5ae309d9"
+        },
+        {
+          "key": "tracker.json",
+          "size": 110,
+          "md5": "07af4fbe43f69a082340df174205c3c3"
+        }
+      ],
+      "record_ids": [
+        "18488207"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "18930123",
+      "latest_record_id": "18930124",
+      "pipeline_type": "processing",
+      "pipeline_name": "cerebnet",
+      "pipeline_version": "1.0",
+      "config_schema_version": "1",
+      "in_nipoppy_community": false,
+      "path": "records/18930123/18930124/files",
+      "files": [
+        {
+          "key": "config.json",
+          "size": 1144,
+          "md5": "1e81ce79d330548b2e9b970202d0c66f"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 889,
+          "md5": "ad218ab16ead5ba3541bdb6a8e0972d2"
+        },
+        {
+          "key": "hpc.json",
+          "size": 138,
+          "md5": "6bb5a34a01ee8462d2190e13a8a97010"
+        },
+        {
+          "key": "invocation.json",
+          "size": 39,
+          "md5": "c2ce854305b79ae7c35b796361967ff1"
+        },
+        {
+          "key": "tracker_config.json",
+          "size": 443,
+          "md5": "5560f1e6a75cbeda1268f963cad2d99b"
+        }
+      ],
+      "record_ids": [
+        "18930124"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "19854306",
+      "latest_record_id": "19854308",
+      "pipeline_type": "processing",
+      "pipeline_name": "petprep",
+      "pipeline_version": "0.0.5",
+      "config_schema_version": "1",
+      "in_nipoppy_community": false,
+      "path": "records/19854306/19854308/files",
+      "files": [
+        {
+          "key": "config.json",
+          "size": 1046,
+          "md5": "9729f0f4467703b6bfaf8db060f0358b"
+        },
+        {
+          "key": "hpc.json",
+          "size": 140,
+          "md5": "4e4fb8fc94333394c824f1e3adab1277"
+        },
+        {
+          "key": "petprep-descriptor.json",
+          "size": 18434,
+          "md5": "aa7e554ac1d7b8bd0ea994f927059148"
+        },
+        {
+          "key": "petprep-invocation.json",
+          "size": 739,
+          "md5": "d0c4d60c0e0277b8d980d192f93b9a6a"
+        },
+        {
+          "key": "tracker.json",
+          "size": 9862,
+          "md5": "d107cbde3d397e7993c34185e963340e"
+        }
+      ],
+      "record_ids": [
+        "19854308"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "20677564",
+      "latest_record_id": "20677565",
+      "pipeline_type": "processing",
+      "pipeline_name": "clinica_linear",
+      "pipeline_version": "v0.11.3",
+      "config_schema_version": "1",
+      "in_nipoppy_community": false,
+      "path": "records/20677564/20677565/files",
+      "files": [
+        {
+          "key": "config.json",
+          "size": 992,
+          "md5": "25e65f6b39cdf2aadce97cdc44b64c5b"
+        },
+        {
+          "key": "config_apt.json",
+          "size": 980,
+          "md5": "b3dda1f9ea69cc9db9e59317e7cb294d"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 1676,
+          "md5": "42bed1040e990cdf3709882d649882f6"
+        },
+        {
+          "key": "hpc.json",
+          "size": 139,
+          "md5": "dc1c3526a8b9fea0c7f4c25fad9a2b9d"
+        },
+        {
+          "key": "invocation.json",
+          "size": 52,
+          "md5": "fd001927f1712b8e78a1612dd1db1854"
+        },
+        {
+          "key": "tracker.json",
+          "size": 251,
+          "md5": "867712c82a0ada493ee4b11c4876757a"
+        }
+      ],
+      "record_ids": [
+        "20677565"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "21469880",
+      "latest_record_id": "21469881",
+      "pipeline_type": "processing",
+      "pipeline_name": "samseg_long",
+      "pipeline_version": "1.0.0",
+      "config_schema_version": "1",
+      "in_nipoppy_community": true,
+      "path": "records/21469880/21469881/files",
+      "files": [
+        {
+          "key": "README.md",
+          "size": 7486,
+          "md5": "36f12013fbed1a1ad4da743d76c127e3"
+        },
+        {
+          "key": "config.json",
+          "size": 535,
+          "md5": "d9270f042894dcaf8f2ca0cc245f2a88"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 2948,
+          "md5": "75469cf9f6cd75ed62ff1092be714586"
+        },
+        {
+          "key": "invocation.json",
+          "size": 329,
+          "md5": "53b656550249a6d49c703c3a6d609cce"
+        },
+        {
+          "key": "one_step_samseg_long.py",
+          "size": 10980,
+          "md5": "8db0381523a5ddf0d0dfe0a575a4d3a1"
+        },
+        {
+          "key": "requirements.txt",
+          "size": 354,
+          "md5": "80e9e5c73df76a2f19944c8d3678c17f"
+        },
+        {
+          "key": "tracker.json",
+          "size": 91,
+          "md5": "55ffdd7f237074610dacb64519eb7513"
+        },
+        {
+          "key": "zenodo.json",
+          "size": 708,
+          "md5": "90c33de3ededc681f0aa82f796c2c575"
+        }
+      ],
+      "record_ids": [
+        "21469881"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "22001606",
+      "latest_record_id": "22086573",
+      "pipeline_type": "processing",
+      "pipeline_name": "qsiprep",
+      "pipeline_version": "1.1.1",
+      "config_schema_version": "1.0",
+      "in_nipoppy_community": false,
+      "path": "records/22001606/22086573/files",
+      "files": [
+        {
+          "key": "bids_filter.json",
+          "size": 3,
+          "md5": "8a80554c91d9fca8acb82f023de02f11"
+        },
+        {
+          "key": "config.json",
+          "size": 1041,
+          "md5": "f512dc29053cfe958bafd0fdfdf850c2"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 25646,
+          "md5": "2bf0e917466329396d7e65c30c239456"
+        },
+        {
+          "key": "eddy_params.json",
+          "size": 408,
+          "md5": "44b70d29d91f7b356a31ebaafce494f3"
+        },
+        {
+          "key": "hpc.json",
+          "size": 139,
+          "md5": "e029963ae4d2e2cc9a6934cab89033fe"
+        },
+        {
+          "key": "invocation.json",
+          "size": 704,
+          "md5": "ca7f58ffced499bdcb8c57e504018693"
+        },
+        {
+          "key": "invocation_gpu.json",
+          "size": 796,
+          "md5": "e1ceff6d67baeb4b635b140a9d9e03c3"
+        },
+        {
+          "key": "pybids_ignore.json",
+          "size": 3,
+          "md5": "58e0494c51d30eb3494f7c9198986bb9"
+        },
+        {
+          "key": "tracker.json",
+          "size": 1984,
+          "md5": "a7a3d757ef41725dcdfd0c832b33e61d"
+        }
+      ],
+      "record_ids": [
+        "22001607",
+        "22086573"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "22001651",
+      "latest_record_id": "22086548",
+      "pipeline_type": "processing",
+      "pipeline_name": "qsiprep",
+      "pipeline_version": "26.0.0",
+      "config_schema_version": "1.0",
+      "in_nipoppy_community": false,
+      "path": "records/22001651/22086548/files",
+      "files": [
+        {
+          "key": "bids_filter.json",
+          "size": 3,
+          "md5": "8a80554c91d9fca8acb82f023de02f11"
+        },
+        {
+          "key": "config.json",
+          "size": 1042,
+          "md5": "5ac64f6a68ae38eaf1c3a4964e385fc9"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 25307,
+          "md5": "55505edcd9d0a0bce092024fb450251a"
+        },
+        {
+          "key": "eddy_params.json",
+          "size": 408,
+          "md5": "44b70d29d91f7b356a31ebaafce494f3"
+        },
+        {
+          "key": "hpc.json",
+          "size": 139,
+          "md5": "e029963ae4d2e2cc9a6934cab89033fe"
+        },
+        {
+          "key": "invocation.json",
+          "size": 705,
+          "md5": "a55dabf3e076c93ab15d9ee1faeb7ad3"
+        },
+        {
+          "key": "invocation_gpu.json",
+          "size": 798,
+          "md5": "5c2cd9d5f81d6c00097b9492d2bb9b19"
+        },
+        {
+          "key": "pybids_ignore.json",
+          "size": 3,
+          "md5": "58e0494c51d30eb3494f7c9198986bb9"
+        },
+        {
+          "key": "tracker.json",
+          "size": 1984,
+          "md5": "a7a3d757ef41725dcdfd0c832b33e61d"
+        }
+      ],
+      "record_ids": [
+        "22001652",
+        "22086548"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "23265962",
+      "latest_record_id": "23265963",
+      "pipeline_type": "processing",
+      "pipeline_name": "deepprep",
+      "pipeline_version": "25.1.0",
+      "config_schema_version": "1.0",
+      "in_nipoppy_community": false,
+      "path": "records/23265962/23265963/files",
+      "files": [
+        {
+          "key": "config.json",
+          "size": 853,
+          "md5": "0e8e4d9d8c7da92788383279d6e6fb34"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 8782,
+          "md5": "aee8bf1e106edafeaef4bc35aed3fbd7"
+        },
+        {
+          "key": "hpc.json",
+          "size": 139,
+          "md5": "644d6ca0f8378e8640d5cc17fecca4ef"
+        },
+        {
+          "key": "invocation.json",
+          "size": 342,
+          "md5": "b04b2c9e5ea100873bb027e5cda29382"
+        },
+        {
+          "key": "tracker.json",
+          "size": 296,
+          "md5": "eca46db41171180530f3cca21a4a128a"
+        }
+      ],
+      "record_ids": [
+        "23265963"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "23266012",
+      "latest_record_id": "23266013",
+      "pipeline_type": "processing",
+      "pipeline_name": "fmriprep",
+      "pipeline_version": "25.2.5",
+      "config_schema_version": "1.0",
+      "in_nipoppy_community": false,
+      "path": "records/23266012/23266013/files",
+      "files": [
+        {
+          "key": "config.json",
+          "size": 1275,
+          "md5": "5eca9ed0947f0d39a632f8ad4a3dcc2f"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 31384,
+          "md5": "261aaebd09de220da255b38a47657e7e"
+        },
+        {
+          "key": "hpc.json",
+          "size": 140,
+          "md5": "7e9c3bdaed726fce3cd7d1da9288e39c"
+        },
+        {
+          "key": "invocation.json",
+          "size": 761,
+          "md5": "97a78a2a40990db71b6d69579e561baf"
+        },
+        {
+          "key": "tracker.json",
+          "size": 1418,
+          "md5": "1227665b969f73020d685c4398589078"
+        }
+      ],
+      "record_ids": [
+        "23266013"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "23266074",
+      "latest_record_id": "23266075",
+      "pipeline_type": "processing",
+      "pipeline_name": "mriqc",
+      "pipeline_version": "24.0.2",
+      "config_schema_version": "1.0",
+      "in_nipoppy_community": false,
+      "path": "records/23266074/23266075/files",
+      "files": [
+        {
+          "key": "config.json",
+          "size": 1009,
+          "md5": "4a25c91e29c64177b9b463c40e5c4f3a"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 17972,
+          "md5": "8731bafbe7be5cd4bf1f9c6fd8eb6413"
+        },
+        {
+          "key": "hpc.json",
+          "size": 139,
+          "md5": "dc1c3526a8b9fea0c7f4c25fad9a2b9d"
+        },
+        {
+          "key": "invocation.json",
+          "size": 509,
+          "md5": "020a4e7dc3b894bd2c8c6df9fe816ced"
+        },
+        {
+          "key": "tracker.json",
+          "size": 280,
+          "md5": "8df145d3eaa2781b700f8275dabc3568"
+        }
+      ],
+      "record_ids": [
+        "23266075"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "23266338",
+      "latest_record_id": "23266339",
+      "pipeline_type": "processing",
+      "pipeline_name": "petprep",
+      "pipeline_version": "0.0.10",
+      "config_schema_version": "1.0",
+      "in_nipoppy_community": false,
+      "path": "records/23266338/23266339/files",
+      "files": [
+        {
+          "key": "config.json",
+          "size": 1221,
+          "md5": "b259fc902ecf52b071eb65b46b49a958"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 36374,
+          "md5": "5d2b888cc3c055030277fe9aadd69214"
+        },
+        {
+          "key": "hpc.json",
+          "size": 139,
+          "md5": "6cfad60f225995a232b6f8b40b85e713"
+        },
+        {
+          "key": "invocation.json",
+          "size": 865,
+          "md5": "aaf30c0d8d10c6f7885b43f4b5d08279"
+        },
+        {
+          "key": "tracker.json",
+          "size": 7342,
+          "md5": "1fbaf1a6f2d4c953b41bd88e092aa4b3"
+        }
+      ],
+      "record_ids": [
+        "23266339"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "23268026",
+      "latest_record_id": "23268027",
+      "pipeline_type": "processing",
+      "pipeline_name": "xcp_d",
+      "pipeline_version": "26.1.1",
+      "config_schema_version": "1.0",
+      "in_nipoppy_community": false,
+      "path": "records/23268026/23268027/files",
+      "files": [
+        {
+          "key": "config.json",
+          "size": 1167,
+          "md5": "2f4136306e661d97e5b3204a6400bfc7"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 32746,
+          "md5": "eab91d88db02edae49ace7fe8ff4fc75"
+        },
+        {
+          "key": "hpc.json",
+          "size": 140,
+          "md5": "7e9c3bdaed726fce3cd7d1da9288e39c"
+        },
+        {
+          "key": "invocation.json",
+          "size": 550,
+          "md5": "1744fa692b4f39c7f9b23779cd07267c"
+        },
+        {
+          "key": "tracker.json",
+          "size": 213,
+          "md5": "e6e5f17e445bc90092f5ead45b463b0b"
+        }
+      ],
+      "record_ids": [
+        "23268027"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "23752945",
+      "latest_record_id": "23752946",
+      "pipeline_type": "extraction",
+      "pipeline_name": "fs_stats",
+      "pipeline_version": "0.3.0",
+      "config_schema_version": "1.0",
+      "in_nipoppy_community": false,
+      "path": "records/23752945/23752946/files",
+      "files": [
+        {
+          "key": "config.json",
+          "size": 947,
+          "md5": "1793ccdd65c05a84f860ef71d5a196cb"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 7739,
+          "md5": "51ede96652dacd07eeae668490e911b0"
+        },
+        {
+          "key": "fs_stats.py",
+          "size": 40811,
+          "md5": "8859fbcea6c35fce0948a4ed901f68e9"
+        },
+        {
+          "key": "hpc.json",
+          "size": 138,
+          "md5": "0b8af91dff93bb68258ab5ed1e7f24bb"
+        },
+        {
+          "key": "invocation.json",
+          "size": 579,
+          "md5": "e1d99f359bf564f9e76e6172d4da0a17"
+        }
+      ],
+      "record_ids": [
+        "23752946"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "23753436",
+      "latest_record_id": "23992846",
+      "pipeline_type": "processing",
+      "pipeline_name": "nipoppy2fedbiomed",
+      "pipeline_version": "0.1.0",
+      "config_schema_version": "1.0",
+      "in_nipoppy_community": false,
+      "path": "records/23753436/23992846/files",
+      "files": [
+        {
+          "key": "config.json",
+          "size": 639,
+          "md5": "5d35cc2eda13e558051b37a0fc74d0e7"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 5525,
+          "md5": "8e86889c0f30b8255860e2eee1cd88fe"
+        },
+        {
+          "key": "invocation-age.json",
+          "size": 1311,
+          "md5": "c6fd243447d3073cf233710fecc8ac1c"
+        },
+        {
+          "key": "invocation-sex.json",
+          "size": 1311,
+          "md5": "f1796da840d759bb6c6a83f9cbc6cc27"
+        },
+        {
+          "key": "nipoppy2fedbiomed.py",
+          "size": 9909,
+          "md5": "08bb48b87b71c2715595b2de262154e8"
+        }
+      ],
+      "record_ids": [
+        "23753437",
+        "23988781",
+        "23992846"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "24184532",
+      "latest_record_id": "24184533",
+      "pipeline_type": "extraction",
+      "pipeline_name": "giga_connectome",
+      "pipeline_version": "0.6.0",
+      "config_schema_version": "1.0",
+      "in_nipoppy_community": true,
+      "path": "records/24184532/24184533/files",
+      "files": [
+        {
+          "key": "config.json",
+          "size": 983,
+          "md5": "690689c51185f67a52430894b10be6c8"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 6346,
+          "md5": "0c3b9fe75c9eca8ce1295763127ce147"
+        },
+        {
+          "key": "hpc.json",
+          "size": 138,
+          "md5": "35ac1ab989112afb8b802c15ce0724ec"
+        },
+        {
+          "key": "invocation.json",
+          "size": 471,
+          "md5": "5f46f2afa6ea8cbeb1bd682d1bc54b78"
+        },
+        {
+          "key": "zenodo.json",
+          "size": 545,
+          "md5": "cf7e05a19cba0ef4073de8e2dec9e71b"
+        }
+      ],
+      "record_ids": [
+        "24184533"
+      ],
+      "removed_record_ids": []
+    }
+  ]
+}
