@@ -1,0 +1,139 @@
+{
+  "created": "2026-07-21T08:34:46.704004+00:00",
+  "modified": "2026-07-21T08:34:47.079919+00:00",
+  "id": 21469881,
+  "conceptrecid": "21469880",
+  "doi": "10.5281/zenodo.21469881",
+  "conceptdoi": "10.5281/zenodo.21469880",
+  "doi_url": "https://doi.org/10.5281/zenodo.21469881",
+  "metadata": {
+    "title": "samseg_long: a Nipoppy pipeline for FreeSurfer SAMSEG longitudinal segmentation",
+    "doi": "10.5281/zenodo.21469881",
+    "publication_date": "2026-07-21",
+    "description": "A Nipoppy processing pipeline that runs the FreeSurfer longitudinal workflow per participant via niwrap: mri_robust_template builds an unbiased within-subject template and resamples each session into it, then run_samseg_long performs SAMSEG longitudinal segmentation. Sessions are auto-discovered from the BIDS tree. Source: https://github.com/MatthieuJoulot/nipoppy_samseg_long",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Joulot, Matthieu",
+        "affiliation": null
+      }
+    ],
+    "keywords": [
+      "Nipoppy",
+      "pipeline_type:processing",
+      "pipeline_name:samseg_long",
+      "pipeline_version:1.0.0",
+      "schema_version:1"
+    ],
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "communities": [
+      {
+        "id": "aramis-lab"
+      },
+      {
+        "id": "nipoppy"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "21469880"
+          }
+        }
+      ]
+    }
+  },
+  "title": "samseg_long: a Nipoppy pipeline for FreeSurfer SAMSEG longitudinal segmentation",
+  "updated": "2026-07-21T08:34:47.079919+00:00",
+  "recid": "21469881",
+  "revision": 4,
+  "files": [
+    {
+      "id": "7fa5f499-c2b5-4507-8d8d-3c6e626d08a3",
+      "key": "config.json",
+      "size": 535,
+      "checksum": "md5:d9270f042894dcaf8f2ca0cc245f2a88",
+      "links": {
+        "self": "https://zenodo.org/api/records/21469881/files/config.json/content"
+      }
+    },
+    {
+      "id": "cf798078-e1a2-4934-a600-8fef9f9f31d9",
+      "key": "invocation.json",
+      "size": 329,
+      "checksum": "md5:53b656550249a6d49c703c3a6d609cce",
+      "links": {
+        "self": "https://zenodo.org/api/records/21469881/files/invocation.json/content"
+      }
+    },
+    {
+      "id": "c294b521-707a-480f-84be-0fd05840d025",
+      "key": "README.md",
+      "size": 7486,
+      "checksum": "md5:36f12013fbed1a1ad4da743d76c127e3",
+      "links": {
+        "self": "https://zenodo.org/api/records/21469881/files/README.md/content"
+      }
+    },
+    {
+      "id": "ed95b385-700b-43a2-965e-27c370a8c587",
+      "key": "requirements.txt",
+      "size": 354,
+      "checksum": "md5:80e9e5c73df76a2f19944c8d3678c17f",
+      "links": {
+        "self": "https://zenodo.org/api/records/21469881/files/requirements.txt/content"
+      }
+    },
+    {
+      "id": "6c976cbf-ede1-4218-9847-c930c1e8b0e4",
+      "key": "one_step_samseg_long.py",
+      "size": 10980,
+      "checksum": "md5:8db0381523a5ddf0d0dfe0a575a4d3a1",
+      "links": {
+        "self": "https://zenodo.org/api/records/21469881/files/one_step_samseg_long.py/content"
+      }
+    },
+    {
+      "id": "c09311c1-9aa3-4bb4-9171-e29d1e90da3e",
+      "key": "tracker.json",
+      "size": 91,
+      "checksum": "md5:55ffdd7f237074610dacb64519eb7513",
+      "links": {
+        "self": "https://zenodo.org/api/records/21469881/files/tracker.json/content"
+      }
+    },
+    {
+      "id": "7226b530-8784-4f52-97ee-7302a824cd15",
+      "key": "descriptor.json",
+      "size": 2948,
+      "checksum": "md5:75469cf9f6cd75ed62ff1092be714586",
+      "links": {
+        "self": "https://zenodo.org/api/records/21469881/files/descriptor.json/content"
+      }
+    },
+    {
+      "id": "790737a4-e837-495a-8ab0-d1079d72e94a",
+      "key": "zenodo.json",
+      "size": 708,
+      "checksum": "md5:90c33de3ededc681f0aa82f796c2c575",
+      "links": {
+        "self": "https://zenodo.org/api/records/21469881/files/zenodo.json/content"
+      }
+    }
+  ],
+  "owners": [
+    {
+      "id": "1763493"
+    }
+  ],
+  "status": "published",
+  "state": "done",
+  "submitted": true
+}
