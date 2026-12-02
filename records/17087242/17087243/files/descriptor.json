@@ -1,0 +1,128 @@
+{
+    "name": "nb_prep",
+    "description": "custom prepation for package neuroboros",
+    "tool-version": "v0.1.0",
+    "schema-version": "0.5",
+    "command-line": "[SCRIPT_PATH] [FREESURFER_OUT] [COMBINATIONS] [FILTER_STRINGS] [BIDS_DIR] [NB_DIR] [FP_OUT] [TEMPLATEFLOW_DIR] [CORTICAL_SPACE] [SUBCORTICAL_SPACE] [FD_THRESHOLD] [STD_DVARS_THRESHOLD] [MIN_CONTIGUOUS]",
+    "inputs": [
+        {
+            "name": "script_path",
+            "id": "script_path",
+            "description": "Path to the script to run.",
+            "type": "String",
+            "optional": false,
+            "value-key": "[SCRIPT_PATH]"
+        },
+        {
+            "name": "bids_dir",
+            "id": "bids_dir",
+            "type": "String",
+            "optional": true,
+            "command-line-flag": "--bids_dir",
+            "value-key": "[BIDS_DIR]"
+        },
+        {
+            "name": "freesurfer_out",
+            "id": "freesurfer_out",
+            "type": "String",
+            "optional": true,
+            "command-line-flag": "--freesurfer_out",
+            "value-key": "[FREESURFER_OUT]"
+        },
+        {
+            "name": "fp_out",
+            "id": "fp_out",
+            "type": "String",
+            "optional": true,
+            "command-line-flag": "--fp_out",
+            "value-key": "[FP_OUT]"
+        },
+        {
+            "name": "cortical_space",
+            "id": "cortical_space",
+            "type": "String",
+            "optional": true,
+            "list": true,
+            "command-line-flag": "--cortical_space",
+            "value-key": "[CORTICAL_SPACE]"
+        },
+        {
+            "name": "subcortical_space",
+            "id": "subcortical_space",
+            "type": "String",
+            "optional": true,
+            "list": true,
+            "command-line-flag": "--subcortical_space",
+            "value-key": "[SUBCORTICAL_SPACE]"
+        },
+        {
+            "name": "combinations",
+            "id": "combinations",
+            "type": "String",
+            "optional": true,
+            "list": true,
+            "command-line-flag": "--combinations",
+            "value-key": "[COMBINATIONS]"
+        },
+        {
+            "name": "filter_strings",
+            "id": "filter_strings",
+            "type": "String",
+            "optional": true,
+            "list": true,
+            "command-line-flag": "--filter_strings",
+            "value-key": "[FILTER_STRINGS]"
+        },
+        {
+            "name": "templateflow_dir",
+            "id": "templateflow_dir",
+            "type": "String",
+            "optional": true,
+            "command-line-flag": "--templateflow_dir",
+            "value-key": "[TEMPLATEFLOW_DIR]"
+        },
+        {
+            "name": "nb_dir",
+            "id": "nb_dir",
+            "type": "String",
+            "optional": true,
+            "command-line-flag": "--nb_dir",
+            "value-key": "[NB_DIR]"
+        },
+        {
+            "name": "fd_threshold",
+            "id": "fd_threshold",
+            "type": "Number",
+            "optional": true,
+            "command-line-flag": "--fd_threshold",
+            "value-key": "[FD_THRESHOLD]"
+        },
+        {
+            "name": "std_dvars_threshold",
+            "id": "std_dvars_threshold",
+            "type": "Number",
+            "optional": true,
+            "command-line-flag": "--std_dvars_threshold",
+            "value-key": "[STD_DVARS_THRESHOLD]"
+        },
+        {
+            "name": "min_contiguous",
+            "id": "min_contiguous",
+            "type": "Number",
+            "optional": true,
+            "command-line-flag": "--min_contiguous",
+            "value-key": "[MIN_CONTIGUOUS]"
+        }
+    ],
+    "suggested-resources": {
+        "cpu-cores": 1,
+        "ram": 16,
+        "walltime-estimate": 120
+    },
+    "error-codes": [
+        {
+            "code": 1,
+            "description": "Crashed"
+        }
+    ]
+}

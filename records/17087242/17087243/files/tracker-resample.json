@@ -1,0 +1,8 @@
+{
+    "PATHS": [
+        "[[NIPOPPY_BIDS_PARTICIPANT_ID]]/resampled/mni-2mm/subcortical-freesurfer/1step_fmriprep_overlap/*.npy",
+        "[[NIPOPPY_BIDS_PARTICIPANT_ID]]/resampled/onavg-ico32/l-cerebrum/1step_pial_overlap/*.npy",
+        "[[NIPOPPY_BIDS_PARTICIPANT_ID]]/resampled/onavg-ico32/r-cerebrum/1step_pial_overlap/*.npy"
+    ],
+    "PARTICIPANT_SESSION_DIR": "[[NIPOPPY_BIDS_PARTICIPANT_ID]]"
+}

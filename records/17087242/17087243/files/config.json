@@ -1,0 +1,29 @@
+{
+    "NAME": "nb_prep",
+    "VERSION": "0.1.0",
+    "STEPS": [
+        {
+            "NAME": "transform",
+            "INVOCATION_FILE": "invocation-transform.json",
+            "DESCRIPTOR_FILE": "descriptor.json",
+            "HPC_CONFIG_FILE": "hpc-transform.json",
+            "TRACKER_CONFIG_FILE": "tracker-transform.json"
+        },
+        {
+            "NAME": "resample",
+            "INVOCATION_FILE": "invocation-resample.json",
+            "DESCRIPTOR_FILE": "descriptor.json",
+            "HPC_CONFIG_FILE": "hpc-resample.json",
+            "TRACKER_CONFIG_FILE": "tracker-resample.json"
+        },
+        {
+            "NAME": "confound",
+            "INVOCATION_FILE": "invocation-confound.json",
+            "DESCRIPTOR_FILE": "descriptor.json",
+            "HPC_CONFIG_FILE": "hpc-confound.json",
+            "TRACKER_CONFIG_FILE": "tracker-confound.json"
+        }
+    ],
+    "PIPELINE_TYPE": "processing",
+    "SCHEMA_VERSION": "1"
+}

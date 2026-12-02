@@ -1,0 +1,9 @@
+{
+    "PATHS": [
+        "[[NIPOPPY_BIDS_PARTICIPANT_ID]]/confounds/*mask_timeseries.npy",
+            "[[NIPOPPY_BIDS_PARTICIPANT_ID]]/confounds/*mask_timeseries.json",
+        "[[NIPOPPY_BIDS_PARTICIPANT_ID]]/confounds/*confounds_timeseries.npy",
+        "[[NIPOPPY_BIDS_PARTICIPANT_ID]]/confounds/*confounds_timeseries.tsv"
+    ],
+    "PARTICIPANT_SESSION_DIR": "[[NIPOPPY_BIDS_PARTICIPANT_ID]]"
+}

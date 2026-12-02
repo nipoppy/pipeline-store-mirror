@@ -1,0 +1,7 @@
+{
+    "PATHS": [
+        "[[NIPOPPY_BIDS_PARTICIPANT_ID]]/xfms/onavg-ico32/*overlap_lh.npz",
+        "[[NIPOPPY_BIDS_PARTICIPANT_ID]]/xfms/onavg-ico32/*overlap_rh.npz"
+    ],
+    "PARTICIPANT_SESSION_DIR": "[[NIPOPPY_BIDS_PARTICIPANT_ID]]"
+}

@@ -1,0 +1,194 @@
+{
+  "created": "2025-09-09T16:17:00.599454+00:00",
+  "modified": "2025-09-09T16:17:01.375327+00:00",
+  "id": 17087243,
+  "conceptrecid": "17087242",
+  "doi": "10.5281/zenodo.17087243",
+  "conceptdoi": "10.5281/zenodo.17087242",
+  "doi_url": "https://doi.org/10.5281/zenodo.17087243",
+  "metadata": {
+    "title": "nb_prep-0.1.0",
+    "doi": "10.5281/zenodo.17087243",
+    "publication_date": "2025-09-09",
+    "description": "Nipoppy configuration files for nb_prep 0.1.0 pipeline",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Jiaxin (Cindy) Tu",
+        "affiliation": null
+      }
+    ],
+    "keywords": [
+      "Nipoppy",
+      "pipeline_type:processing",
+      "pipeline_name:nb_prep",
+      "pipeline_version:0.1.0",
+      "schema_version:1"
+    ],
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "17087242"
+          }
+        }
+      ]
+    }
+  },
+  "title": "nb_prep-0.1.0",
+  "updated": "2025-09-09T16:17:01.375327+00:00",
+  "recid": "17087243",
+  "revision": 4,
+  "files": [
+    {
+      "id": "227ce19b-fb26-40c0-a8bb-293f6b77f7c2",
+      "key": "resample_wf_script.py",
+      "size": 9748,
+      "checksum": "md5:ca5ec67413ec8ce024b15f303104b8b7",
+      "links": {
+        "self": "https://zenodo.org/api/records/17087243/files/resample_wf_script.py/content"
+      }
+    },
+    {
+      "id": "6d81699e-772c-49a9-b1ca-fb20d2569e9f",
+      "key": "hpc-transform.json",
+      "size": 139,
+      "checksum": "md5:aa0cfd35bd38e801ffa6ae0453774c24",
+      "links": {
+        "self": "https://zenodo.org/api/records/17087243/files/hpc-transform.json/content"
+      }
+    },
+    {
+      "id": "f66b1446-35ff-4738-b014-b99104e0a11d",
+      "key": "invocation-confound.json",
+      "size": 363,
+      "checksum": "md5:8c498f67ab35a376ba95bf63c25f0c1b",
+      "links": {
+        "self": "https://zenodo.org/api/records/17087243/files/invocation-confound.json/content"
+      }
+    },
+    {
+      "id": "84f2b40f-dda5-4c7c-8482-f30c1ca5c738",
+      "key": "invocation-resample.json",
+      "size": 449,
+      "checksum": "md5:ef3034ab4a97ebe5b07c7025c8aee7ef",
+      "links": {
+        "self": "https://zenodo.org/api/records/17087243/files/invocation-resample.json/content"
+      }
+    },
+    {
+      "id": "83265872-a8fd-4bf7-846c-b032161382a8",
+      "key": "invocation-transform.json",
+      "size": 400,
+      "checksum": "md5:7759afbf8eb6f1d4c23539b4e230a2b7",
+      "links": {
+        "self": "https://zenodo.org/api/records/17087243/files/invocation-transform.json/content"
+      }
+    },
+    {
+      "id": "c9a374cf-fa32-4254-8cde-df4e29d1fb1b",
+      "key": "README.md",
+      "size": 355,
+      "checksum": "md5:67c0adfdcc77ec0e4dd1ee6e2ba462a9",
+      "links": {
+        "self": "https://zenodo.org/api/records/17087243/files/README.md/content"
+      }
+    },
+    {
+      "id": "cd5c9df5-220a-4d79-9c64-fd3681e22f49",
+      "key": "hpc-confound.json",
+      "size": 138,
+      "checksum": "md5:9ed95835c052e0414beb0a12b9834725",
+      "links": {
+        "self": "https://zenodo.org/api/records/17087243/files/hpc-confound.json/content"
+      }
+    },
+    {
+      "id": "284cf5ef-471a-4126-b560-265916440276",
+      "key": "config.json",
+      "size": 955,
+      "checksum": "md5:3a543970412535b98b2017a7ffc2e12a",
+      "links": {
+        "self": "https://zenodo.org/api/records/17087243/files/config.json/content"
+      }
+    },
+    {
+      "id": "fd2675fd-4037-47c0-be18-44966807086f",
+      "key": "tracker-resample.json",
+      "size": 405,
+      "checksum": "md5:6f24d645ce3da13dcd90f44ed474d85a",
+      "links": {
+        "self": "https://zenodo.org/api/records/17087243/files/tracker-resample.json/content"
+      }
+    },
+    {
+      "id": "ce470d9a-ab7f-4768-b0aa-531a0a0b73da",
+      "key": "transform_wf_script.py",
+      "size": 1589,
+      "checksum": "md5:d19557e922e5fc5cd36c5e5c334d2664",
+      "links": {
+        "self": "https://zenodo.org/api/records/17087243/files/transform_wf_script.py/content"
+      }
+    },
+    {
+      "id": "3a33d14d-8448-4736-868b-a7a73d43c1e9",
+      "key": "descriptor.json",
+      "size": 3925,
+      "checksum": "md5:df55c9eef4dc2acef3871a0f1aca39c4",
+      "links": {
+        "self": "https://zenodo.org/api/records/17087243/files/descriptor.json/content"
+      }
+    },
+    {
+      "id": "0a185963-08e3-4b9a-a679-9adf04f155f6",
+      "key": "tracker-confound.json",
+      "size": 401,
+      "checksum": "md5:18c2d852fcddb997f3e380ac5c0a78e6",
+      "links": {
+        "self": "https://zenodo.org/api/records/17087243/files/tracker-confound.json/content"
+      }
+    },
+    {
+      "id": "3df1f6ac-a46c-4b6e-9edd-183285505639",
+      "key": "confound_wf_script.py",
+      "size": 2076,
+      "checksum": "md5:9b0d083f505fcf7f17402e503861c082",
+      "links": {
+        "self": "https://zenodo.org/api/records/17087243/files/confound_wf_script.py/content"
+      }
+    },
+    {
+      "id": "083b6093-4041-418e-8252-e19606b9923e",
+      "key": "hpc-resample.json",
+      "size": 139,
+      "checksum": "md5:942fe719b00f8fe16e60d238df1b523d",
+      "links": {
+        "self": "https://zenodo.org/api/records/17087243/files/hpc-resample.json/content"
+      }
+    },
+    {
+      "id": "7dce8427-0078-41ec-b20c-02debf27610d",
+      "key": "tracker-transform.json",
+      "size": 242,
+      "checksum": "md5:e8357aff32e376de68943408f3853461",
+      "links": {
+        "self": "https://zenodo.org/api/records/17087243/files/tracker-transform.json/content"
+      }
+    }
+  ],
+  "owners": [
+    {
+      "id": "1173626"
+    }
+  ],
+  "status": "published",
+  "state": "done",
+  "submitted": true
+}

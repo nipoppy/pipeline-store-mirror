@@ -1,0 +1,9 @@
+{
+    "script_path": "[[NIPOPPY_DPATH_PIPELINES]]/processing/nb_prep-0.1.0/transform_wf_script.py",
+    "freesurfer_out": "[[NIPOPPY_DPATH_DERIVATIVES]]/freesurfer/6.0.1/output/[[NIPOPPY_BIDS_PARTICIPANT_ID]]",
+    "nb_dir": "[[NIPOPPY_DPATH_PIPELINE_OUTPUT]]/[[NIPOPPY_BIDS_PARTICIPANT_ID]]",
+    "combinations":[
+        "native,1step_pial_overlap",
+        "onavg-ico32,1step_pial_overlap"
+    ]
+}

@@ -1,0 +1,8 @@
+{
+    "script_path": "[[NIPOPPY_DPATH_PIPELINES]]/processing/nb_prep-0.1.0/confound_wf_script.py",
+    "fp_out": "[[NIPOPPY_DPATH_DERIVATIVES]]/fmriprep/25.0.0/output/[[NIPOPPY_BIDS_PARTICIPANT_ID]]",
+    "nb_dir": "[[NIPOPPY_DPATH_PIPELINE_OUTPUT]]/[[NIPOPPY_BIDS_PARTICIPANT_ID]]",
+    "fd_threshold":0.2,
+    "std_dvars_threshold":1.5,
+    "min_contiguous":3
+}
