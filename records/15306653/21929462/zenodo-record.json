@@ -1,0 +1,131 @@
+{
+  "created": "2026-08-14T06:15:37.366123+00:00",
+  "modified": "2026-08-14T06:15:37.787182+00:00",
+  "id": 21929462,
+  "conceptrecid": "15306653",
+  "doi": "10.5281/zenodo.21929462",
+  "conceptdoi": "10.5281/zenodo.15306653",
+  "doi_url": "https://doi.org/10.5281/zenodo.21929462",
+  "metadata": {
+    "title": "bidscoin-4.3.2",
+    "doi": "10.5281/zenodo.21929462",
+    "publication_date": "2026-08-14",
+    "description": "Nipoppy configuration files for bidscoin 4.3.2 pipeline",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Michelle Wang",
+        "affiliation": "McGill University",
+        "orcid": "0000-0002-3432-6899"
+      }
+    ],
+    "keywords": [
+      "Nipoppy",
+      "pipeline_type:bidsification",
+      "pipeline_name:bidscoin",
+      "pipeline_version:4.3.2",
+      "schema_version:1.0"
+    ],
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "communities": [
+      {
+        "id": "nipoppy"
+      },
+      {
+        "id": "neurodatascience"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 3,
+          "is_last": false,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "15306653"
+          }
+        }
+      ]
+    }
+  },
+  "title": "bidscoin-4.3.2",
+  "updated": "2026-08-14T06:15:37.787182+00:00",
+  "recid": "21929462",
+  "revision": 3,
+  "files": [
+    {
+      "id": "2ad24ff5-1d5f-464f-b9f6-c67ca47e39d6",
+      "key": "config.json",
+      "size": 787,
+      "checksum": "md5:8b4d9a6738d7d2905bba62f2fff67c35",
+      "links": {
+        "self": "https://zenodo.org/api/records/21929462/files/config.json/content"
+      }
+    },
+    {
+      "id": "411d7803-8517-4f4a-bb19-87d01f11e417",
+      "key": "descriptor-bidscoiner.json",
+      "size": 3365,
+      "checksum": "md5:f919c78d821408d3a78bb64340561a0f",
+      "links": {
+        "self": "https://zenodo.org/api/records/21929462/files/descriptor-bidscoiner.json/content"
+      }
+    },
+    {
+      "id": "1582f229-b9f1-4042-b32f-ff0506a7e8b9",
+      "key": "descriptor-bidseditor.json",
+      "size": 1810,
+      "checksum": "md5:ab3feaa08d46c75b7e92e02888dba41c",
+      "links": {
+        "self": "https://zenodo.org/api/records/21929462/files/descriptor-bidseditor.json/content"
+      }
+    },
+    {
+      "id": "b85febc4-605c-44bd-bdcf-f63faa3d93a3",
+      "key": "descriptor-bidsmapper.json",
+      "size": 5570,
+      "checksum": "md5:c762500f43e95673379b64199ebe2211",
+      "links": {
+        "self": "https://zenodo.org/api/records/21929462/files/descriptor-bidsmapper.json/content"
+      }
+    },
+    {
+      "id": "2605d02c-e454-4670-93a6-dee9acba3673",
+      "key": "invocation-convert.json",
+      "size": 170,
+      "checksum": "md5:04eb717f19100194ea27dac83fad9118",
+      "links": {
+        "self": "https://zenodo.org/api/records/21929462/files/invocation-convert.json/content"
+      }
+    },
+    {
+      "id": "09a7e6f9-7c20-4bab-84b0-ce9135f115c2",
+      "key": "invocation-edit.json",
+      "size": 47,
+      "checksum": "md5:a155e626ab6a0f5b279509a5e2f7abe0",
+      "links": {
+        "self": "https://zenodo.org/api/records/21929462/files/invocation-edit.json/content"
+      }
+    },
+    {
+      "id": "070dcc35-3abd-4596-9261-0524bf535141",
+      "key": "invocation-prepare.json",
+      "size": 99,
+      "checksum": "md5:cfbfb087a794469b0d711a510b8e75c6",
+      "links": {
+        "self": "https://zenodo.org/api/records/21929462/files/invocation-prepare.json/content"
+      }
+    }
+  ],
+  "owners": [
+    {
+      "id": "1168605"
+    }
+  ],
+  "status": "published",
+  "state": "done",
+  "submitted": true
+}
