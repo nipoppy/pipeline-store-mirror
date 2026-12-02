@@ -1,0 +1,149 @@
+{
+  "created": "2025-05-29T18:49:16.142554+00:00",
+  "modified": "2025-05-29T18:49:16.609450+00:00",
+  "id": 15548060,
+  "conceptrecid": "15548059",
+  "doi": "10.5281/zenodo.15548060",
+  "conceptdoi": "10.5281/zenodo.15548059",
+  "doi_url": "https://doi.org/10.5281/zenodo.15548060",
+  "metadata": {
+    "title": "rabies-0.5.1",
+    "doi": "10.5281/zenodo.15548060",
+    "publication_date": "2025-05-29",
+    "description": "Nipoppy configuration files for rabies 0.5.1 pipeline",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "David Roper",
+        "affiliation": "Douglas Neuroinformatics Team"
+      }
+    ],
+    "keywords": [
+      "Nipoppy",
+      "pipeline_type:processing",
+      "pipeline_name:rabies",
+      "pipeline_version:0.5.1",
+      "schema_version:1"
+    ],
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "15548059"
+          }
+        }
+      ]
+    }
+  },
+  "title": "rabies-0.5.1",
+  "updated": "2025-05-29T18:49:16.609450+00:00",
+  "recid": "15548060",
+  "revision": 3,
+  "files": [
+    {
+      "id": "4ba9f535-6248-4550-b174-56f923360710",
+      "key": "descriptor-preprocess.json",
+      "size": 22211,
+      "checksum": "md5:7a368f70ef05536be00e48fcdb1b3485",
+      "links": {
+        "self": "https://zenodo.org/api/records/15548060/files/descriptor-preprocess.json/content"
+      }
+    },
+    {
+      "id": "20b860d0-47c1-4f4d-93a7-82f8b237b808",
+      "key": "analysis-tracking_tracker_config.json",
+      "size": 1544,
+      "checksum": "md5:2eb66b6fd22c3de9daaddab58a670344",
+      "links": {
+        "self": "https://zenodo.org/api/records/15548060/files/analysis-tracking_tracker_config.json/content"
+      }
+    },
+    {
+      "id": "aafa49e0-3f34-4e45-bef7-36f1d16cbd27",
+      "key": "confound-correction-tracking_tracker_config.json",
+      "size": 258,
+      "checksum": "md5:c0462e37229da00d0967e8788535aca6",
+      "links": {
+        "self": "https://zenodo.org/api/records/15548060/files/confound-correction-tracking_tracker_config.json/content"
+      }
+    },
+    {
+      "id": "55974a2e-0fd6-46c3-ae21-7ab774049d7f",
+      "key": "invocation-preprocess.json",
+      "size": 233,
+      "checksum": "md5:d1a0d88efee6d39d278f3cbebe8f44f4",
+      "links": {
+        "self": "https://zenodo.org/api/records/15548060/files/invocation-preprocess.json/content"
+      }
+    },
+    {
+      "id": "84b2a14b-065d-4201-948e-fe349fd59bcb",
+      "key": "invocation-analysis.json",
+      "size": 208,
+      "checksum": "md5:c8aee9016261ba1e39933b677988145d",
+      "links": {
+        "self": "https://zenodo.org/api/records/15548060/files/invocation-analysis.json/content"
+      }
+    },
+    {
+      "id": "5bfd07d2-d74c-4a1e-bbd2-47ac7675bb87",
+      "key": "preprocess-tracking_tracker_config.json",
+      "size": 2386,
+      "checksum": "md5:42ee25686970f618db19cb37dadaed2c",
+      "links": {
+        "self": "https://zenodo.org/api/records/15548060/files/preprocess-tracking_tracker_config.json/content"
+      }
+    },
+    {
+      "id": "7b70b3c6-58ca-4d48-8667-931e3f2b5c06",
+      "key": "invocation-confound-correction.json",
+      "size": 284,
+      "checksum": "md5:4d4d9b0449cf87413876af7005574c98",
+      "links": {
+        "self": "https://zenodo.org/api/records/15548060/files/invocation-confound-correction.json/content"
+      }
+    },
+    {
+      "id": "d800b6a0-3ee3-4f4b-acd6-2b895ceb99c4",
+      "key": "config.json",
+      "size": 1592,
+      "checksum": "md5:66d06961db9f52ac9e21cff8b44ef7f3",
+      "links": {
+        "self": "https://zenodo.org/api/records/15548060/files/config.json/content"
+      }
+    },
+    {
+      "id": "b53a9584-d6cd-46d0-9746-6d711cd4d250",
+      "key": "descriptor-confound-correction.json",
+      "size": 12856,
+      "checksum": "md5:d8a067370517d16bac32432bd2b82185",
+      "links": {
+        "self": "https://zenodo.org/api/records/15548060/files/descriptor-confound-correction.json/content"
+      }
+    },
+    {
+      "id": "fcb86197-79c7-4029-9dac-a6b3718d31ee",
+      "key": "descriptor-analysis.json",
+      "size": 14165,
+      "checksum": "md5:5e16e4722dcff51508d24e2047986c54",
+      "links": {
+        "self": "https://zenodo.org/api/records/15548060/files/descriptor-analysis.json/content"
+      }
+    }
+  ],
+  "owners": [
+    {
+      "id": "1331616"
+    }
+  ],
+  "status": "published",
+  "state": "done",
+  "submitted": true
+}
