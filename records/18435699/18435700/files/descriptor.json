@@ -1,0 +1,198 @@
+{
+  "name": "Mideface",
+  "description": "FreeSurfer 8 mideface tool for minimally invasive defacing of MRI images. Removes facial features while preserving brain tissue and minimizing data loss.",
+  "tool-version": "8.1.0",
+  "schema-version": "0.5",
+  "url": "https://surfer.nmr.mgh.harvard.edu/fswiki/mideface",
+  "descriptor-url": "https://github.com/CobraLab/nipoppy-pipelines/mideface-8.1.0/descriptor.json",
+  "author": "Computational Brain Anatomy Laboratory",
+  "command-line": "mideface [INPUT_FILE] [OUTPUT_FILE] [ODIR] [PICS] [CODE] [NII_FORMAT] [TMPDIR] [FILL_ZERO] [BACK_OF_HEAD] [FOREHEAD] [THREADS] [NO_SAMSEG_FAST]",
+  "container-image": {
+    "index": "docker://",
+    "image": "freesurfer/freesurfer:8.1.0",
+    "type": "singularity"
+  },
+  "inputs": [
+    {
+      "id": "input_file",
+      "name": "Input image",
+      "description": "Input anatomical MRI image to deface (typically T1-weighted, but can work with other contrasts)",
+      "type": "File",
+      "command-line-flag": "--i",
+      "value-key": "[INPUT_FILE]",
+      "optional": false
+    },
+    {
+      "id": "output_file",
+      "name": "Output defaced image",
+      "description": "Output defaced image filename. Can be .mgz, .nii, or .nii.gz format",
+      "type": "String",
+      "command-line-flag": "--o",
+      "value-key": "[OUTPUT_FILE]",
+      "optional": false
+    },
+    {
+      "id": "odir",
+      "name": "Output directory",
+      "description": "Directory for all outputs including QA files. If specified, defaced.mgz and face.mask.mgz will be saved here automatically",
+      "type": "String",
+      "command-line-flag": "--odir",
+      "value-key": "[ODIR]",
+      "optional": true
+    },
+    {
+      "id": "pics",
+      "name": "Generate QA pictures",
+      "description": "Generate before/after QA pictures (requires --odir and --code). Creates PNG snapshots and animated GIF",
+      "type": "Flag",
+      "command-line-flag": "--pics",
+      "value-key": "[PICS]",
+      "optional": true,
+      "requires-inputs": ["odir", "code"]
+    },
+    {
+      "id": "code",
+      "name": "Subject code",
+      "description": "Subject/session code for QA filenames. Used to name output pictures (e.g., codename.face-before.png)",
+      "type": "String",
+      "command-line-flag": "--code",
+      "value-key": "[CODE]",
+      "optional": true
+    },
+    {
+      "id": "nii_format",
+      "name": "Output as NIfTI compressed",
+      "description": "Save output as compressed NIfTI (.nii.gz) format when using --odir without explicit output filename",
+      "type": "Flag",
+      "command-line-flag": "--nii.gz",
+      "value-key": "[NII_FORMAT]",
+      "optional": true
+    },
+    {
+      "id": "tmpdir",
+      "name": "Temporary directory",
+      "description": "Directory for temporary files during processing",
+      "type": "String",
+      "command-line-flag": "--tmpdir",
+      "value-key": "[TMPDIR]",
+      "optional": true
+    },
+    {
+      "id": "fill_zero",
+      "name": "Fill with zeros",
+      "description": "Replace face voxels with zeros instead of random values (tissue mean for inner, background mean for outer)",
+      "type": "Flag",
+      "command-line-flag": "--fill-zero",
+      "value-key": "[FILL_ZERO]",
+      "optional": true
+    },
+    {
+      "id": "back_of_head",
+      "name": "Remove back of head",
+      "description": "Include removal of the back of the head (useful if there is wrap-around artifact)",
+      "type": "Flag",
+      "command-line-flag": "--back-of-head",
+      "value-key": "[BACK_OF_HEAD]",
+      "optional": true
+    },
+    {
+      "id": "forehead",
+      "name": "Remove forehead",
+      "description": "Include removal of the forehead in defacing",
+      "type": "Flag",
+      "command-line-flag": "--forehead",
+      "value-key": "[FOREHEAD]",
+      "optional": true
+    },
+    {
+      "id": "threads",
+      "name": "Number of threads",
+      "description": "Number of CPU threads to use for parallel processing",
+      "type": "Number",
+      "command-line-flag": "--threads",
+      "value-key": "[THREADS]",
+      "optional": true,
+      "integer": true,
+      "minimum": 1
+    },
+    {
+      "id": "no_samseg_fast",
+      "name": "Disable fast SAMSEG mode",
+      "description": "Run SAMSEG in accurate mode instead of fast mode. Increases runtime to 30-45min but produces better segmentation. Use if you need the segmentation for studies",
+      "type": "Flag",
+      "command-line-flag": "--no-samseg-fast",
+      "value-key": "[NO_SAMSEG_FAST]",
+      "optional": true
+    }
+  ],
+  "output-files": [
+    {
+      "id": "defaced_image",
+      "name": "Defaced image",
+      "description": "Defaced anatomical MRI image with face replaced by average template face",
+      "path-template": "[OUTPUT_FILE]",
+      "optional": false
+    },
+    {
+      "id": "face_mask",
+      "name": "Face mask",
+      "description": "Face segmentation mask (DO NOT DISTRIBUTE - contains information about true face)",
+      "path-template": "[ODIR]/face.mask.mgz",
+      "optional": true
+    },
+    {
+      "id": "head_surf",
+      "name": "Original head surface",
+      "description": "Surface rendering of original head including face (for QA)",
+      "path-template": "[ODIR]/head.surf",
+      "optional": true
+    },
+    {
+      "id": "head_defaced_surf",
+      "name": "Defaced head surface",
+      "description": "Surface rendering of defaced head with average face (for QA)",
+      "path-template": "[ODIR]/head.defaced.surf",
+      "optional": true
+    },
+    {
+      "id": "qa_pic_before",
+      "name": "QA picture - before defacing",
+      "description": "Snapshot of face before defacing",
+      "path-template": "[ODIR]/[CODE].face-before.png",
+      "optional": true
+    },
+    {
+      "id": "qa_pic_after",
+      "name": "QA picture - after defacing",
+      "description": "Snapshot of face after defacing showing average face with MIDEFACE watermark",
+      "path-template": "[ODIR]/[CODE].face-after.png",
+      "optional": true
+    },
+    {
+      "id": "qa_gif",
+      "name": "QA animated GIF",
+      "description": "Animated GIF toggling between before and after defacing",
+      "path-template": "[ODIR]/[CODE].face-before+after.gif",
+      "optional": true
+    },
+    {
+      "id": "samseg_cost",
+      "name": "SAMSEG registration cost",
+      "description": "Registration cost file for QA. Values > -0.8 indicate potential registration failure",
+      "path-template": "[ODIR]/samseg/cost.txt",
+      "optional": true
+    }
+  ],
+  "environment-variables": [
+    {
+      "name": "FREESURFER_HOME",
+      "value": "/opt/freesurfer",
+      "description": "FreeSurfer installation directory"
+    },
+    {
+      "name": "FS_LICENSE",
+      "value": "/opt/freesurfer/license.txt",
+      "description": "Path to FreeSurfer license file"
+    }
+  ]
+}

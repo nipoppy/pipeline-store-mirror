@@ -1,0 +1,119 @@
+{
+  "created": "2026-01-30T19:49:12.897829+00:00",
+  "modified": "2026-01-30T19:49:13.303125+00:00",
+  "id": 18435700,
+  "conceptrecid": "18435699",
+  "doi": "10.5281/zenodo.18435700",
+  "conceptdoi": "10.5281/zenodo.18435699",
+  "doi_url": "https://doi.org/10.5281/zenodo.18435700",
+  "metadata": {
+    "title": "mideface-8.1.0",
+    "doi": "10.5281/zenodo.18435700",
+    "publication_date": "2026-01-30",
+    "description": "Nipoppy configuration files for mideface 8.1.0 pipeline",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Cian Monnin",
+        "affiliation": "Douglas Research Centre, CoBrA Lab",
+        "orcid": "0000-0002-8894-1571"
+      }
+    ],
+    "keywords": [
+      "Nipoppy",
+      "pipeline_type:processing",
+      "pipeline_name:mideface",
+      "pipeline_version:8.1.0",
+      "schema_version:1"
+    ],
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "communities": [
+      {
+        "id": "cobralab"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "18435699"
+          }
+        }
+      ]
+    }
+  },
+  "title": "mideface-8.1.0",
+  "updated": "2026-01-30T19:49:13.303125+00:00",
+  "recid": "18435700",
+  "revision": 3,
+  "files": [
+    {
+      "id": "7f6d0fc2-cd0d-4667-bc46-11545afd7651",
+      "key": "config.json",
+      "size": 1068,
+      "checksum": "md5:eb7b6c32fc91b5f6118566a64e2466c9",
+      "links": {
+        "self": "https://zenodo.org/api/records/18435700/files/config.json/content"
+      }
+    },
+    {
+      "id": "31e220aa-f7c2-44c4-87b8-41f90f68e95f",
+      "key": "descriptor.json",
+      "size": 6800,
+      "checksum": "md5:273b99cf8293734b2d4d94ddda31b169",
+      "links": {
+        "self": "https://zenodo.org/api/records/18435700/files/descriptor.json/content"
+      }
+    },
+    {
+      "id": "84f0f89f-b745-4aee-8024-5b03454ccd46",
+      "key": "inv_t1.json",
+      "size": 584,
+      "checksum": "md5:733b2a492376b290457bec8be7ab2189",
+      "links": {
+        "self": "https://zenodo.org/api/records/18435700/files/inv_t1.json/content"
+      }
+    },
+    {
+      "id": "be07fcc5-5945-423f-a115-5c1eba9e77cf",
+      "key": "inv_t2.json",
+      "size": 588,
+      "checksum": "md5:450b973ea1b84cc00262a106f39e7275",
+      "links": {
+        "self": "https://zenodo.org/api/records/18435700/files/inv_t2.json/content"
+      }
+    },
+    {
+      "id": "2ab3ab2d-e653-4bf9-846f-2e15ad37ef40",
+      "key": "pybids_ignore.json",
+      "size": 38,
+      "checksum": "md5:52fc6228e52356d70953d02b5ae309d9",
+      "links": {
+        "self": "https://zenodo.org/api/records/18435700/files/pybids_ignore.json/content"
+      }
+    },
+    {
+      "id": "78d4e2ae-902c-4fbd-b781-85e35051fb15",
+      "key": "tracker.json",
+      "size": 322,
+      "checksum": "md5:13d6fbc09e6f43a6fc000da7159cfc88",
+      "links": {
+        "self": "https://zenodo.org/api/records/18435700/files/tracker.json/content"
+      }
+    }
+  ],
+  "owners": [
+    {
+      "id": "1514626"
+    }
+  ],
+  "status": "published",
+  "state": "done",
+  "submitted": true
+}
