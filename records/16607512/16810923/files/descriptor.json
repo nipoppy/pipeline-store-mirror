@@ -1,0 +1,308 @@
+{
+    "name": "fsqc",
+    "description": "Quality control of FreeSurfer output",
+    "tool-version": "2.1.1",
+    "schema-version": "0.5",
+    "command-line": "[[NIPOPPY_CONTAINER_COMMAND]] [[NIPOPPY_FPATH_CONTAINER]] [SUBJECTS_DIR] [OUTPUT_DIR] [SUBJECTS] [SUBJECTS_FILE] [SHAPE] [SCREENSHOTS] [SCREENSHOTS_HTML] [SURFACES] [SURFACES_HTML] [SURFACES_VIEWS] [SKULLSTRIP] [SKULLSTRIP_HTML] [FORNIX] [FORNIX_HTML] [HYPOTHALAMUS] [HYPOTHALAMUS_HTML] [HIPPOCAMPUS] [HIPPOCAMPUS_HTML] [HIPPOCAMPUS_LABEL] [OUTLIER] [OUTLIER_TABLE] [FASTSURFER] [NO_GROUP] [GROUP_ONLY] [EXIT_ON_ERROR] [SKIP_EXISTING] [SCREENSHOTS_BASE] [SCREENSHOTS_OVERLAY] [SCREENSHOTS_VIEWS] [SCREENSHOTS_LAYOUT] [MORE_HELP]",
+    "inputs": [
+        {
+            "name": "subjects_dir",
+            "id": "subjects_dir",
+            "description": "subjects directory with a set of Freesurfer processed individual datasets.",
+            "type": "String",
+            "optional": false,
+            "command-line-flag": "--subjects_dir",
+            "value-key": "[SUBJECTS_DIR]"
+        },
+        {
+            "name": "output_dir",
+            "id": "output_dir",
+            "description": "output directory",
+            "type": "String",
+            "optional": false,
+            "command-line-flag": "--output_dir",
+            "value-key": "[OUTPUT_DIR]"
+        },
+        {
+            "name": "subjects",
+            "id": "subjects",
+            "description": "list of subject IDs. If omitted, all suitable sub-directories within the subjects directory will be used.",
+            "type": "String",
+            "list": true,
+            "optional": true,
+            "command-line-flag": "--subjects",
+            "value-key": "[SUBJECTS]"
+        },
+        {
+            "name": "subjects_file",
+            "id": "subjects_file",
+            "description": "filename with list of subject IDs (one per line). If omitted, all suitable sub-directories within the subjects directory will be used.",
+            "type": "String",
+            "optional": true,
+            "command-line-flag": "--subjects-file",
+            "value-key": "[SUBJECTS_FILE]"
+        },
+        {
+            "name": "shape",
+            "id": "shape",
+            "description": "run shape analysis",
+            "type": "Flag",
+            "optional": true,
+            "command-line-flag": "--shape",
+            "value-key": "[SHAPE]"
+        },
+        {
+            "name": "screenshots",
+            "id": "screenshots",
+            "description": "create screenshots of individual brains",
+            "type": "Flag",
+            "optional": true,
+            "command-line-flag": "--screenshots",
+            "value-key": "[SCREENSHOTS]"
+        },
+        {
+            "name": "screenshots_html",
+            "id": "screenshots_html",
+            "description": "create screenshots of individual brains with html summary page",
+            "type": "Flag",
+            "optional": true,
+            "command-line-flag": "--screenshots-html",
+            "value-key": "[SCREENSHOTS_HTML]"
+        },
+        {
+            "name": "surfaces",
+            "id": "surfaces",
+            "description": "create surface plots of individual brains",
+            "type": "Flag",
+            "optional": true,
+            "command-line-flag": "--surfaces",
+            "value-key": "[SURFACES]"
+        },
+        {
+            "name": "surfaces_html",
+            "id": "surfaces_html",
+            "description": "create surface plots of individual brains with html summary page",
+            "type": "Flag",
+            "optional": true,
+            "command-line-flag": "--surfaces-html",
+            "value-key": "[SURFACES_HTML]"
+        },
+        {
+            "name": "surfaces_views",
+            "id": "surfaces_views",
+            "description": "Specify camera views for surface images. Choose from: anterior, posterior, left, right, superior, inferior",
+            "type": "String",
+            "list": true,
+            "optional": true,
+            "default-value": [
+                "left",
+                "right",
+                "superior",
+                "inferior"
+            ],
+            "command-line-flag": "--surfaces_views",
+            "value-key": "[SURFACES_VIEWS]"
+        },
+        {
+            "name": "skullstrip",
+            "id": "skullstrip",
+            "description": "create brainmask plots of individual brains",
+            "type": "Flag",
+            "optional": true,
+            "command-line-flag": "--skullstrip",
+            "value-key": "[SKULLSTRIP]"
+        },
+        {
+            "name": "skullstrip_html",
+            "id": "skullstrip_html",
+            "description": "create brainmask plots of individual brains with html summary page",
+            "type": "Flag",
+            "optional": true,
+            "command-line-flag": "--skullstrip-html",
+            "value-key": "[SKULLSTRIP_HTML]"
+        },
+        {
+            "name": "fornix",
+            "id": "fornix",
+            "description": "check fornix segmentation",
+            "type": "Flag",
+            "optional": true,
+            "command-line-flag": "--fornix",
+            "value-key": "[FORNIX]"
+        },
+        {
+            "name": "fornix_html",
+            "id": "fornix_html",
+            "description": "check fornix segmentation and create html summary page",
+            "type": "Flag",
+            "optional": true,
+            "command-line-flag": "--fornix-html",
+            "value-key": "[FORNIX_HTML]"
+        },
+        {
+            "name": "hypothalamus",
+            "id": "hypothalamus",
+            "description": "check hypothalamus segmentation",
+            "type": "Flag",
+            "optional": true,
+            "command-line-flag": "--hypothalamus",
+            "value-key": "[HYPOTHALAMUS]"
+        },
+        {
+            "name": "hypothalamus_html",
+            "id": "hypothalamus_html",
+            "description": "check hypothalamus segmentation and create html summary page for evaluation",
+            "type": "Flag",
+            "optional": true,
+            "command-line-flag": "--hypothalamus-html",
+            "value-key": "[HYPOTHALAMUS_HTML]"
+        },
+        {
+            "name": "hippocampus",
+            "id": "hippocampus",
+            "description": "check hippocampus segmentation",
+            "type": "Flag",
+            "optional": true,
+            "command-line-flag": "--hippocampus",
+            "value-key": "[HIPPOCAMPUS]"
+        },
+        {
+            "name": "hippocampus_html",
+            "id": "hippocampus_html",
+            "description": "check hippocampus segmentation and create html summary page for evaluation",
+            "type": "Flag",
+            "optional": true,
+            "command-line-flag": "--hippocampus-html",
+            "value-key": "[HIPPOCAMPUS_HTML]"
+        },
+        {
+            "name": "hippocampus_label",
+            "id": "hippocampus_label",
+            "description": "specify custom label for hippocampal segmentation files",
+            "type": "String",
+            "optional": true,
+            "command-line-flag": "--hippocampus-label",
+            "value-key": "[HIPPOCAMPUS_LABEL]"
+        },
+        {
+            "name": "outlier",
+            "id": "outlier",
+            "description": "run outlier detection",
+            "type": "Flag",
+            "optional": true,
+            "command-line-flag": "--outlier",
+            "value-key": "[OUTLIER]"
+        },
+        {
+            "name": "outlier_table",
+            "id": "outlier_table",
+            "description": "specify normative values",
+            "type": "String",
+            "optional": true,
+            "command-line-flag": "--outlier-table",
+            "value-key": "[OUTLIER_TABLE]"
+        },
+        {
+            "name": "fastsurfer",
+            "id": "fastsurfer",
+            "description": "use FastSurfer output",
+            "type": "Flag",
+            "optional": true,
+            "command-line-flag": "--fastsurfer",
+            "value-key": "[FASTSURFER]"
+        },
+        {
+            "name": "no_group",
+            "id": "no_group",
+            "description": "run script in subject-level mode",
+            "type": "Flag",
+            "optional": true,
+            "command-line-flag": "--no-group",
+            "value-key": "[NO_GROUP]"
+        },
+        {
+            "name": "group_only",
+            "id": "group_only",
+            "description": "run script in group mode",
+            "type": "Flag",
+            "optional": true,
+            "command-line-flag": "--group-only",
+            "value-key": "[GROUP_ONLY]"
+        },
+        {
+            "name": "exit_on_error",
+            "id": "exit_on_error",
+            "description": "terminate the program when encountering an error",
+            "type": "Flag",
+            "optional": true,
+            "command-line-flag": "--exit-on-error",
+            "value-key": "[EXIT_ON_ERROR]"
+        },
+        {
+            "name": "skip_existing",
+            "id": "skip_existing",
+            "description": "skip processing if output already exists",
+            "type": "Flag",
+            "optional": true,
+            "command-line-flag": "--skip-existing",
+            "value-key": "[SKIP_EXISTING]"
+        },
+        {
+            "name": "screenshots_base",
+            "id": "screenshots_base",
+            "description": "base image for screenshots",
+            "type": "String",
+            "optional": true,
+            "default-value": "default",
+            "command-line-flag": "--screenshots_base",
+            "value-key": "[SCREENSHOTS_BASE]"
+        },
+        {
+            "name": "screenshots_overlay",
+            "id": "screenshots_overlay",
+            "description": "overlay image for screenshots",
+            "type": "String",
+            "optional": true,
+            "default-value": "default",
+            "command-line-flag": "--screenshots_overlay",
+            "value-key": "[SCREENSHOTS_OVERLAY]"
+        },
+        {
+            "name": "screenshots_views",
+            "id": "screenshots_views",
+            "description": "view specification for screenshots",
+            "type": "String",
+            "list": true,
+            "optional": true,
+            "default-value": ["default"],
+            "command-line-flag": "--screenshots_views",
+            "value-key": "[SCREENSHOTS_VIEWS]"
+        },
+        {
+            "name": "screenshots_layout",
+            "id": "screenshots_layout",
+            "description": "layout for screenshots",
+            "type": "String",
+            "list": true,
+            "optional": true,
+            "default-value": ["default"],
+            "command-line-flag": "--screenshots_layout",
+            "value-key": "[SCREENSHOTS_LAYOUT]"
+        },
+        {
+            "name": "more_help",
+            "id": "more_help",
+            "description": "display extensive help message and exit",
+            "type": "Flag",
+            "optional": true,
+            "command-line-flag": "--more-help",
+            "value-key": "[MORE_HELP]"
+        }
+    ],
+    "tags": {},
+    "suggested-resources": {
+        "cpu-cores": 1,
+        "ram": 1,
+        "walltime-estimate": 60
+    }
+}

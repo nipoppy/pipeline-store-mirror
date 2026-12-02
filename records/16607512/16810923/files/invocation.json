@@ -1,0 +1,13 @@
+{
+  "subjects_dir": "[[NIPOPPY_DPATH_DERIVATIVES]]/freesurfer/[[FREESURFER_VERSION]]/output/[[NIPOPPY_BIDS_SESSION_ID]]",
+  "output_dir": "[[NIPOPPY_DPATH_PIPELINE_OUTPUT]]/[[NIPOPPY_BIDS_SESSION_ID]]",
+  "screenshots_html": true,
+  "screenshots_overlay": "aparc+aseg.mgz",
+  "screenshots_views": ["x=-20", "x=-10", "x=10", "x=20", "y=-10", "y=0", "y=10", "y=20", "z=0", "z=10", "z=20", "z=30"],
+  "screenshots_layout": ["3", "4"],
+  "surfaces_html": true,
+  "skullstrip_html": true,
+  "hypothalamus_html": true,
+  "hippocampus_html": true,
+  "hippocampus_label": "T1.v22"
+}

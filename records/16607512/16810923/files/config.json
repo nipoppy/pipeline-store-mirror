@@ -1,0 +1,20 @@
+{
+    "NAME": "fsqc",
+    "VERSION": "2.1.1",
+    "CONTAINER_INFO": {
+        "FILE": "[[NIPOPPY_DPATH_CONTAINERS]]/[[PIPELINE_NAME]]_[[PIPELINE_VERSION]].sif",
+        "URI": "docker://deepmi/[[PIPELINE_NAME]]:[[PIPELINE_VERSION]]"
+    },
+    "STEPS": [
+        {
+            "INVOCATION_FILE": "invocation.json",
+            "DESCRIPTOR_FILE": "descriptor.json",
+            "ANALYSIS_LEVEL": "session"
+        }
+    ],
+    "VARIABLES": {
+        "FREESURFER_VERSION": "FreeSurfer software version used"
+    },
+    "PIPELINE_TYPE": "processing",
+    "SCHEMA_VERSION": "1"
+}

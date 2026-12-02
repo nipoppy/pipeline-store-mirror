@@ -1,0 +1,109 @@
+{
+  "created": "2025-08-12T08:25:30.474121+00:00",
+  "modified": "2025-08-18T12:19:42.925132+00:00",
+  "id": 16810923,
+  "conceptrecid": "16607512",
+  "doi": "10.5281/zenodo.16810923",
+  "conceptdoi": "10.5281/zenodo.16607512",
+  "doi_url": "https://doi.org/10.5281/zenodo.16810923",
+  "metadata": {
+    "title": "fsqc-2.1.1",
+    "doi": "10.5281/zenodo.16810923",
+    "publication_date": "2025-08-12",
+    "description": "<p>Nipoppy configuration files for fsqc 2.1.1 pipeline</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "d'Angremont, Emile",
+        "affiliation": "Amsterdam UMC Location Vrije Universiteit Amsterdam",
+        "orcid": "0000-0002-5468-8811"
+      },
+      {
+        "name": "van Heese, Eva",
+        "affiliation": "Amsterdam UMC Location Vrije Universiteit Amsterdam",
+        "orcid": "0000-0002-1954-5014"
+      }
+    ],
+    "keywords": [
+      "Nipoppy",
+      "pipeline_tipe:processing",
+      "pipeline_name:fsqc",
+      "pipeline_version:2.1.1",
+      "schema_version:1"
+    ],
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "communities": [
+      {
+        "id": "enigma-pd"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 3,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "16607512"
+          }
+        }
+      ]
+    }
+  },
+  "title": "fsqc-2.1.1",
+  "updated": "2025-08-18T12:19:42.925132+00:00",
+  "recid": "16810923",
+  "revision": 6,
+  "files": [
+    {
+      "id": "3addf922-d860-446d-a8ec-067acea7b62b",
+      "key": "descriptor.json",
+      "size": 11240,
+      "checksum": "md5:db2c330d6d73216bf70ea8b3ebc2b424",
+      "links": {
+        "self": "https://zenodo.org/api/records/16810923/files/descriptor.json/content"
+      }
+    },
+    {
+      "id": "fae854de-4fe4-47ab-bb82-d3ee22caaf20",
+      "key": "invocation.json",
+      "size": 575,
+      "checksum": "md5:30f817dadfbe334794c1ad58d3b69799",
+      "links": {
+        "self": "https://zenodo.org/api/records/16810923/files/invocation.json/content"
+      }
+    },
+    {
+      "id": "dd63a0f4-374a-457e-a1d2-993d7a0f09c4",
+      "key": "config.json",
+      "size": 576,
+      "checksum": "md5:d49c08e66d7af44f7a32c4dbc9c7f9a4",
+      "links": {
+        "self": "https://zenodo.org/api/records/16810923/files/config.json/content"
+      }
+    },
+    {
+      "id": "7f07f936-8932-479c-8e6e-e0db8af28f8f",
+      "key": "tracker_config.json",
+      "size": 256,
+      "checksum": "md5:4f2334cc04cf720abe936afb66da92aa",
+      "links": {
+        "self": "https://zenodo.org/api/records/16810923/files/tracker_config.json/content"
+      }
+    }
+  ],
+  "owners": [
+    {
+      "id": "1321056"
+    }
+  ],
+  "status": "published",
+  "state": "done",
+  "submitted": true
+}
