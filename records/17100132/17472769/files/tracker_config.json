@@ -1,0 +1,7 @@
+{
+    "PATHS": [
+        "[[NIPOPPY_BIDS_SESSION_ID]]/fsqc-results.csv",
+        "[[NIPOPPY_BIDS_SESSION_ID]]/fsqc-results.html",
+        "[[NIPOPPY_BIDS_SESSION_ID]]/screenshots/[[NIPOPPY_BIDS_PARTICIPANT_ID]]/[[NIPOPPY_BIDS_PARTICIPANT_ID]].png"
+    ]
+}
