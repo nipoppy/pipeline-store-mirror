@@ -1,0 +1,13 @@
+{
+    "title": "Fmriprep Ciftify Pipeline",
+    "description": "Config and Tracker files for running Ciftify",
+    "creators": [
+        {
+            "person_or_org": {
+                "given_name": "Salim",
+                "family_name": "Mansour",
+                "type": "personal"
+            }
+        }
+    ]
+}

@@ -1,0 +1,13 @@
+{
+    "PATHS": [
+        "[[NIPOPPY_BIDS_PARTICIPANT_ID]]/MNINonLinear/Results/[[NIPOPPY_BIDS_SESSION_ID]]*_desc-preproc/[[NIPOPPY_BIDS_SESSION_ID]]*_desc-preproc.nii.gz",
+        "[[NIPOPPY_BIDS_PARTICIPANT_ID]]/MNINonLinear/Results/[[NIPOPPY_BIDS_SESSION_ID]]*_desc-preproc/[[NIPOPPY_BIDS_SESSION_ID]]*_desc-preproc_Atlas_s0.dtseries.nii",
+        "[[NIPOPPY_BIDS_PARTICIPANT_ID]]/MNINonLinear/fsaverage_LR32k/[[NIPOPPY_BIDS_PARTICIPANT_ID]].L.midthickness.32k_fs_LR.surf.gii",
+        "[[NIPOPPY_BIDS_PARTICIPANT_ID]]/MNINonLinear/fsaverage_LR32k/[[NIPOPPY_BIDS_PARTICIPANT_ID]].R.midthickness.32k_fs_LR.surf.gii",
+        "[[NIPOPPY_BIDS_PARTICIPANT_ID]]/T1w/T1w.nii.gz",
+        "[[NIPOPPY_BIDS_PARTICIPANT_ID]]/T1w/T1w_brain.nii.gz",
+        "[[NIPOPPY_BIDS_PARTICIPANT_ID]]/T1w/wmparc.nii.gz",
+        "[[NIPOPPY_BIDS_PARTICIPANT_ID]]/T1w/brainmask_fs.nii.gz"
+    ],
+    "PARTICIPANT_SESSION_DIR": "[[NIPOPPY_BIDS_PARTICIPANT_ID]]"
+}

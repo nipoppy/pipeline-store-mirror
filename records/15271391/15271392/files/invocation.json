@@ -1,0 +1,8 @@
+{
+    "bids_dir": "[[NIPOPPY_DPATH_BIDS]]",
+    "output_dir": "[[NIPOPPY_DPATH_PIPELINE_OUTPUT]]",
+    "analysis_level": "participant",
+    "n_cpus": 4,
+    "freesurfer_license": "[[FREESURFER_LICENSE_FILE]]",
+    "verbose": true
+}

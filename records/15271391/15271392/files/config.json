@@ -1,0 +1,32 @@
+{
+    "NAME": "fmriprep_ciftify",
+    "VERSION": "2.3.3",
+    "VARIABLES": {
+        "FREESURFER_LICENSE_FILE": "Path to FreeSurfer license file",
+        "TEMPLATEFLOW_HOME": "Path to the directory where TemplateFlow will store templates (can be empty)"
+    },
+    "CONTAINER_INFO": {
+        "FILE": "[[NIPOPPY_DPATH_CONTAINERS]]/[[PIPELINE_NAME]]_[[PIPELINE_VERSION]].sif",
+        "URI": "docker://tigrlab/[[PIPELINE_NAME]]:1.3.2-2.3.3"
+    },
+    "CONTAINER_CONFIG": {
+        "ENV_VARS": {
+            "TEMPLATEFLOW_HOME": "[[TEMPLATEFLOW_HOME]]"
+        },
+        "ARGS": [
+            "--bind",
+            "[[FREESURFER_LICENSE_FILE]]",
+            "--bind",
+            "[[TEMPLATEFLOW_HOME]]"
+        ]
+    },
+    "STEPS": [
+        {
+            "INVOCATION_FILE": "invocation.json",
+            "DESCRIPTOR_FILE": "descriptor.json",
+            "TRACKER_CONFIG_FILE": "tracker.json"
+        }
+    ],
+    "PIPELINE_TYPE": "processing",
+    "SCHEMA_VERSION": "1"
+}
