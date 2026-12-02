@@ -1,0 +1,105 @@
+{
+  "created": "2026-10-29T04:16:51.828217+00:00",
+  "modified": "2026-10-29T04:16:52.276499+00:00",
+  "id": 23753437,
+  "conceptrecid": "23753436",
+  "doi": "10.5281/zenodo.23753437",
+  "conceptdoi": "10.5281/zenodo.23753436",
+  "doi_url": "https://doi.org/10.5281/zenodo.23753437",
+  "metadata": {
+    "title": "nipoppy2fedbiomed-0.1.0",
+    "doi": "10.5281/zenodo.23753437",
+    "publication_date": "2026-10-29",
+    "description": "Nipoppy configuration files for nipoppy2fedbiomed 0.1.0 pipeline",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Michelle Wang",
+        "affiliation": "McGill University",
+        "orcid": "0000-0002-3432-6899"
+      }
+    ],
+    "keywords": [
+      "Nipoppy",
+      "pipeline_type:processing",
+      "pipeline_name:nipoppy2fedbiomed",
+      "pipeline_version:0.1.0",
+      "schema_version:1.0"
+    ],
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": false,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "23753436"
+          }
+        }
+      ]
+    }
+  },
+  "title": "nipoppy2fedbiomed-0.1.0",
+  "updated": "2026-10-29T04:16:52.276499+00:00",
+  "recid": "23753437",
+  "revision": 4,
+  "files": [
+    {
+      "id": "2a561fce-2494-44ae-b15f-21a32c263027",
+      "key": "config.json",
+      "size": 639,
+      "checksum": "md5:5d35cc2eda13e558051b37a0fc74d0e7",
+      "links": {
+        "self": "https://zenodo.org/api/records/23753437/files/config.json/content"
+      }
+    },
+    {
+      "id": "cfc730e1-8804-46d9-88bd-c72c0be1b5de",
+      "key": "descriptor.json",
+      "size": 4015,
+      "checksum": "md5:2c8235d8d92a85d340790f9fda6ccf58",
+      "links": {
+        "self": "https://zenodo.org/api/records/23753437/files/descriptor.json/content"
+      }
+    },
+    {
+      "id": "955a013f-fc7f-4e0c-b093-f589a5dbea03",
+      "key": "invocation-age.json",
+      "size": 596,
+      "checksum": "md5:0e1a227d5e6b34d236753ada717cb89b",
+      "links": {
+        "self": "https://zenodo.org/api/records/23753437/files/invocation-age.json/content"
+      }
+    },
+    {
+      "id": "9927dbcf-b14e-47ad-b432-bf7a55ed28e9",
+      "key": "nipoppy2fedbiomed.py",
+      "size": 5673,
+      "checksum": "md5:5ab82896de2d0fea518522bce2aa5b70",
+      "links": {
+        "self": "https://zenodo.org/api/records/23753437/files/nipoppy2fedbiomed.py/content"
+      }
+    },
+    {
+      "id": "412c1cef-d6f5-4782-9054-3228781f89dc",
+      "key": "invocation-sex.json",
+      "size": 596,
+      "checksum": "md5:96a9cfc31bb73104ae23aaf4fe53cc8b",
+      "links": {
+        "self": "https://zenodo.org/api/records/23753437/files/invocation-sex.json/content"
+      }
+    }
+  ],
+  "owners": [
+    {
+      "id": "1168605"
+    }
+  ],
+  "status": "published",
+  "state": "done",
+  "submitted": true
+}
