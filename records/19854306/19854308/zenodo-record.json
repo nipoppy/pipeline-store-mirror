@@ -1,0 +1,108 @@
+{
+  "created": "2026-04-28T12:39:55.555329+00:00",
+  "modified": "2026-04-30T14:42:20.218665+00:00",
+  "id": 19854308,
+  "conceptrecid": "19854306",
+  "doi": "10.5281/zenodo.19854308",
+  "conceptdoi": "10.5281/zenodo.19854306",
+  "doi_url": "https://doi.org/10.5281/zenodo.19854308",
+  "metadata": {
+    "title": "petprep-0.0.5",
+    "doi": "10.5281/zenodo.19854308",
+    "publication_date": "2026-04-28",
+    "description": "<p>Nipoppy configuration files for the petprep 0.0.5 pipeline</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Norgaard, Martin",
+        "affiliation": "University of Copenhagen",
+        "orcid": "0000-0003-2131-5688"
+      }
+    ],
+    "keywords": [
+      "Nipoppy",
+      "pipeline_type:processing",
+      "pipeline_name:petprep",
+      "pipeline_version:0.0.5",
+      "schema_version:1"
+    ],
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "19854306"
+          }
+        }
+      ]
+    }
+  },
+  "title": "petprep-0.0.5",
+  "updated": "2026-04-30T14:42:20.218665+00:00",
+  "recid": "19854308",
+  "revision": 10,
+  "files": [
+    {
+      "id": "ecca84b6-680e-4ac0-b68d-19c4b2b5d144",
+      "key": "petprep-invocation.json",
+      "size": 739,
+      "checksum": "md5:d0c4d60c0e0277b8d980d192f93b9a6a",
+      "links": {
+        "self": "https://zenodo.org/api/records/19854308/files/petprep-invocation.json/content"
+      }
+    },
+    {
+      "id": "6d25551d-54d7-466d-af44-ce9883e80a21",
+      "key": "hpc.json",
+      "size": 140,
+      "checksum": "md5:4e4fb8fc94333394c824f1e3adab1277",
+      "links": {
+        "self": "https://zenodo.org/api/records/19854308/files/hpc.json/content"
+      }
+    },
+    {
+      "id": "adacf39d-0017-4f7c-8d56-79d50b27d4c1",
+      "key": "petprep-descriptor.json",
+      "size": 18434,
+      "checksum": "md5:aa7e554ac1d7b8bd0ea994f927059148",
+      "links": {
+        "self": "https://zenodo.org/api/records/19854308/files/petprep-descriptor.json/content"
+      }
+    },
+    {
+      "id": "5b9cd73a-809e-4f00-b868-dd32f9d21e86",
+      "key": "config.json",
+      "size": 1046,
+      "checksum": "md5:9729f0f4467703b6bfaf8db060f0358b",
+      "links": {
+        "self": "https://zenodo.org/api/records/19854308/files/config.json/content"
+      }
+    },
+    {
+      "id": "3f03d968-4855-4236-ac68-988d9bb0a021",
+      "key": "tracker.json",
+      "size": 9862,
+      "checksum": "md5:d107cbde3d397e7993c34185e963340e",
+      "links": {
+        "self": "https://zenodo.org/api/records/19854308/files/tracker.json/content"
+      }
+    }
+  ],
+  "owners": [
+    {
+      "id": "1628257"
+    }
+  ],
+  "status": "published",
+  "state": "done",
+  "submitted": true
+}

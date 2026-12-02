@@ -1,0 +1,690 @@
+{
+  "name": "petprep",
+  "tool-version": "0.0.5",
+  "schema-version": "0.5",
+  "description": "PETPrep PET preprocessing pipeline",
+  "command-line": "petprep [BIDS_DIR] [OUTPUT_DIR] participant [SKIP_BIDS_VALIDATION] [PARTICIPANT_LABEL] [SESSION_LABEL] [TRACER_LABEL] [RUN_LABEL] [COMBINE_RUNS] [TASK_ID] [BIDS_FILTER_FILE] [DERIVATIVES] [BIDS_DATABASE_DIR] [NPROCS] [OMP_NTHREADS] [MEM] [LOW_MEM] [USE_PLUGIN] [SLOPPY] [ANAT_ONLY] [LEVEL] [BOILERPLATE_ONLY] [REPORTS_ONLY] [IGNORE] [OUTPUT_SPACES] [LONGITUDINAL] [PET2ANAT_DOF] [PET2ANAT_METHOD] [ANATREF] [RANDOM_SEED] [OUTPUT_LAYOUT] [AGGREGATE_SESSION_REPORTS] [MEDIAL_SURFACE_NAN] [PROJECT_GOODVOXELS] [MD_ONLY_BOILERPLATE] [CIFTI_OUTPUT] [NO_MSM] [RETURN_ALL_COMPONENTS] [FD_SPIKE_THRESHOLD] [DVARS_SPIKE_THRESHOLD] [SKULL_STRIP_TEMPLATE] [SKULL_STRIP_FIXED_SEED] [SKULL_STRIP_T1W] [FS_LICENSE_FILE] [NO_SUBMM_RECON] [FS_SUBJECTS_DIR] [FS_NO_RECONALL] [FS_NO_RESUME] [HMC_FWHM] [HMC_START_TIME] [HMC_INIT_FRAME] [HMC_INIT_FRAME_FIX] [HMC_OFF] [PETREF] [SEG] [REF_MASK_NAME] [REF_MASK_INDEX] [PVC_TOOL] [PVC_METHOD] [PVC_PSF] [TRACK_CARBON] [COUNTRY_CODE] [VERBOSE] [WORK_DIR] [CLEAN_WORKDIR] [RESOURCE_MONITOR] [CONFIG_FILE] [WRITE_GRAPH] [STOP_ON_FIRST_CRASH] [NOTRACK] [DEBUG]",
+  "container-image": {
+    "image": "nipreps/petprep:0.0.5",
+    "type": "docker"
+  },
+  "inputs": [
+    {
+      "id": "bids_dir",
+      "name": "BIDS directory",
+      "type": "String",
+      "value-key": "[BIDS_DIR]"
+    },
+    {
+      "id": "output_dir",
+      "name": "Output directory",
+      "type": "String",
+      "value-key": "[OUTPUT_DIR]"
+    },
+    {
+      "id": "skip_bids_validation",
+      "name": "Skip BIDS validation",
+      "type": "Flag",
+      "optional": true,
+      "value-key": "[SKIP_BIDS_VALIDATION]",
+      "command-line-flag": "--skip-bids-validation"
+    },
+    {
+      "id": "participant_label",
+      "name": "Participant label(s)",
+      "type": "String",
+      "optional": true,
+      "list": true,
+      "value-key": "[PARTICIPANT_LABEL]",
+      "command-line-flag": "--participant-label"
+    },
+    {
+      "id": "session_label",
+      "name": "Session label(s)",
+      "type": "String",
+      "optional": true,
+      "list": true,
+      "value-key": "[SESSION_LABEL]",
+      "command-line-flag": "--session-label"
+    },
+    {
+      "id": "tracer_label",
+      "name": "Tracer label(s)",
+      "type": "String",
+      "optional": true,
+      "list": true,
+      "value-key": "[TRACER_LABEL]",
+      "command-line-flag": "--tracer-label"
+    },
+    {
+      "id": "run_label",
+      "name": "Run label(s)",
+      "type": "String",
+      "optional": true,
+      "list": true,
+      "value-key": "[RUN_LABEL]",
+      "command-line-flag": "--run-label"
+    },
+    {
+      "id": "combine_runs",
+      "name": "Combine PET runs",
+      "type": "Flag",
+      "optional": true,
+      "value-key": "[COMBINE_RUNS]",
+      "command-line-flag": "--combine-runs"
+    },
+    {
+      "id": "task_id",
+      "name": "Task ID",
+      "type": "String",
+      "optional": true,
+      "value-key": "[TASK_ID]",
+      "command-line-flag": "--task-id"
+    },
+    {
+      "id": "bids_filter_file",
+      "name": "BIDS filter file",
+      "type": "File",
+      "optional": true,
+      "value-key": "[BIDS_FILTER_FILE]",
+      "command-line-flag": "--bids-filter-file"
+    },
+    {
+      "id": "derivatives",
+      "name": "Precomputed derivatives",
+      "type": "String",
+      "optional": true,
+      "list": true,
+      "value-key": "[DERIVATIVES]",
+      "command-line-flag": "--derivatives"
+    },
+    {
+      "id": "bids_database_dir",
+      "name": "PyBIDS database directory",
+      "type": "String",
+      "optional": true,
+      "value-key": "[BIDS_DATABASE_DIR]",
+      "command-line-flag": "--bids-database-dir"
+    },
+    {
+      "id": "nprocs",
+      "name": "Maximum total processes/threads",
+      "type": "Number",
+      "optional": true,
+      "value-key": "[NPROCS]",
+      "command-line-flag": "--nprocs"
+    },
+    {
+      "id": "omp_nthreads",
+      "name": "Threads per process",
+      "type": "Number",
+      "optional": true,
+      "value-key": "[OMP_NTHREADS]",
+      "command-line-flag": "--omp-nthreads"
+    },
+    {
+      "id": "mem",
+      "name": "Memory limit",
+      "type": "String",
+      "optional": true,
+      "value-key": "[MEM]",
+      "command-line-flag": "--mem"
+    },
+    {
+      "id": "low_mem",
+      "name": "Reduce memory usage",
+      "type": "Flag",
+      "optional": true,
+      "value-key": "[LOW_MEM]",
+      "command-line-flag": "--low-mem"
+    },
+    {
+      "id": "use_plugin",
+      "name": "Nipype plugin configuration file",
+      "type": "File",
+      "optional": true,
+      "value-key": "[USE_PLUGIN]",
+      "command-line-flag": "--use-plugin"
+    },
+    {
+      "id": "sloppy",
+      "name": "Use low-quality tools for speed",
+      "type": "Flag",
+      "optional": true,
+      "value-key": "[SLOPPY]",
+      "command-line-flag": "--sloppy"
+    },
+    {
+      "id": "anat_only",
+      "name": "Run anatomical workflows only",
+      "type": "Flag",
+      "optional": true,
+      "value-key": "[ANAT_ONLY]",
+      "command-line-flag": "--anat-only"
+    },
+    {
+      "id": "level",
+      "name": "Processing level",
+      "type": "String",
+      "optional": true,
+      "value-key": "[LEVEL]",
+      "command-line-flag": "--level",
+      "value-choices": [
+        "minimal",
+        "resampling",
+        "full"
+      ]
+    },
+    {
+      "id": "boilerplate_only",
+      "name": "Generate boilerplate only",
+      "type": "Flag",
+      "optional": true,
+      "value-key": "[BOILERPLATE_ONLY]",
+      "command-line-flag": "--boilerplate-only"
+    },
+    {
+      "id": "reports_only",
+      "name": "Generate reports only",
+      "type": "Flag",
+      "optional": true,
+      "value-key": "[REPORTS_ONLY]",
+      "command-line-flag": "--reports-only"
+    },
+    {
+      "id": "ignore",
+      "name": "Ignore selected workflow aspects",
+      "type": "String",
+      "optional": true,
+      "list": true,
+      "value-key": "[IGNORE]",
+      "command-line-flag": "--ignore",
+      "value-choices": [
+        "t2w",
+        "flair"
+      ]
+    },
+    {
+      "id": "output_spaces",
+      "name": "Output spaces",
+      "type": "String",
+      "optional": true,
+      "list": true,
+      "value-key": "[OUTPUT_SPACES]",
+      "command-line-flag": "--output-spaces"
+    },
+    {
+      "id": "longitudinal",
+      "name": "Treat dataset as longitudinal",
+      "type": "Flag",
+      "optional": true,
+      "value-key": "[LONGITUDINAL]",
+      "command-line-flag": "--longitudinal"
+    },
+    {
+      "id": "pet2anat_dof",
+      "name": "PET-to-anatomical degrees of freedom",
+      "type": "Number",
+      "optional": true,
+      "value-key": "[PET2ANAT_DOF]",
+      "command-line-flag": "--pet2anat-dof",
+      "value-choices": [
+        6,
+        9,
+        12
+      ]
+    },
+    {
+      "id": "pet2anat_method",
+      "name": "PET-to-anatomical registration method",
+      "type": "String",
+      "optional": true,
+      "value-key": "[PET2ANAT_METHOD]",
+      "command-line-flag": "--pet2anat-method",
+      "value-choices": [
+        "mri_coreg",
+        "robust",
+        "ants",
+        "auto"
+      ]
+    },
+    {
+      "id": "anatref",
+      "name": "Anatomical reference",
+      "type": "String",
+      "optional": true,
+      "value-key": "[ANATREF]",
+      "command-line-flag": "--anatref",
+      "value-choices": [
+        "t1w",
+        "nu",
+        "auto"
+      ]
+    },
+    {
+      "id": "random_seed",
+      "name": "Random seed",
+      "type": "Number",
+      "optional": true,
+      "value-key": "[RANDOM_SEED]",
+      "command-line-flag": "--random-seed"
+    },
+    {
+      "id": "output_layout",
+      "name": "Output layout",
+      "type": "String",
+      "optional": true,
+      "value-key": "[OUTPUT_LAYOUT]",
+      "command-line-flag": "--output-layout",
+      "value-choices": [
+        "bids",
+        "legacy"
+      ]
+    },
+    {
+      "id": "aggregate_session_reports",
+      "name": "Maximum sessions per visual report",
+      "type": "Number",
+      "optional": true,
+      "value-key": "[AGGREGATE_SESSION_REPORTS]",
+      "command-line-flag": "--aggregate-session-reports"
+    },
+    {
+      "id": "medial_surface_nan",
+      "name": "Replace medial wall values with NaNs",
+      "type": "Flag",
+      "optional": true,
+      "value-key": "[MEDIAL_SURFACE_NAN]",
+      "command-line-flag": "--medial-surface-nan"
+    },
+    {
+      "id": "project_goodvoxels",
+      "name": "Project good voxels only",
+      "type": "Flag",
+      "optional": true,
+      "value-key": "[PROJECT_GOODVOXELS]",
+      "command-line-flag": "--project-goodvoxels"
+    },
+    {
+      "id": "md_only_boilerplate",
+      "name": "Generate Markdown boilerplate only",
+      "type": "Flag",
+      "optional": true,
+      "value-key": "[MD_ONLY_BOILERPLATE]",
+      "command-line-flag": "--md-only-boilerplate"
+    },
+    {
+      "id": "cifti_output",
+      "name": "CIFTI output grayordinates",
+      "type": "String",
+      "optional": true,
+      "value-key": "[CIFTI_OUTPUT]",
+      "command-line-flag": "--cifti-output",
+      "value-choices": [
+        "91k",
+        "170k"
+      ]
+    },
+    {
+      "id": "no_msm",
+      "name": "Disable Multimodal Surface Matching",
+      "type": "Flag",
+      "optional": true,
+      "value-key": "[NO_MSM]",
+      "command-line-flag": "--no-msm"
+    },
+    {
+      "id": "return_all_components",
+      "name": "Return all CompCor components",
+      "type": "Flag",
+      "optional": true,
+      "value-key": "[RETURN_ALL_COMPONENTS]",
+      "command-line-flag": "--return-all-components"
+    },
+    {
+      "id": "fd_spike_threshold",
+      "name": "Framewise displacement spike threshold",
+      "type": "Number",
+      "optional": true,
+      "value-key": "[FD_SPIKE_THRESHOLD]",
+      "command-line-flag": "--fd-spike-threshold"
+    },
+    {
+      "id": "dvars_spike_threshold",
+      "name": "Standardised DVARS spike threshold",
+      "type": "Number",
+      "optional": true,
+      "value-key": "[DVARS_SPIKE_THRESHOLD]",
+      "command-line-flag": "--dvars-spike-threshold"
+    },
+    {
+      "id": "skull_strip_template",
+      "name": "Skull-stripping template",
+      "type": "String",
+      "optional": true,
+      "value-key": "[SKULL_STRIP_TEMPLATE]",
+      "command-line-flag": "--skull-strip-template"
+    },
+    {
+      "id": "skull_strip_fixed_seed",
+      "name": "Use fixed seed for skull stripping",
+      "type": "Flag",
+      "optional": true,
+      "value-key": "[SKULL_STRIP_FIXED_SEED]",
+      "command-line-flag": "--skull-strip-fixed-seed"
+    },
+    {
+      "id": "skull_strip_t1w",
+      "name": "T1w skull-stripping mode",
+      "type": "String",
+      "optional": true,
+      "value-key": "[SKULL_STRIP_T1W]",
+      "command-line-flag": "--skull-strip-t1w",
+      "value-choices": [
+        "auto",
+        "skip",
+        "force"
+      ]
+    },
+    {
+      "id": "fs_license_file",
+      "name": "FreeSurfer license file",
+      "type": "File",
+      "optional": true,
+      "value-key": "[FS_LICENSE_FILE]",
+      "command-line-flag": "--fs-license-file"
+    },
+    {
+      "id": "no_submm_recon",
+      "name": "Disable sub-millimeter reconstruction",
+      "type": "Flag",
+      "optional": true,
+      "value-key": "[NO_SUBMM_RECON]",
+      "command-line-flag": "--no-submm-recon"
+    },
+    {
+      "id": "fs_subjects_dir",
+      "name": "FreeSurfer subjects directory",
+      "type": "String",
+      "optional": true,
+      "value-key": "[FS_SUBJECTS_DIR]",
+      "command-line-flag": "--fs-subjects-dir"
+    },
+    {
+      "id": "fs_no_reconall",
+      "name": "Disable FreeSurfer recon-all",
+      "type": "Flag",
+      "optional": true,
+      "value-key": "[FS_NO_RECONALL]",
+      "command-line-flag": "--fs-no-reconall"
+    },
+    {
+      "id": "fs_no_resume",
+      "name": "Disable FreeSurfer resume",
+      "type": "Flag",
+      "optional": true,
+      "value-key": "[FS_NO_RESUME]",
+      "command-line-flag": "--fs-no-resume"
+    },
+    {
+      "id": "hmc_fwhm",
+      "name": "HMC smoothing FWHM",
+      "type": "Number",
+      "optional": true,
+      "value-key": "[HMC_FWHM]",
+      "command-line-flag": "--hmc-fwhm"
+    },
+    {
+      "id": "hmc_start_time",
+      "name": "HMC start time",
+      "type": "Number",
+      "optional": true,
+      "value-key": "[HMC_START_TIME]",
+      "command-line-flag": "--hmc-start-time"
+    },
+    {
+      "id": "hmc_init_frame",
+      "name": "HMC initial frame",
+      "type": "String",
+      "optional": true,
+      "value-key": "[HMC_INIT_FRAME]",
+      "command-line-flag": "--hmc-init-frame"
+    },
+    {
+      "id": "hmc_init_frame_fix",
+      "name": "Keep HMC initial frame fixed",
+      "type": "Flag",
+      "optional": true,
+      "value-key": "[HMC_INIT_FRAME_FIX]",
+      "command-line-flag": "--hmc-init-frame-fix"
+    },
+    {
+      "id": "hmc_off",
+      "name": "Disable head-motion correction",
+      "type": "Flag",
+      "optional": true,
+      "value-key": "[HMC_OFF]",
+      "command-line-flag": "--hmc-off"
+    },
+    {
+      "id": "petref",
+      "name": "PET reference strategy",
+      "type": "String",
+      "optional": true,
+      "value-key": "[PETREF]",
+      "command-line-flag": "--petref",
+      "value-choices": [
+        "template",
+        "twa",
+        "sum",
+        "first5min",
+        "auto"
+      ]
+    },
+    {
+      "id": "seg",
+      "name": "Segmentation method",
+      "type": "String",
+      "optional": true,
+      "value-key": "[SEG]",
+      "command-line-flag": "--seg",
+      "value-choices": [
+        "gtm",
+        "brainstem",
+        "thalamicNuclei",
+        "hippocampusAmygdala",
+        "wm",
+        "raphe",
+        "limbic",
+        "HOCPA",
+        "MASSP20",
+        "Schaefer20181000Parcels17Networks",
+        "Schaefer20181000Parcels7Networks",
+        "Schaefer2018100Parcels17Networks",
+        "Schaefer2018100Parcels7Networks",
+        "Schaefer2018200Parcels17Networks",
+        "Schaefer2018200Parcels7Networks",
+        "Schaefer2018300Parcels17Networks",
+        "Schaefer2018300Parcels7Networks",
+        "Schaefer2018400Parcels17Networks",
+        "Schaefer2018400Parcels7Networks",
+        "Schaefer2018500Parcels17Networks",
+        "Schaefer2018500Parcels7Networks",
+        "Schaefer2018600Parcels17Networks",
+        "Schaefer2018600Parcels7Networks",
+        "Schaefer2018800Parcels17Networks",
+        "Schaefer2018800Parcels7Networks"
+      ]
+    },
+    {
+      "id": "ref_mask_name",
+      "name": "Reference mask name",
+      "type": "String",
+      "optional": true,
+      "value-key": "[REF_MASK_NAME]",
+      "command-line-flag": "--ref-mask-name"
+    },
+    {
+      "id": "ref_mask_index",
+      "name": "Reference mask indices",
+      "type": "Number",
+      "optional": true,
+      "list": true,
+      "value-key": "[REF_MASK_INDEX]",
+      "command-line-flag": "--ref-mask-index"
+    },
+    {
+      "id": "pvc_tool",
+      "name": "PVC tool",
+      "type": "String",
+      "optional": true,
+      "value-key": "[PVC_TOOL]",
+      "command-line-flag": "--pvc-tool",
+      "value-choices": [
+        "petpvc",
+        "petsurfer"
+      ]
+    },
+    {
+      "id": "pvc_method",
+      "name": "PVC method",
+      "type": "String",
+      "optional": true,
+      "value-key": "[PVC_METHOD]",
+      "command-line-flag": "--pvc-method",
+      "value-choices": [
+        "AGTM",
+        "GTM",
+        "IY",
+        "IY+RL",
+        "IY+VC",
+        "LABBE",
+        "LABBE+MTC",
+        "LABBE+MTC+RL",
+        "LABBE+MTC+VC",
+        "LABBE+RBV",
+        "LABBE+RBV+RL",
+        "LABBE+RBV+VC",
+        "MG",
+        "MG+RL",
+        "MG+VC",
+        "MTC",
+        "MTC+RL",
+        "MTC+VC",
+        "RBV",
+        "RBV+RL",
+        "RBV+VC",
+        "RL",
+        "STC",
+        "VC"
+      ]
+    },
+    {
+      "id": "pvc_psf",
+      "name": "PVC PSF",
+      "type": "Number",
+      "optional": true,
+      "list": true,
+      "value-key": "[PVC_PSF]",
+      "command-line-flag": "--pvc-psf"
+    },
+    {
+      "id": "track_carbon",
+      "name": "Track carbon usage",
+      "type": "Flag",
+      "optional": true,
+      "value-key": "[TRACK_CARBON]",
+      "command-line-flag": "--track-carbon"
+    },
+    {
+      "id": "country_code",
+      "name": "Country ISO code for carbon tracking",
+      "type": "String",
+      "optional": true,
+      "value-key": "[COUNTRY_CODE]",
+      "command-line-flag": "--country-code"
+    },
+    {
+      "id": "verbose",
+      "name": "Verbosity flag(s)",
+      "type": "String",
+      "optional": true,
+      "value-key": "[VERBOSE]",
+      "value-choices": [
+        "-v",
+        "-vv",
+        "-vvv"
+      ]
+    },
+    {
+      "id": "work_dir",
+      "name": "Work directory",
+      "type": "String",
+      "optional": true,
+      "value-key": "[WORK_DIR]",
+      "command-line-flag": "-w"
+    },
+    {
+      "id": "clean_workdir",
+      "name": "Clean work directory",
+      "type": "Flag",
+      "optional": true,
+      "value-key": "[CLEAN_WORKDIR]",
+      "command-line-flag": "--clean-workdir"
+    },
+    {
+      "id": "resource_monitor",
+      "name": "Enable Nipype resource monitoring",
+      "type": "Flag",
+      "optional": true,
+      "value-key": "[RESOURCE_MONITOR]",
+      "command-line-flag": "--resource-monitor"
+    },
+    {
+      "id": "config_file",
+      "name": "PETPrep configuration file",
+      "type": "File",
+      "optional": true,
+      "value-key": "[CONFIG_FILE]",
+      "command-line-flag": "--config-file"
+    },
+    {
+      "id": "write_graph",
+      "name": "Write workflow graph",
+      "type": "Flag",
+      "optional": true,
+      "value-key": "[WRITE_GRAPH]",
+      "command-line-flag": "--write-graph"
+    },
+    {
+      "id": "stop_on_first_crash",
+      "name": "Stop on first crash",
+      "type": "Flag",
+      "optional": true,
+      "value-key": "[STOP_ON_FIRST_CRASH]",
+      "command-line-flag": "--stop-on-first-crash"
+    },
+    {
+      "id": "notrack",
+      "name": "Disable telemetry",
+      "type": "Flag",
+      "optional": true,
+      "value-key": "[NOTRACK]",
+      "command-line-flag": "--notrack"
+    },
+    {
+      "id": "debug",
+      "name": "Debug mode(s)",
+      "type": "String",
+      "optional": true,
+      "list": true,
+      "value-key": "[DEBUG]",
+      "command-line-flag": "--debug",
+      "value-choices": [
+        "pdb",
+        "debug",
+        "all"
+      ]
+    }
+  ]
+}
