@@ -1,0 +1,104 @@
+{
+  "created": "2025-04-29T21:28:43.541648+00:00",
+  "modified": "2025-04-29T21:28:43.843908+00:00",
+  "id": 15306673,
+  "conceptrecid": "15306672",
+  "doi": "10.5281/zenodo.15306673",
+  "conceptdoi": "10.5281/zenodo.15306672",
+  "doi_url": "https://doi.org/10.5281/zenodo.15306673",
+  "metadata": {
+    "title": "fmriprep-20.2.7",
+    "doi": "10.5281/zenodo.15306673",
+    "publication_date": "2025-04-29",
+    "description": "Nipoppy configuration files for fmriprep 20.2.7 pipeline",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Michelle Wang",
+        "affiliation": "McGill University",
+        "orcid": "0000-0002-3432-6899"
+      }
+    ],
+    "keywords": [
+      "Nipoppy",
+      "pipeline_type:processing",
+      "pipeline_name:fmriprep",
+      "pipeline_version:20.2.7",
+      "schema_version:1"
+    ],
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "communities": [
+      {
+        "id": "nipoppy"
+      },
+      {
+        "id": "neurodatascience"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": false,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "15306672"
+          }
+        }
+      ]
+    }
+  },
+  "title": "fmriprep-20.2.7",
+  "updated": "2025-04-29T21:28:43.843908+00:00",
+  "recid": "15306673",
+  "revision": 3,
+  "files": [
+    {
+      "id": "4d0e837e-dfa1-4f6c-9c4e-eebea7511253",
+      "key": "tracker_config.json",
+      "size": 1470,
+      "checksum": "md5:f8a0dd551013d4c37ddcb69f9dda28fb",
+      "links": {
+        "self": "https://zenodo.org/api/records/15306673/files/tracker_config.json/content"
+      }
+    },
+    {
+      "id": "75d11aa7-210b-4ae6-a222-4c6a1f55a9d4",
+      "key": "config.json",
+      "size": 986,
+      "checksum": "md5:3147c4816e581efb5ab80b87802e5916",
+      "links": {
+        "self": "https://zenodo.org/api/records/15306673/files/config.json/content"
+      }
+    },
+    {
+      "id": "504cdefb-be58-4879-af41-fe9c6e6d2abf",
+      "key": "descriptor.json",
+      "size": 25366,
+      "checksum": "md5:cb390d5074c44c72b2f457b39a553131",
+      "links": {
+        "self": "https://zenodo.org/api/records/15306673/files/descriptor.json/content"
+      }
+    },
+    {
+      "id": "0c05a844-07b7-4acb-8875-b3eaae1b7900",
+      "key": "invocation.json",
+      "size": 771,
+      "checksum": "md5:b497b8f3c9df27119d7864604583d9c6",
+      "links": {
+        "self": "https://zenodo.org/api/records/15306673/files/invocation.json/content"
+      }
+    }
+  ],
+  "owners": [
+    {
+      "id": "1168605"
+    }
+  ],
+  "status": "published",
+  "state": "done",
+  "submitted": true
+}
