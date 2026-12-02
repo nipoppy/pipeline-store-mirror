@@ -1,0 +1,19 @@
+{
+    "fmri_dir": "[[NIPOPPY_DPATH_PIPELINE_OUTPUT]]",
+    "output_dir": "[[NIPOPPY_DPATH_PIPELINE_IDP]]/xcp_d-0.7.3",
+    "analysis_level": "participant",
+    "participant_label": [
+        "[[NIPOPPY_PARTICIPANT_ID]]"
+    ],
+    "cifti": true,
+    "nprocs": 8,
+    "omp_nthreads": 4,
+    "mem_gb": 4,
+    "verbose_count": "-vvv",
+    "smoothing": 0,
+    "fd_thresh": 0,
+    "fs_license_file": "[[FREESURFER_LICENSE_FILE]]",
+    "work_dir": "[[NIPOPPY_DPATH_PIPELINE_WORK]]",
+    "dummy_scans": "3",
+    "notrack": true
+}

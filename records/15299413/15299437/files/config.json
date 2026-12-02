@@ -1,0 +1,35 @@
+{
+    "NAME": "xcp_d",
+    "VERSION": "0.7.3",
+    "CONTAINER_INFO": {
+        "FILE": "[[NIPOPPY_DPATH_CONTAINERS]]/[[PIPELINE_NAME]]_[[PIPELINE_VERSION]].sif",
+        "URI": "docker://pennlinc/[[PIPELINE_NAME]]:[[PIPELINE_VERSION]]"
+    },
+    "CONTAINER_CONFIG": {
+        "ENV_VARS": {
+            "FS_LICENSE": "[[FREESURFER_LICENSE_FILE]]"
+        },
+        "ARGS": [
+            "--bind",
+            "[[FREESURFER_LICENSE_FILE]]"
+        ]
+    },
+    "PROC_DEPENDENCIES": [
+        {
+            "NAME": "fmriprep",
+            "VERSION": "23.2.3"
+        }
+    ],
+    "STEPS": [
+        {
+            "INVOCATION_FILE": "invocation.json",
+            "DESCRIPTOR_FILE": "descriptor.json",
+            "ANALYSIS_LEVEL": "participant"
+        }
+    ],
+    "VARIABLES": {
+        "FREESURFER_LICENSE_FILE": "Path to FreeSurfer license file"
+    },
+    "PIPELINE_TYPE": "extraction",
+    "SCHEMA_VERSION": "1"
+}

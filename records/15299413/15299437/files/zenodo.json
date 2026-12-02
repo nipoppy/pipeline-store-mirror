@@ -1,0 +1,13 @@
+{
+    "title": "xcp-d postprocessing pipeline",
+    "description": "Config and Tracker files for running xcp-d",
+    "creators": [
+        {
+            "person_or_org": {
+                "given_name": "Thomas",
+                "family_name": "Tan",
+                "type": "personal"
+            }
+        }
+    ]
+}
