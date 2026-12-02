@@ -1,0 +1,87 @@
+{
+  "name": "FreeSurfer",
+  "description": "Freesurfer reconAll with optional T2 inclusion",
+  "tool-version": "8.1.0",
+  "url": "https://surfer.nmr.mgh.harvard.edu/fswiki/recon-all",
+  "descriptor-url": "https://github.com/CobraLab/nipoppy_pipelines/freesurfer-8.1.0/descriptor.json",
+  "author": "Computational Brain Anatomy Laboratory",
+  "schema-version": "0.5",
+  "command-line": "recon-all -subjid [SUBJID] -i [INPUT] [T2INPUT] [T2PIAL] -sd [OUTDIRNAME] [DIRECTIVES]",
+  "container-image": {
+    "index": "docker://",
+    "image": "freesurfer/freesurfer:8.1.0",
+    "type": "singularity"
+  },
+  "inputs": [
+    {
+      "id": "subjid",
+      "name": "Subject ID",
+      "type": "String",
+      "description": "Subject identifier (e.g., sub-01)",
+      "value-key": "[SUBJID]",
+      "optional": false
+    },
+    {
+      "id": "input",
+      "name": "T1w NIFTI file",
+      "type": "File",
+      "description": "T1-weighted anatomical image",
+      "value-key": "[INPUT]",
+      "optional": false
+    },
+    {
+      "id": "outdirname",
+      "name": "Derivatives output directory",
+      "type": "String",
+      "description": "Path to FreeSurfer subjects directory",
+      "value-key": "[OUTDIRNAME]",
+      "optional": false
+    },
+    {
+      "id": "directive",
+      "name": "Directive",
+      "type": "String",
+      "description": "The directive that controls what processing to perform",
+      "value-key": "[DIRECTIVES]",
+      "optional": false,
+      "default-value": "-all",
+      "value-choices": [
+        "-all",
+        "-autorecon1",
+        "-autorecon2",
+        "-autorecon2-cp",
+        "-autorecon2-wm",
+        "-autorecon2-inflate1",
+        "-autorecon2-perhemi",
+        "-autorecon3"
+      ]
+    },
+    {
+      "id": "t2input",
+      "name": "T2w NIFTI file",
+      "type": "File",
+      "description": "T2-weighted image for pial surface refinement",
+      "value-key": "[T2INPUT]",
+      "command-line-flag": "-T2",
+      "optional": true
+    },
+    {
+      "id": "t2pial",
+      "name": "Use T2 for pial surface",
+      "type": "Flag",
+      "description": "Use T2 image to refine pial surfaces",
+      "value-key": "[T2PIAL]",
+      "command-line-flag": "-T2pial",
+      "optional": true
+    }
+  ],
+  "output-files": [
+    {
+      "id": "output_dir",
+      "name": "FreeSurfer subject directory",
+      "description": "The FreeSurfer subject output directory (contains label/, mri/, surf/, etc.)",
+      "path-template": "[OUTDIRNAME]/[SUBJID]",
+      "optional": false
+    }
+  ]
+}

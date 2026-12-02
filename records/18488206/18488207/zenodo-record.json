@@ -1,0 +1,119 @@
+{
+  "created": "2026-02-04T21:08:01.047418+00:00",
+  "modified": "2026-02-04T21:08:01.414970+00:00",
+  "id": 18488207,
+  "conceptrecid": "18488206",
+  "doi": "10.5281/zenodo.18488207",
+  "conceptdoi": "10.5281/zenodo.18488206",
+  "doi_url": "https://doi.org/10.5281/zenodo.18488207",
+  "metadata": {
+    "title": "freesurfer-8.1.0",
+    "doi": "10.5281/zenodo.18488207",
+    "publication_date": "2026-02-04",
+    "description": "Nipoppy configuration files for freesurfer 8.1.0 pipeline",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Cian Monnin",
+        "affiliation": "Douglas Research Centre, CoBrA Lab",
+        "orcid": "0000-0002-8894-1571"
+      }
+    ],
+    "keywords": [
+      "Nipoppy",
+      "pipeline_type:processing",
+      "pipeline_name:freesurfer",
+      "pipeline_version:8.1.0",
+      "schema_version:1"
+    ],
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "communities": [
+      {
+        "id": "cobralab"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "18488206"
+          }
+        }
+      ]
+    }
+  },
+  "title": "freesurfer-8.1.0",
+  "updated": "2026-02-04T21:08:01.414970+00:00",
+  "recid": "18488207",
+  "revision": 3,
+  "files": [
+    {
+      "id": "def06b0e-6dc3-433b-a9fa-3b9ecd685e99",
+      "key": "config.json",
+      "size": 1038,
+      "checksum": "md5:0ace99057acf989b490f0bc8e7c9ab7c",
+      "links": {
+        "self": "https://zenodo.org/api/records/18488207/files/config.json/content"
+      }
+    },
+    {
+      "id": "52e9b3e4-cc67-4adc-8461-1e45807f7413",
+      "key": "invocation_t1.json",
+      "size": 327,
+      "checksum": "md5:22e2a4c025131edc18f76d9975aaac11",
+      "links": {
+        "self": "https://zenodo.org/api/records/18488207/files/invocation_t1.json/content"
+      }
+    },
+    {
+      "id": "42c13f6c-895d-4a5a-a7e3-553fafa58ec3",
+      "key": "pybids_ignore.json",
+      "size": 38,
+      "checksum": "md5:52fc6228e52356d70953d02b5ae309d9",
+      "links": {
+        "self": "https://zenodo.org/api/records/18488207/files/pybids_ignore.json/content"
+      }
+    },
+    {
+      "id": "bc38db31-6411-42cd-a73b-6645d158f60e",
+      "key": "tracker.json",
+      "size": 110,
+      "checksum": "md5:07af4fbe43f69a082340df174205c3c3",
+      "links": {
+        "self": "https://zenodo.org/api/records/18488207/files/tracker.json/content"
+      }
+    },
+    {
+      "id": "e96a5d95-e8e4-4865-a09a-34f97388cfbd",
+      "key": "invocation_t1_t2.json",
+      "size": 520,
+      "checksum": "md5:a4ca89f2f12b6b5c1d094218c09f6ab5",
+      "links": {
+        "self": "https://zenodo.org/api/records/18488207/files/invocation_t1_t2.json/content"
+      }
+    },
+    {
+      "id": "3db70d88-9989-4e5d-8517-e1e3774d4302",
+      "key": "descriptor.json",
+      "size": 2516,
+      "checksum": "md5:5eb5bfbae41f99c1d574110ade25cf90",
+      "links": {
+        "self": "https://zenodo.org/api/records/18488207/files/descriptor.json/content"
+      }
+    }
+  ],
+  "owners": [
+    {
+      "id": "1514626"
+    }
+  ],
+  "status": "published",
+  "state": "done",
+  "submitted": true
+}

@@ -1,0 +1,37 @@
+{
+  "NAME": "freesurfer",
+  "VERSION": "8.1.0",
+  "PIPELINE_TYPE": "processing",
+  "SCHEMA_VERSION": "1",
+  "CONTAINER_INFO": {
+    "FILE": "[[NIPOPPY_DPATH_CONTAINERS]]/[[PIPELINE_NAME]]_[[PIPELINE_VERSION]].sif",
+    "URI": "docker://freesurfer/[[PIPELINE_NAME]]:[[PIPELINE_VERSION]]"
+  },
+  "CONTAINER_CONFIG": {
+    "ARGS": [
+      "--bind",
+      "[[FREESURFER_LICENSE_FILE]]:/opt/freesurfer/license.txt:ro"
+    ],
+    "ENV_VARS": {
+      "FREESURFER_HOME": "/usr/local/freesurfer/8.1.0-1",
+      "FS_LICENSE": "/opt/freesurfer/license.txt"
+    }
+  },
+
+  "STEPS": [
+    {
+      "NAME": "recon-all-t1",
+      "INVOCATION_FILE": "invocation_t1.json",
+      "DESCRIPTOR_FILE": "descriptor.json",
+      "TRACKER_CONFIG_FILE": "tracker.json",
+      "PYBIDS_IGNORE_FILE": "pybids_ignore.json"
+    },
+    {
+      "NAME": "recon-all-t1-t2",
+      "INVOCATION_FILE": "invocation_t1_t2.json",
+      "DESCRIPTOR_FILE": "descriptor.json",
+      "TRACKER_CONFIG_FILE": "tracker.json",
+      "PYBIDS_IGNORE_FILE": "pybids_ignore.json"
+    }
+  ]
+}
