@@ -499,8 +499,8 @@ wheels = [
 
 [[package]]
 name = "nipoppy-pipeline-tools"
-version = "0.1.0"
-source = { git = "https://github.com/nipoppy/pipeline-tools?tag=v0.1.0#ed42509a004d36b1009e96f14f9f88aaf972fb82" }
+version = "0.2.2"
+source = { git = "https://github.com/nipoppy/pipeline-tools?tag=v0.2.2#dca0a574a82e57cc8d9caf5d259ba32232d372c5" }
 dependencies = [
     { name = "click" },
     { name = "nipoppy" },
@@ -799,7 +799,7 @@ test = [
 [package.metadata]
 requires-dist = [
     { name = "click" },
-    { name = "nipoppy-pipeline-tools", git = "https://github.com/nipoppy/pipeline-tools?tag=v0.1.0" },
+    { name = "nipoppy-pipeline-tools", git = "https://github.com/nipoppy/pipeline-tools?tag=v0.2.2" },
 ]
 
 [package.metadata.requires-dev]

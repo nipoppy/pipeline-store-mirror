@@ -22,7 +22,7 @@ dev = ["prek", {include-group = "test"}]
 pipeline-store-mirror-sync = "pipeline_store_mirror.cli:main"
 
 [tool.uv.sources]
-nipoppy-pipeline-tools = { git = "https://github.com/nipoppy/pipeline-tools", tag = "v0.1.0" }
+nipoppy-pipeline-tools = { git = "https://github.com/nipoppy/pipeline-tools", tag = "v0.2.2" }
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/pipeline_store_mirror"]
