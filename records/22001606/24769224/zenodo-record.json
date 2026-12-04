@@ -1,0 +1,155 @@
+{
+  "created": "2026-12-03T04:31:15.648579+00:00",
+  "modified": "2026-12-03T04:31:16.162433+00:00",
+  "id": 24769224,
+  "conceptrecid": "22001606",
+  "doi": "10.5281/zenodo.24769224",
+  "conceptdoi": "10.5281/zenodo.22001606",
+  "doi_url": "https://doi.org/10.5281/zenodo.24769224",
+  "metadata": {
+    "title": "qsiprep-1.1.1",
+    "doi": "10.5281/zenodo.24769224",
+    "publication_date": "2026-12-03",
+    "description": "Nipoppy configuration files for qsiprep 1.1.1 pipeline",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Nikhil Bhagwat",
+        "affiliation": "McGill University",
+        "orcid": "0000-0001-6073-7141"
+      }
+    ],
+    "keywords": [
+      "Nipoppy",
+      "pipeline_type:processing",
+      "pipeline_name:qsiprep",
+      "pipeline_version:1.1.1",
+      "schema_version:1.0"
+    ],
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "communities": [
+      {
+        "id": "neurodatascience"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 2,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "22001606"
+          }
+        }
+      ]
+    }
+  },
+  "title": "qsiprep-1.1.1",
+  "updated": "2026-12-03T04:31:16.162433+00:00",
+  "recid": "24769224",
+  "revision": 4,
+  "files": [
+    {
+      "id": "b3ad983c-bc3a-4667-8d12-a2c9996b2e76",
+      "key": "bids_filter.json",
+      "size": 3,
+      "checksum": "md5:8a80554c91d9fca8acb82f023de02f11",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769224/files/bids_filter.json/content"
+      }
+    },
+    {
+      "id": "e9e5049d-40fc-4ced-b4b8-f4ea9b7e17b3",
+      "key": "config.json",
+      "size": 1041,
+      "checksum": "md5:f512dc29053cfe958bafd0fdfdf850c2",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769224/files/config.json/content"
+      }
+    },
+    {
+      "id": "12fd919f-8fbe-4a17-ae41-3e3634846784",
+      "key": "descriptor.json",
+      "size": 25646,
+      "checksum": "md5:2bf0e917466329396d7e65c30c239456",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769224/files/descriptor.json/content"
+      }
+    },
+    {
+      "id": "3b82886a-90ac-46d8-8ee4-c609cf8dd30a",
+      "key": "README.md",
+      "size": 893,
+      "checksum": "md5:0e0cdeb7bad93d7f33a2a205c453a94e",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769224/files/README.md/content"
+      }
+    },
+    {
+      "id": "2fce8571-f8c2-4b84-bba0-5ec294dcfbd7",
+      "key": "eddy_params.json",
+      "size": 408,
+      "checksum": "md5:44b70d29d91f7b356a31ebaafce494f3",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769224/files/eddy_params.json/content"
+      }
+    },
+    {
+      "id": "044ef499-f82f-4ad4-b5e0-c5dc0a25784d",
+      "key": "hpc.json",
+      "size": 139,
+      "checksum": "md5:e029963ae4d2e2cc9a6934cab89033fe",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769224/files/hpc.json/content"
+      }
+    },
+    {
+      "id": "285b605c-7b2b-403e-b6cd-06fa26b7e18a",
+      "key": "invocation.json",
+      "size": 704,
+      "checksum": "md5:ca7f58ffced499bdcb8c57e504018693",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769224/files/invocation.json/content"
+      }
+    },
+    {
+      "id": "4690c45d-eabb-4b10-b7f8-fb91558f102a",
+      "key": "invocation_gpu.json",
+      "size": 796,
+      "checksum": "md5:e1ceff6d67baeb4b635b140a9d9e03c3",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769224/files/invocation_gpu.json/content"
+      }
+    },
+    {
+      "id": "8174264d-0b39-4ede-97ca-c1d12f802190",
+      "key": "pybids_ignore.json",
+      "size": 3,
+      "checksum": "md5:58e0494c51d30eb3494f7c9198986bb9",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769224/files/pybids_ignore.json/content"
+      }
+    },
+    {
+      "id": "f71df0f7-955b-4cc9-aa80-f75544b416b8",
+      "key": "tracker.json",
+      "size": 1984,
+      "checksum": "md5:a7a3d757ef41725dcdfd0c832b33e61d",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769224/files/tracker.json/content"
+      }
+    }
+  ],
+  "owners": [
+    {
+      "id": "542740"
+    }
+  ],
+  "status": "published",
+  "state": "done",
+  "submitted": true
+}
