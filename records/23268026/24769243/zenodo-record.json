@@ -1,0 +1,119 @@
+{
+  "created": "2026-12-03T04:31:59.075786+00:00",
+  "modified": "2026-12-03T04:31:59.381449+00:00",
+  "id": 24769243,
+  "conceptrecid": "23268026",
+  "doi": "10.5281/zenodo.24769243",
+  "conceptdoi": "10.5281/zenodo.23268026",
+  "doi_url": "https://doi.org/10.5281/zenodo.24769243",
+  "metadata": {
+    "title": "xcp_d-26.1.1",
+    "doi": "10.5281/zenodo.24769243",
+    "publication_date": "2026-12-03",
+    "description": "Nipoppy configuration files for xcp_d 26.1.1 pipeline",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Michelle Wang",
+        "affiliation": "McGill University",
+        "orcid": "0000-0002-3432-6899"
+      }
+    ],
+    "keywords": [
+      "Nipoppy",
+      "pipeline_type:processing",
+      "pipeline_name:xcp_d",
+      "pipeline_version:26.1.1",
+      "schema_version:1.0"
+    ],
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "communities": [
+      {
+        "id": "neurodatascience"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 1,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "23268026"
+          }
+        }
+      ]
+    }
+  },
+  "title": "xcp_d-26.1.1",
+  "updated": "2026-12-03T04:31:59.381449+00:00",
+  "recid": "24769243",
+  "revision": 4,
+  "files": [
+    {
+      "id": "4594f9bc-4353-4163-beb5-660fe28654ef",
+      "key": "invocation.json",
+      "size": 550,
+      "checksum": "md5:1744fa692b4f39c7f9b23779cd07267c",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769243/files/invocation.json/content"
+      }
+    },
+    {
+      "id": "307855c6-3be7-453f-832c-37975f1976b0",
+      "key": "README.md",
+      "size": 987,
+      "checksum": "md5:f74a427d601c61211f7e6ec49b394b23",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769243/files/README.md/content"
+      }
+    },
+    {
+      "id": "9df8e032-2a56-4416-900f-a849991567ec",
+      "key": "config.json",
+      "size": 1167,
+      "checksum": "md5:2f4136306e661d97e5b3204a6400bfc7",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769243/files/config.json/content"
+      }
+    },
+    {
+      "id": "55442cbf-9769-42a1-9f00-4c4cf3750239",
+      "key": "descriptor.json",
+      "size": 32746,
+      "checksum": "md5:eab91d88db02edae49ace7fe8ff4fc75",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769243/files/descriptor.json/content"
+      }
+    },
+    {
+      "id": "431aa4a0-d462-4028-9003-60b414baaa72",
+      "key": "hpc.json",
+      "size": 140,
+      "checksum": "md5:7e9c3bdaed726fce3cd7d1da9288e39c",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769243/files/hpc.json/content"
+      }
+    },
+    {
+      "id": "aeb5d393-d3ac-42e7-87af-a0a867592ef2",
+      "key": "tracker.json",
+      "size": 213,
+      "checksum": "md5:e6e5f17e445bc90092f5ead45b463b0b",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769243/files/tracker.json/content"
+      }
+    }
+  ],
+  "owners": [
+    {
+      "id": "1168605"
+    }
+  ],
+  "status": "published",
+  "state": "done",
+  "submitted": true
+}
