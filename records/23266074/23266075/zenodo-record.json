@@ -39,7 +39,7 @@
       "version": [
         {
           "index": 0,
-          "is_last": true,
+          "is_last": false,
           "parent": {
             "pid_type": "recid",
             "pid_value": "23266074"
