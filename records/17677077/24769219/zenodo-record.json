@@ -1,0 +1,140 @@
+{
+  "created": "2026-12-03T04:30:59.474418+00:00",
+  "modified": "2026-12-03T04:30:59.911814+00:00",
+  "id": 24769219,
+  "conceptrecid": "17677077",
+  "doi": "10.5281/zenodo.24769219",
+  "conceptdoi": "10.5281/zenodo.17677077",
+  "doi_url": "https://doi.org/10.5281/zenodo.24769219",
+  "metadata": {
+    "title": "qsiprep-1.0.2",
+    "doi": "10.5281/zenodo.24769219",
+    "publication_date": "2026-12-03",
+    "description": "Nipoppy configuration files for qsiprep 1.0.2 pipeline",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Nikhil Bhagwat",
+        "affiliation": "McGill University",
+        "orcid": "0000-0001-6073-7141"
+      }
+    ],
+    "keywords": [
+      "Nipoppy",
+      "pipeline_type:processing",
+      "pipeline_name:qsiprep",
+      "pipeline_version:1.0.2",
+      "schema_version:1.0"
+    ],
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "communities": [
+      {
+        "id": "nipoppy"
+      },
+      {
+        "id": "neurodatascience"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 5,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "17677077"
+          }
+        }
+      ]
+    }
+  },
+  "title": "qsiprep-1.0.2",
+  "updated": "2026-12-03T04:30:59.911814+00:00",
+  "recid": "24769219",
+  "revision": 4,
+  "files": [
+    {
+      "id": "a56bda62-a608-49df-ae84-9f18b1df42e5",
+      "key": "config.json",
+      "size": 1041,
+      "checksum": "md5:facc0f7def882bbe37ffed6250cce527",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769219/files/config.json/content"
+      }
+    },
+    {
+      "id": "86caf004-12a0-4b09-ad70-a32cb6bfaf4c",
+      "key": "README.md",
+      "size": 1547,
+      "checksum": "md5:f47194b0a60ce7a751feca9feaa16105",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769219/files/README.md/content"
+      }
+    },
+    {
+      "id": "49215693-f448-42d6-b711-be1821f5b620",
+      "key": "descriptor.json",
+      "size": 25995,
+      "checksum": "md5:09237e23a49861052875cd11939e4d6e",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769219/files/descriptor.json/content"
+      }
+    },
+    {
+      "id": "fec327f3-6789-45ee-9d60-e4eb667107c6",
+      "key": "hpc.json",
+      "size": 139,
+      "checksum": "md5:e029963ae4d2e2cc9a6934cab89033fe",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769219/files/hpc.json/content"
+      }
+    },
+    {
+      "id": "7c5925d8-93d9-464f-a750-16fbde16e37e",
+      "key": "bids_filter.json",
+      "size": 3,
+      "checksum": "md5:8a80554c91d9fca8acb82f023de02f11",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769219/files/bids_filter.json/content"
+      }
+    },
+    {
+      "id": "d312871e-dac3-4bcc-8494-6db4ba73a69b",
+      "key": "invocation.json",
+      "size": 704,
+      "checksum": "md5:925bb0fc2966e409483051f75a31c856",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769219/files/invocation.json/content"
+      }
+    },
+    {
+      "id": "ea4d5684-f31a-4407-9dbb-64161984efc6",
+      "key": "pybids_ignore.json",
+      "size": 3,
+      "checksum": "md5:58e0494c51d30eb3494f7c9198986bb9",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769219/files/pybids_ignore.json/content"
+      }
+    },
+    {
+      "id": "77f55ba4-688d-46c0-8a45-82170cba1c42",
+      "key": "tracker.json",
+      "size": 1984,
+      "checksum": "md5:a7a3d757ef41725dcdfd0c832b33e61d",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769219/files/tracker.json/content"
+      }
+    }
+  ],
+  "owners": [
+    {
+      "id": "542740"
+    }
+  ],
+  "status": "published",
+  "state": "done",
+  "submitted": true
+}
