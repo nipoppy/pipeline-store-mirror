@@ -1,0 +1,131 @@
+{
+  "created": "2026-12-03T04:26:57.309964+00:00",
+  "modified": "2026-12-03T04:26:57.658500+00:00",
+  "id": 24769142,
+  "conceptrecid": "15306660",
+  "doi": "10.5281/zenodo.24769142",
+  "conceptdoi": "10.5281/zenodo.15306660",
+  "doi_url": "https://doi.org/10.5281/zenodo.24769142",
+  "metadata": {
+    "title": "dcm2bids-3.2.0",
+    "doi": "10.5281/zenodo.24769142",
+    "publication_date": "2026-12-03",
+    "description": "Nipoppy configuration files for dcm2bids 3.2.0 pipeline",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Michelle Wang",
+        "affiliation": "McGill University",
+        "orcid": "0000-0002-3432-6899"
+      }
+    ],
+    "keywords": [
+      "Nipoppy",
+      "pipeline_type:bidsification",
+      "pipeline_name:dcm2bids",
+      "pipeline_version:3.2.0",
+      "schema_version:1.0"
+    ],
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "communities": [
+      {
+        "id": "neurodatascience"
+      },
+      {
+        "id": "nipoppy"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 5,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "15306660"
+          }
+        }
+      ]
+    }
+  },
+  "title": "dcm2bids-3.2.0",
+  "updated": "2026-12-03T04:26:57.658500+00:00",
+  "recid": "24769142",
+  "revision": 4,
+  "files": [
+    {
+      "id": "237759f1-470d-4dc8-91af-dc7e270ae604",
+      "key": "README.md",
+      "size": 1897,
+      "checksum": "md5:03deaf837c582c0a12b45dad9551eca3",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769142/files/README.md/content"
+      }
+    },
+    {
+      "id": "81466030-ee67-480a-bbda-6a1fc0a0503a",
+      "key": "config.json",
+      "size": 1283,
+      "checksum": "md5:880b1f0c417adfe31c55d71288ea7b03",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769142/files/config.json/content"
+      }
+    },
+    {
+      "id": "867a82d9-8296-4660-8530-24a6af8a7219",
+      "key": "hpc.json",
+      "size": 138,
+      "checksum": "md5:35ac1ab989112afb8b802c15ce0724ec",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769142/files/hpc.json/content"
+      }
+    },
+    {
+      "id": "2d3041ad-a98e-447c-8fc0-2b00aed91604",
+      "key": "descriptor-dcm2bids.json",
+      "size": 5287,
+      "checksum": "md5:d346a8d23656ea4eec94e0728e6ae5d7",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769142/files/descriptor-dcm2bids.json/content"
+      }
+    },
+    {
+      "id": "2073f5ab-ff7d-47b0-9e27-c710c0ac1991",
+      "key": "descriptor-dcm2bids_helper.json",
+      "size": 2340,
+      "checksum": "md5:c108c544bd5eff927a97062364d5892b",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769142/files/descriptor-dcm2bids_helper.json/content"
+      }
+    },
+    {
+      "id": "9b0f738b-300b-4983-a234-26a4f566462a",
+      "key": "invocation-convert.json",
+      "size": 304,
+      "checksum": "md5:3baf3820685f1338113116d0d437950c",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769142/files/invocation-convert.json/content"
+      }
+    },
+    {
+      "id": "73a66087-df7e-4a1c-8816-0d7153d252d6",
+      "key": "invocation-prepare.json",
+      "size": 151,
+      "checksum": "md5:a6382d074c25d3bbd43151282ca96d70",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769142/files/invocation-prepare.json/content"
+      }
+    }
+  ],
+  "owners": [
+    {
+      "id": "1168605"
+    }
+  ],
+  "status": "published",
+  "state": "done",
+  "submitted": true
+}
