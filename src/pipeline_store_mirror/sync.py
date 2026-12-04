@@ -208,12 +208,27 @@ def _write_record_json(root: Path, record: dict, dry_run: bool) -> bool:
         / record_dir(str(record["conceptrecid"]), str(record["id"]))
         / RECORD_FILENAME
     )
-    data = strip_volatile_fields(record)
+    data = _stable_record(record)
     if path.exists() and json.loads(path.read_text()) == data:
         return False
     if not dry_run:
         _write_json(path, data)
     return True
+
+
+def _stable_record(record: dict) -> dict:
+    """Return ``record`` without volatile fields and with its communities sorted."""
+    data = strip_volatile_fields(record)
+    metadata = data.get("metadata")
+    if isinstance(metadata, dict) and isinstance(metadata.get("communities"), list):
+        # Zenodo lists a record's communities in no fixed order.
+        data["metadata"] = {
+            **metadata,
+            "communities": sorted(
+                metadata["communities"], key=lambda c: str(c.get("id", ""))
+            ),
+        }
+    return data
 
 
 def _write_json(path: Path, data: Any) -> None:

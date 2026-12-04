@@ -4,6 +4,9 @@
 ci:
     autoupdate_schedule: monthly
 
+# Do not touch the files downloaded from Zenodo.
+exclude: ^records/[^/]+/[^/]+/files/
+
 repos:
 -   repo: https://github.com/pre-commit/pre-commit-hooks
     rev: v6.0.0

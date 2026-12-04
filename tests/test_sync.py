@@ -130,6 +130,20 @@ class TestIdempotence:
         assert not sync(tmp_path, zenodo.client()).changed
         assert snapshot(tmp_path) == before
 
+    def test_community_order_ignored(self, tmp_path, zenodo):
+        zenodo.records["11"]["metadata"]["communities"] = [
+            {"id": "nipoppy"},
+            {"id": "lab"},
+        ]
+        sync(tmp_path, zenodo.client())
+        before = snapshot(tmp_path)
+        written = json.loads(before["records/10/11/zenodo-record.json"])
+        assert written["metadata"]["communities"] == [{"id": "lab"}, {"id": "nipoppy"}]
+        zenodo.records["11"]["metadata"]["communities"].reverse()
+
+        assert not sync(tmp_path, zenodo.client()).changed
+        assert snapshot(tmp_path) == before
+
 
 class TestDryRun:
     def test_dry_run_writes_nothing(self, tmp_path, zenodo):
