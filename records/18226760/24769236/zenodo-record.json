@@ -1,0 +1,146 @@
+{
+  "created": "2026-12-03T04:31:46.769871+00:00",
+  "modified": "2026-12-03T04:31:47.225596+00:00",
+  "id": 24769236,
+  "conceptrecid": "18226760",
+  "doi": "10.5281/zenodo.24769236",
+  "conceptdoi": "10.5281/zenodo.18226760",
+  "doi_url": "https://doi.org/10.5281/zenodo.24769236",
+  "metadata": {
+    "title": "qsirecon-1.1.1",
+    "doi": "10.5281/zenodo.24769236",
+    "publication_date": "2026-12-03",
+    "description": "Nipoppy configuration files for qsirecon 1.1.1 pipeline",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Nikhil Bhagwat",
+        "affiliation": "McGill University",
+        "orcid": "0000-0001-6073-7141"
+      }
+    ],
+    "keywords": [
+      "Nipoppy",
+      "pipeline_type:processing",
+      "pipeline_name:qsirecon",
+      "pipeline_version:1.1.1",
+      "schema_version:1"
+    ],
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "communities": [
+      {
+        "id": "neurodatascience"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 5,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "18226760"
+          }
+        }
+      ]
+    }
+  },
+  "title": "qsirecon-1.1.1",
+  "updated": "2026-12-03T04:31:47.225596+00:00",
+  "recid": "24769236",
+  "revision": 4,
+  "files": [
+    {
+      "id": "54c546fa-818e-437a-b7ab-feaf18205585",
+      "key": "descriptor.json",
+      "size": 14391,
+      "checksum": "md5:61e742aca15ee78669fcd5bcdc5ec505",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769236/files/descriptor.json/content"
+      }
+    },
+    {
+      "id": "307c4d3e-91c2-493d-a033-961f1b5c71ab",
+      "key": "dsi_studio_autotrack-invocation.json",
+      "size": 807,
+      "checksum": "md5:d6e8df7b46d01b63823250c69833cf9c",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769236/files/dsi_studio_autotrack-invocation.json/content"
+      }
+    },
+    {
+      "id": "d2ea3a2c-45f9-41ec-a2c5-dcb02337e5a9",
+      "key": "README.md",
+      "size": 867,
+      "checksum": "md5:30a8e341f92a265c513c55f6702dd141",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769236/files/README.md/content"
+      }
+    },
+    {
+      "id": "ca79ca61-44a4-4146-94e6-4e20f7f8ed49",
+      "key": "mrtrix_multishell_msmt_ACT-hsvs-tracker.json",
+      "size": 4067,
+      "checksum": "md5:03a41a4671cf4347deb01c2238410b5a",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769236/files/mrtrix_multishell_msmt_ACT-hsvs-tracker.json/content"
+      }
+    },
+    {
+      "id": "7e4a89ba-4cc1-46c9-939b-6613ee93e6b6",
+      "key": "mrtrix_multishell_msmt_ACT-hsvs-invocation.json",
+      "size": 818,
+      "checksum": "md5:31d81ba2c07b155600ff46c7a8c965d0",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769236/files/mrtrix_multishell_msmt_ACT-hsvs-invocation.json/content"
+      }
+    },
+    {
+      "id": "f6376cc9-9b8d-4c5b-b503-1ec20b85a049",
+      "key": "dsi_studio_autotrack-tracker.json",
+      "size": 2461,
+      "checksum": "md5:20e5a2ec02fd83e82d27bd6b211a0cc4",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769236/files/dsi_studio_autotrack-tracker.json/content"
+      }
+    },
+    {
+      "id": "1fc169bf-12af-4ac5-98c6-d7affbebb6ba",
+      "key": "hpc.json",
+      "size": 140,
+      "checksum": "md5:4d8953f8fba02ac5c8014a942f15d195",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769236/files/hpc.json/content"
+      }
+    },
+    {
+      "id": "d98fb78f-ee15-44ae-b926-26d4f99c1c36",
+      "key": "config.json",
+      "size": 1633,
+      "checksum": "md5:12775c79cf622fac74a3d45cdaeaf396",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769236/files/config.json/content"
+      }
+    },
+    {
+      "id": "7e06f44d-e801-4e9c-b8dd-247d83240b50",
+      "key": "pybids_ignore.json",
+      "size": 3,
+      "checksum": "md5:58e0494c51d30eb3494f7c9198986bb9",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769236/files/pybids_ignore.json/content"
+      }
+    }
+  ],
+  "owners": [
+    {
+      "id": "542740"
+    }
+  ],
+  "status": "published",
+  "state": "done",
+  "submitted": true
+}
