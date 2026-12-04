@@ -32,10 +32,10 @@
     },
     "communities": [
       {
-        "id": "neurodatascience"
+        "id": "nipoppy"
       },
       {
-        "id": "nipoppy"
+        "id": "neurodatascience"
       }
     ],
     "relations": {
