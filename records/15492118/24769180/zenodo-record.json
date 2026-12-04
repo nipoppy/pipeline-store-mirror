@@ -1,0 +1,127 @@
+{
+  "created": "2026-12-03T04:28:39.991934+00:00",
+  "modified": "2026-12-03T04:28:40.448287+00:00",
+  "id": 24769180,
+  "conceptrecid": "15492118",
+  "doi": "10.5281/zenodo.24769180",
+  "conceptdoi": "10.5281/zenodo.15492118",
+  "doi_url": "https://doi.org/10.5281/zenodo.24769180",
+  "metadata": {
+    "title": "dmri-freewater-2.0.0",
+    "doi": "10.5281/zenodo.24769180",
+    "publication_date": "2026-12-03",
+    "description": "Estimate freewater corrected (fwDTI) and regular diffusion models with common parameter maps.",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Brent McPherson",
+        "affiliation": null
+      }
+    ],
+    "keywords": [
+      "Nipoppy",
+      "pipeline_type:processing",
+      "pipeline_name:dmri-freewater",
+      "pipeline_version:2.0.0",
+      "schema_version:1.0"
+    ],
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "communities": [
+      {
+        "id": "neurodatascience"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 1,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "15492118"
+          }
+        }
+      ]
+    }
+  },
+  "title": "dmri-freewater-2.0.0",
+  "updated": "2026-12-03T04:28:40.448287+00:00",
+  "recid": "24769180",
+  "revision": 4,
+  "files": [
+    {
+      "id": "159d5dbd-0018-4cea-b23e-83f8ae568dc5",
+      "key": "README.md",
+      "size": 1261,
+      "checksum": "md5:2d08bcfce8f8781304e6adede3e2ab2b",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769180/files/README.md/content"
+      }
+    },
+    {
+      "id": "3b5dbd82-eb95-4c26-99af-1b977014d9da",
+      "key": "config.json",
+      "size": 675,
+      "checksum": "md5:258b0a27b9d2000b1a918863dec60cff",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769180/files/config.json/content"
+      }
+    },
+    {
+      "id": "39e85c76-88d2-4eac-9b16-18b3ed3be2a9",
+      "key": "descriptor.json",
+      "size": 2554,
+      "checksum": "md5:a789c5b4fee22acee3c2d0dadcc3473f",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769180/files/descriptor.json/content"
+      }
+    },
+    {
+      "id": "b174ea24-5542-4b94-ba7c-7bbcac846b7c",
+      "key": "hpc.json",
+      "size": 139,
+      "checksum": "md5:9e0e373487abb3929c246c67cd07a982",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769180/files/hpc.json/content"
+      }
+    },
+    {
+      "id": "f0b1dc22-f684-4e23-a98f-b4b2b5bcf9f5",
+      "key": "invocation.json",
+      "size": 916,
+      "checksum": "md5:020f3160f21ce41f2038f2972f2d0a40",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769180/files/invocation.json/content"
+      }
+    },
+    {
+      "id": "25e33648-92d8-498b-ba98-aedf0338add5",
+      "key": "tracker.json",
+      "size": 507,
+      "checksum": "md5:496fa86162c3eb803b39f37cf6791f77",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769180/files/tracker.json/content"
+      }
+    },
+    {
+      "id": "88907063-86ab-45f8-8f87-f6edbfe11924",
+      "key": "zenodo.json",
+      "size": 119,
+      "checksum": "md5:e92ec5e576708fb88b045f2c00ffd6ff",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769180/files/zenodo.json/content"
+      }
+    }
+  ],
+  "owners": [
+    {
+      "id": "382037"
+    }
+  ],
+  "status": "published",
+  "state": "done",
+  "submitted": true
+}
