@@ -1,0 +1,104 @@
+{
+  "created": "2026-12-03T04:38:01.967571+00:00",
+  "modified": "2026-12-03T04:38:02.273933+00:00",
+  "id": 24769324,
+  "conceptrecid": "15306680",
+  "doi": "10.5281/zenodo.24769324",
+  "conceptdoi": "10.5281/zenodo.15306680",
+  "doi_url": "https://doi.org/10.5281/zenodo.24769324",
+  "metadata": {
+    "title": "freesurfer-7.3.2",
+    "doi": "10.5281/zenodo.24769324",
+    "publication_date": "2026-12-03",
+    "description": "Nipoppy configuration files for freesurfer 7.3.2 pipeline (tracking only)",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Michelle Wang",
+        "affiliation": "McGill University",
+        "orcid": "0000-0002-3432-6899"
+      }
+    ],
+    "keywords": [
+      "Nipoppy",
+      "pipeline_type:processing",
+      "pipeline_name:freesurfer",
+      "pipeline_version:7.3.2",
+      "schema_version:1.0"
+    ],
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "communities": [
+      {
+        "id": "nipoppy"
+      },
+      {
+        "id": "neurodatascience"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 4,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "15306680"
+          }
+        }
+      ]
+    }
+  },
+  "title": "freesurfer-7.3.2",
+  "updated": "2026-12-03T04:38:02.273933+00:00",
+  "recid": "24769324",
+  "revision": 4,
+  "files": [
+    {
+      "id": "5738804c-16cc-4b73-809f-944b0bbcd5f3",
+      "key": "config.json",
+      "size": 300,
+      "checksum": "md5:bf0b7386935181bb8f4096b86cacd12f",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769324/files/config.json/content"
+      }
+    },
+    {
+      "id": "0d855e65-aa73-4b43-840d-e53a0ac676ed",
+      "key": "README.md",
+      "size": 1587,
+      "checksum": "md5:ce7a8eb0d6e0db33331f767a062bc8a8",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769324/files/README.md/content"
+      }
+    },
+    {
+      "id": "6b9a422b-b28f-43a2-8208-3598434ab14b",
+      "key": "tracker.json",
+      "size": 1780,
+      "checksum": "md5:0e86e301a1a6d1b719dad9f7a18ef158",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769324/files/tracker.json/content"
+      }
+    },
+    {
+      "id": "c3b40d89-1475-4b9a-b43f-c24fbc13fb4f",
+      "key": "zenodo.json",
+      "size": 99,
+      "checksum": "md5:e5919fd5e52a9b029c5b4ec4bd0bbc79",
+      "links": {
+        "self": "https://zenodo.org/api/records/24769324/files/zenodo.json/content"
+      }
+    }
+  ],
+  "owners": [
+    {
+      "id": "1168605"
+    }
+  ],
+  "status": "published",
+  "state": "done",
+  "submitted": true
+}
