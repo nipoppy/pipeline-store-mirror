@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-04T02:32:59+00:00",
+  "generated_at": "2026-12-14T01:17:53+00:00",
   "concepts": [
     {
       "concept_id": "15271391",
@@ -2406,6 +2406,98 @@
       ],
       "record_ids": [
         "24184533"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "25146523",
+      "latest_record_id": "25146524",
+      "pipeline_type": "processing",
+      "pipeline_name": "mriqc",
+      "pipeline_version": "26.1.1",
+      "config_schema_version": "1.0",
+      "in_nipoppy_community": true,
+      "path": "records/25146523/25146524/files",
+      "files": [
+        {
+          "key": "README.md",
+          "size": 737,
+          "md5": "29523f7ebe622770e35fdab04cab865e"
+        },
+        {
+          "key": "config.json",
+          "size": 1177,
+          "md5": "210b19481799f70ab45d1fa482da1483"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 18557,
+          "md5": "01274633f601bd2eef5543b1c0dc0582"
+        },
+        {
+          "key": "hpc.json5",
+          "size": 139,
+          "md5": "dc1c3526a8b9fea0c7f4c25fad9a2b9d"
+        },
+        {
+          "key": "invocation.json5",
+          "size": 654,
+          "md5": "ac78ca116e2f834d2cf5cc273b3081c4"
+        },
+        {
+          "key": "tracker.json5",
+          "size": 626,
+          "md5": "0bec13049404ae3311364dcd14992137"
+        }
+      ],
+      "record_ids": [
+        "25146524"
+      ],
+      "removed_record_ids": []
+    },
+    {
+      "concept_id": "25167452",
+      "latest_record_id": "25167453",
+      "pipeline_type": "processing",
+      "pipeline_name": "fmriprep",
+      "pipeline_version": "25.2.8",
+      "config_schema_version": "1.0",
+      "in_nipoppy_community": true,
+      "path": "records/25167452/25167453/files",
+      "files": [
+        {
+          "key": "README.md",
+          "size": 758,
+          "md5": "9c8a13367924608f055735aa872e6831"
+        },
+        {
+          "key": "config.json",
+          "size": 1443,
+          "md5": "65d4c516c314ab6f7390a1ba9c957fad"
+        },
+        {
+          "key": "descriptor.json",
+          "size": 31602,
+          "md5": "35567032a7f055e83707878047b78875"
+        },
+        {
+          "key": "hpc.json5",
+          "size": 140,
+          "md5": "7e9c3bdaed726fce3cd7d1da9288e39c"
+        },
+        {
+          "key": "invocation.json5",
+          "size": 957,
+          "md5": "26ba09646487414a98cfa8ac1f3270c7"
+        },
+        {
+          "key": "tracker.json5",
+          "size": 1563,
+          "md5": "2a3e03049b60b0fb0215f53964e6a056"
+        }
+      ],
+      "record_ids": [
+        "25167453"
       ],
       "removed_record_ids": []
     }
