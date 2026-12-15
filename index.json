@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-14T01:17:53+00:00",
+  "generated_at": "2026-12-15T06:58:35+00:00",
   "concepts": [
     {
       "concept_id": "15271391",
@@ -2045,48 +2045,49 @@
     },
     {
       "concept_id": "23265962",
-      "latest_record_id": "24769179",
+      "latest_record_id": "25203670",
       "pipeline_type": "processing",
       "pipeline_name": "deepprep",
       "pipeline_version": "25.1.0",
       "config_schema_version": "1.0",
       "in_nipoppy_community": false,
-      "path": "records/23265962/24769179/files",
+      "path": "records/23265962/25203670/files",
       "files": [
         {
           "key": "README.md",
-          "size": 1054,
-          "md5": "c007122588430a14b63221004377aaaa"
+          "size": 1332,
+          "md5": "fffad10007f05c40b7225abd88a29f8c"
         },
         {
           "key": "config.json",
-          "size": 853,
-          "md5": "0e8e4d9d8c7da92788383279d6e6fb34"
+          "size": 1358,
+          "md5": "3f733a1b7d936ba7d23a7ff535a83a8f"
         },
         {
           "key": "descriptor.json",
-          "size": 8782,
-          "md5": "aee8bf1e106edafeaef4bc35aed3fbd7"
+          "size": 8801,
+          "md5": "fad90d9e13357fc004420ce57c74d870"
         },
         {
           "key": "hpc.json",
           "size": 139,
-          "md5": "644d6ca0f8378e8640d5cc17fecca4ef"
+          "md5": "8813b5aa7e63a55e2354919a5f8b7811"
         },
         {
           "key": "invocation.json",
-          "size": 342,
-          "md5": "b04b2c9e5ea100873bb027e5cda29382"
+          "size": 360,
+          "md5": "d32e0c4a6f80d74775b2ced1bb0df2bd"
         },
         {
           "key": "tracker.json",
-          "size": 296,
-          "md5": "eca46db41171180530f3cca21a4a128a"
+          "size": 2080,
+          "md5": "c8b0f7bac2a25d2c769256f635e08799"
         }
       ],
       "record_ids": [
         "23265963",
-        "24769179"
+        "24769179",
+        "25203670"
       ],
       "removed_record_ids": []
     },
