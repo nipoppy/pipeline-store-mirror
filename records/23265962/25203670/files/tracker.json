@@ -1,0 +1,28 @@
+{
+    "PATHS": [
+        "BOLD/[[NIPOPPY_BIDS_PARTICIPANT_ID]]/anat/[[NIPOPPY_BIDS_PARTICIPANT_ID]]_desc-preproc_T1w.nii.gz",
+        "BOLD/[[NIPOPPY_BIDS_PARTICIPANT_ID]]/anat/[[NIPOPPY_BIDS_PARTICIPANT_ID]]_desc-brain_mask.nii.gz",
+        "BOLD/[[NIPOPPY_BIDS_PARTICIPANT_ID]]/anat/[[NIPOPPY_BIDS_PARTICIPANT_ID]]_dseg.nii.gz",
+        "BOLD/[[NIPOPPY_BIDS_PARTICIPANT_ID]]/anat/[[NIPOPPY_BIDS_PARTICIPANT_ID]]_label-CSF_probseg.nii.gz",
+        "BOLD/[[NIPOPPY_BIDS_PARTICIPANT_ID]]/anat/[[NIPOPPY_BIDS_PARTICIPANT_ID]]_label-GM_probseg.nii.gz",
+        "BOLD/[[NIPOPPY_BIDS_PARTICIPANT_ID]]/anat/[[NIPOPPY_BIDS_PARTICIPANT_ID]]_label-WM_probseg.nii.gz",
+        "BOLD/[[NIPOPPY_BIDS_PARTICIPANT_ID]]/[[NIPOPPY_BIDS_SESSION_ID]]/func/[[NIPOPPY_BIDS_PARTICIPANT_ID]]_[[NIPOPPY_BIDS_SESSION_ID]]*_desc-preproc_bold.nii.gz",
+        "BOLD/[[NIPOPPY_BIDS_PARTICIPANT_ID]]/[[NIPOPPY_BIDS_SESSION_ID]]/func/[[NIPOPPY_BIDS_PARTICIPANT_ID]]_[[NIPOPPY_BIDS_SESSION_ID]]*_desc-confounds_timeseries.tsv",
+        "Recon/[[NIPOPPY_BIDS_PARTICIPANT_ID]]/mri/aseg.mgz",
+        "Recon/[[NIPOPPY_BIDS_PARTICIPANT_ID]]/mri/aparc+aseg.mgz",
+        "Recon/[[NIPOPPY_BIDS_PARTICIPANT_ID]]/surf/lh.white",
+        "Recon/[[NIPOPPY_BIDS_PARTICIPANT_ID]]/surf/rh.white",
+        "Recon/[[NIPOPPY_BIDS_PARTICIPANT_ID]]/surf/lh.pial",
+        "Recon/[[NIPOPPY_BIDS_PARTICIPANT_ID]]/surf/rh.pial",
+        "Recon/[[NIPOPPY_BIDS_PARTICIPANT_ID]]/surf/lh.thickness",
+        "Recon/[[NIPOPPY_BIDS_PARTICIPANT_ID]]/surf/rh.thickness",
+        "Recon/[[NIPOPPY_BIDS_PARTICIPANT_ID]]/label/lh.aparc.annot",
+        "Recon/[[NIPOPPY_BIDS_PARTICIPANT_ID]]/label/rh.aparc.annot",
+        "Recon/[[NIPOPPY_BIDS_PARTICIPANT_ID]]/stats/lh.aparc.stats",
+        "Recon/[[NIPOPPY_BIDS_PARTICIPANT_ID]]/stats/rh.aparc.stats",
+        "Recon/[[NIPOPPY_BIDS_PARTICIPANT_ID]]/stats/brainvol.stats",
+        "QC/[[NIPOPPY_BIDS_PARTICIPANT_ID]]/[[NIPOPPY_BIDS_PARTICIPANT_ID]].html"
+    ],
+    "PARTICIPANT_SESSION_DIR": "BOLD/[[NIPOPPY_BIDS_PARTICIPANT_ID]]/[[NIPOPPY_BIDS_SESSION_ID]]",
+    "SCHEMA_VERSION": "1.0"
+}
