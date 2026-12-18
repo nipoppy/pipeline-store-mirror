@@ -33,6 +33,9 @@
     "communities": [
       {
         "id": "neurodatascience"
+      },
+      {
+        "id": "nipoppy"
       }
     ],
     "relations": {

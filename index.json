@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-15T06:58:35+00:00",
+  "generated_at": "2026-12-18T15:55:22+00:00",
   "concepts": [
     {
       "concept_id": "15271391",
@@ -1244,7 +1244,7 @@
       "pipeline_name": "qsiprep",
       "pipeline_version": "1.0.1",
       "config_schema_version": "1.0",
-      "in_nipoppy_community": false,
+      "in_nipoppy_community": true,
       "path": "records/17401476/24769215/files",
       "files": [
         {
@@ -2050,7 +2050,7 @@
       "pipeline_name": "deepprep",
       "pipeline_version": "25.1.0",
       "config_schema_version": "1.0",
-      "in_nipoppy_community": false,
+      "in_nipoppy_community": true,
       "path": "records/23265962/25203670/files",
       "files": [
         {
