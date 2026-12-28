@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import logging
 import sys
+from importlib.metadata import version
 from pathlib import Path
 
 import click
@@ -11,6 +12,12 @@ from nipoppy.zenodo_api import ZenodoAPIError
 from nipoppy_pipeline_tools.zenodo import NIPOPPY_COMMUNITY, ZenodoClient
 
 from pipeline_store_mirror.sync import SyncError, sync
+
+# Zenodo blocks some User-Agent strings (e.g., "python-httpx/0.28.1")
+USER_AGENT = (
+    f"nipoppy-pipeline-store-mirror/{version('pipeline-store-mirror')} "
+    "(+https://github.com/nipoppy/pipeline-store-mirror)"
+)
 
 
 @click.command(context_settings={"show_default": True})
@@ -76,6 +83,7 @@ def main(
         with ZenodoClient(
             sandbox=sandbox, timeout=60.0, logger=client_logger
         ) as client:
+            client.client.headers.update({"User-Agent": USER_AGENT})
             result = sync(
                 target,
                 client,

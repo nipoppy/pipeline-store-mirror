@@ -21,6 +21,7 @@ class FakeZenodo:
         self.records = {}
         self.contents = {}
         self.downloads = []
+        self.user_agents = []
 
     def publish(self, record_id, concept_id, version="1.0.0", communities=()):
         files = {
@@ -64,6 +65,7 @@ class FakeZenodo:
         return self.records[str(record_id)]
 
     def handler(self, request):
+        self.user_agents.append(request.headers["user-agent"])
         parts = request.url.path.removeprefix("/api/").split("/")
         if parts == ["records"]:
             size = int(request.url.params["size"])
@@ -302,3 +304,5 @@ class TestCli:
         )
         assert result.exit_code == 0, result.output
         assert (tmp_path / "mirror/index.json").exists()
+        assert zenodo.user_agents
+        assert set(zenodo.user_agents) == {cli.USER_AGENT}
